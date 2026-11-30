@@ -1,5 +1,5 @@
 {# infografia-capcalera.html: escena animada sota el títol d'una pàgina ("escena" a data/pages: vida, cuidar, mon o dia). La de la capçalera dels cursos de Camins, amb els colors d'Elara. #}
-<div class="escena" data-escena="{{ escena|default('vida') }}"{% if sector %} data-sector="{{ sector }}" data-label="{{ 'Del malestar a la claredat, passant pel vostre espai' if lang == 'ca' else 'Del malestar a la claridad, pasando por vuestro espacio' }}"{% endif %}></div>
+<div class="escena" data-escena="{{ escena|default('vida') }}"{% if sector %} data-sector="{{ sector }}" data-label="{{ 'Una persona surt de la porta del vostre espai, fa la ruta i torna al mateix lloc, on es troba amb més persones' if lang == 'ca' else 'Una persona sale de la puerta de vuestro espacio, hace la ruta y vuelve al mismo lugar, donde se encuentra con más personas' }}"{% endif %}></div>
 
 <style>
 .escena {
@@ -83,45 +83,18 @@
 .es-chim { fill: none; stroke: #9fa9b3; stroke-width: 2.4; stroke-linecap: round; opacity: 0; transition: opacity 1.2s 2s; }
 .is-hope .es-chim { opacity: 1; }
 
-/* Pàgines de sector d'entitats (salut, escoles, administració, col·lectius): dues escenes que reaprofiten .escena i is-hope.
-   "sector-capcalera": del malestar, passant per l'edifici del sector, a la claredat (sobre el blau de la capçalera).
-   "sector-cami": una persona surt de la porta de l'edifici i camina fins al sol, amb 4 marcadors. Una sola vegada, sense bucles. */
-.escena--sector-capcalera { background: transparent; border: 0; box-shadow: none; border-radius: 0; overflow: visible; }
-.escena--sector-capcalera svg { overflow: visible; }
-.escena--sector-capcalera .es-cloud .es-puff { fill: #7f90a3; }
-.escena--sector-capcalera.is-hope .es-cloud .es-puff { fill: #dfe7ee; }
-.escena--sector-capcalera .es-rain { stroke: #9db0c2; }
-.escena--sector-capcalera .es-rain line, .escena--sector-cami .es-rain line { animation: none; opacity: .85; }
-.escena--sector-capcalera .es-cloud { transition: transform 2.6s cubic-bezier(.4, 0, .2, 1), opacity 2.2s ease .4s; }
-.escena--sector-capcalera.is-hope .es-cloud { opacity: 0; }
-.escena--sector-capcalera .es-rain { transition: opacity .8s; }
-.hd-dots { fill: none; stroke: #b9d4ad; stroke-width: 3; stroke-linecap: round; stroke-dasharray: .1 9; opacity: .3; transition: opacity 1.4s; }
-.is-hope .hd-dots { opacity: .95; }
-.hd-bld { fill: none; stroke: #b9d4ad; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
-.hd-bld * { vector-effect: non-scaling-stroke; }
-.hd-p { transform: translateX(0); }
-.hd-p * { fill: #a3a9af; transition: fill 1.4s 2.4s; }
-.is-hope .hd-p { transform: translateX(var(--dx)); animation: hd-walk 3.8s ease-in-out both; }
-.is-hope .hd-p * { fill: #b9d4ad; }
-.hd-sun { transform: translateY(200px); transition: transform 2.4s 2.4s cubic-bezier(.3, .7, .3, 1); }
-.is-hope .hd-sun { transform: none; }
-.hd-rays { opacity: 0; transition: opacity 1.2s 4.2s; }
-.is-hope .hd-rays { opacity: 1; }
-.hd-hill { fill: #1a4a75; }
-@keyframes hd-walk {
-  0% { transform: translateX(0); opacity: 1; }
-  36% { transform: translateX(calc(var(--mx) - 60px)); opacity: 1; }
-  44% { transform: translateX(var(--mx)); opacity: 0; }
-  56% { transform: translateX(var(--mx)); opacity: 0; }
-  64% { transform: translateX(calc(var(--mx) + 60px)); opacity: 1; }
-  100% { transform: translateX(var(--dx)); opacity: 1; }
-}
+/* Pàgines de sector d'entitats (salut, escoles, administració, col·lectius): l'escena "sector-cami" reaprofita .escena i is-hope.
+   Una persona surt de la porta de l'edifici del sector, fa una ruta circular i torna al mateix lloc, on es troba amb més persones.
+   Una sola vegada, sense bucles. */
 .cm-bld { fill: #fff; fill-opacity: .92; stroke: #557e4c; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
 .cm-bld * { vector-effect: non-scaling-stroke; }
 .cm-p path, .cm-p circle { fill: #1a4a75; }
 .cm-walker { opacity: 0; }
 .cm-mk { opacity: 0; transform-box: fill-box; transform-origin: 50% 100%; transform: scale(.4); transition: opacity .5s, transform .6s cubic-bezier(.34, 1.56, .64, 1); }
 .cm-mk.is-on { opacity: 1; transform: none; }
+.cm-q { opacity: 0; transform-box: fill-box; transform-origin: 50% 100%; transform: translateY(-14px) scale(.3); transition: opacity .6s, transform .8s cubic-bezier(.34, 1.4, .64, 1); }
+.cm-q.is-on { opacity: 1; transform: none; }
+.cm-q path, .cm-q circle { fill: var(--c); }
 .cm-mk circle { fill: #fff; stroke: #1a4a75; stroke-width: 2.2; }
 .cm-mk line { stroke: #1a4a75; stroke-width: 2; stroke-linecap: round; }
 .cm-mk text { fill: #01315b; font: 800 14px/1 var(--font-head, sans-serif); text-anchor: middle; }
@@ -306,25 +279,15 @@
     } else play();
   }
 
-  /* Capçalera: persona grisa sota un núvol de pluja → edifici del sector → la mateixa persona en verd clar, amb el sol */
-  function buildHead(el, sec, W, H) {
-    var g = H - (W > 700 ? 70 : 84), L = Math.round(W * .16), C = Math.round(W * .5), R = Math.round(W * .84);
-    var bs = 1.5, sy = g - 118;
-    el.innerHTML = '<svg viewBox="0 0 ' + W + " " + H + '" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false">' +
-      '<g class="hd-sun"><g class="hd-rays" stroke="#e2c668" stroke-width="4" stroke-linecap="round" transform="translate(' + R + " " + sy + ')">' + rays(34) + '</g><circle cx="' + R + '" cy="' + sy + '" r="34" fill="#e2c668"/></g>' +
-      '<path class="hd-hill" d="M' + (-W) + " " + (g + 22) + "C" + r1(-W * .3) + " " + (g + 10) + " " + r1(W * .05) + " " + (g + 14) + " " + r1(W * .2) + " " + (g + 8) + "S" + r1(W * .4) + " " + (g + 14) + " " + r1(W * .55) + " " + (g + 9) + "S" + r1(W * .85) + " " + (g - 2) + " " + W + " " + (g + 10) + "C" + r1(W * 1.3) + " " + (g + 14) + " " + r1(W * 1.6) + " " + (g + 10) + " " + (2 * W) + " " + (g + 20) + "V" + (H + 160) + "H" + (-W) + 'Z"/>' +
-      '<path class="hd-dots" d="M' + (L + 30) + " " + (g - 32) + "Q" + r1((L + C) / 2 - 20) + " " + (g - 92) + " " + (C - 88) + " " + (g - 34) + '"/>' +
-      '<path class="hd-dots" d="M' + (C + 88) + " " + (g - 34) + "Q" + r1((C + R) / 2 + 20) + " " + (g - 92) + " " + (R - 30) + " " + (g - 32) + '"/>' +
-      '<g class="hd-bld" transform="translate(' + C + " " + g + ") scale(" + bs + ')">' + BUILDING[sec] + '</g>' +
-      cloud(L, g - 118, 1.15, "es-cloud--l") +
-      '<g transform="translate(' + L + " " + (g + 4) + ')"><g class="hd-p" style="--dx:' + (R - L) + "px;--mx:" + (C - L) + 'px"><g transform="scale(1.4)">' + person("hd-pp") + '</g></g></g>' +
-      '</svg>';
-  }
-
-  /* Camí: la persona surt de la porta de l'edifici del sector i camina fins al sol; 4 marcadors apareixen al camí */
+  /* Camí: la persona surt de la porta de l'edifici del sector, fa una ruta circular i torna al mateix lloc; allà es troba amb més persones.
+     Quatre marcadors al camí (els quatre passos de sota). */
   function buildPath(el, sec, W, H, reduce) {
-    var id = "sc" + (++SEQ), bx = Math.round(W * .16), by = Math.round(H * .77), sx = Math.round(W * .84), sy = Math.round(H * .4);
-    var road = "M" + bx + " " + by + "C" + (bx + Math.round(W * .05)) + " " + (by + Math.round(H * .12)) + " " + Math.round(W * .3) + " " + Math.round(H * .93) + " " + Math.round(W * .5) + " " + Math.round(H * .9) + "S" + Math.round(W * .78) + " " + Math.round(H * .86) + " " + sx + " " + Math.round(H * .84);
+    var id = "sc" + (++SEQ), bx = Math.round(W * .17), by = Math.round(H * .64), sx = Math.round(W * .86), sy = Math.round(H * .36);
+    var ry = Math.round(H * .14), rx = Math.round(W * .3), cy = by + ry + 6, lx = bx + Math.round(W * .06), cx = lx + rx;
+    var road = "M" + bx + " " + by + "C" + bx + " " + (by + 40) + " " + (lx - 40) + " " + cy + " " + lx + " " + cy +
+      "A" + rx + " " + ry + " 0 0 0 " + (cx + rx) + " " + cy + "A" + rx + " " + ry + " 0 0 0 " + lx + " " + cy +
+      "C" + (lx - 40) + " " + cy + " " + bx + " " + (by + 40) + " " + bx + " " + by;
+    var crowd = [[bx - 118, by + 20, "#e2c668", 1], [bx - 86, by + 36, "#557e4c", 1.1], [bx - 56, by + 22, "#01315b", 1.04], [bx - 30, by + 40, "#8a6d10", 1.14]];
     el.innerHTML = '<svg viewBox="0 0 ' + W + " " + H + '" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">' +
       '<defs><linearGradient id="' + id + '-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e3e5e7"/><stop offset="1" stop-color="#eef0ec"/></linearGradient>' +
       '<linearGradient id="' + id + '-warm" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7f2e2"/><stop offset=".65" stop-color="#f8ebc8"/><stop offset="1" stop-color="#f3dfa3"/></linearGradient>' +
@@ -335,25 +298,27 @@
       '<circle class="es-glow" cx="' + sx + '" cy="' + sy + '" r="190" fill="url(#' + id + '-glow)"/>' +
       '<g class="es-sun"><g class="es-rays" stroke="#e2c668" stroke-width="4" stroke-linecap="round" transform="translate(' + sx + " " + sy + ')">' + rays(38) + '</g><circle cx="' + sx + '" cy="' + sy + '" r="38" fill="#e2c668"/></g>' +
       hillsFor(W, H) +
-      '<path d="' + road + '" fill="none" stroke="#f3eee3" stroke-width="15" stroke-linecap="round" stroke-opacity=".9"/>' +
+      '<path d="' + road + '" fill="none" stroke="#f3eee3" stroke-width="15" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".9"/>' +
       '<path class="es-road" d="' + road + '" fill="none" stroke="#01315b" stroke-opacity=".35" stroke-width="3" stroke-linecap="round" stroke-dasharray="0.1 9"/>' +
-      '<g class="cm-bld" transform="translate(' + bx + " " + by + ') scale(1.45)">' + BUILDING[sec] + '</g>' +
+      '<g class="cm-bld" transform="translate(' + bx + " " + by + ') scale(1.7)">' + BUILDING[sec] + '</g>' +
       '<g class="cm-marks"></g>' +
+      crowd.map(function (c, i) { return '<g transform="translate(' + c[0] + " " + c[1] + ') scale(' + c[3] + ')"><g class="cm-q" style="--c:' + c[2] + ";transition-delay:" + (i * .35) + 's">' + person("") + '</g></g>'; }).join("") +
       '<path class="es-bird" d="M' + (sx - 100) + " " + (sy - 52) + "q6-6 12 0q6-6 12 0M" + (sx - 70) + " " + (sy - 70) + "q4-4 8 0q4-4 8 0M" + (sx - 44) + " " + (sy - 46) + 'q5-5 10 0q5-5 10 0"/>' +
       '<rect class="es-mist" width="' + W + '" height="' + H + '" fill="#dfe2e4"/>' +
-      '<g class="es-fog" filter="url(#' + id + '-blur)" fill="#fff"><ellipse cx="' + Math.round(W * .18) + '" cy="' + Math.round(H * .7) + '" rx="' + Math.round(W * .17) + '" ry="34"/><ellipse cx="' + Math.round(W * .47) + '" cy="' + Math.round(H * .8) + '" rx="' + Math.round(W * .2) + '" ry="30"/><ellipse cx="' + Math.round(W * .82) + '" cy="' + Math.round(H * .69) + '" rx="' + Math.round(W * .18) + '" ry="32"/></g>' +
+      '<g class="es-fog" filter="url(#' + id + '-blur)" fill="#fff"><ellipse cx="' + Math.round(W * .18) + '" cy="' + Math.round(H * .7) + '" rx="' + Math.round(W * .17) + '" ry="34"/><ellipse cx="' + Math.round(W * .5) + '" cy="' + Math.round(H * .85) + '" rx="' + Math.round(W * .2) + '" ry="30"/><ellipse cx="' + Math.round(W * .82) + '" cy="' + Math.round(H * .69) + '" rx="' + Math.round(W * .18) + '" ry="32"/></g>' +
       '<g class="cm-walker"><g transform="scale(1.25)">' + person("cm-p") + '</g></g>' +
       '</svg>';
-    var svg = el.querySelector("svg"), path = el.querySelector(".es-road"), walker = el.querySelector(".cm-walker"), total = path.getTotalLength();
-    var marks = [], F = [.14, .4, .64, .9], mg = el.querySelector(".cm-marks");
+    var path = el.querySelector(".es-road"), walker = el.querySelector(".cm-walker"), total = path.getTotalLength();
+    var marks = [], F = [.12, .32, .6, .95], DIR = [-1, -1, -1, 1], mg = el.querySelector(".cm-marks");
     F.forEach(function (f, i) {
-      var p = path.getPointAtLength(total * f);
-      mg.insertAdjacentHTML("beforeend", '<g class="cm-mk" data-f="' + f + '"><line x1="' + r1(p.x) + '" y1="' + r1(p.y - 3) + '" x2="' + r1(p.x) + '" y2="' + r1(p.y - 27) + '"/><circle cx="' + r1(p.x) + '" cy="' + r1(p.y - 39) + '" r="13"/><text x="' + r1(p.x) + '" y="' + r1(p.y - 34) + '">' + (i + 1) + '</text></g>');
+      var p = path.getPointAtLength(total * f), d = DIR[i];
+      mg.insertAdjacentHTML("beforeend", '<g class="cm-mk" data-f="' + f + '"><line x1="' + r1(p.x) + '" y1="' + r1(p.y + d * 3) + '" x2="' + r1(p.x) + '" y2="' + r1(p.y + d * 27) + '"/><circle cx="' + r1(p.x) + '" cy="' + r1(p.y + d * 39) + '" r="13"/><text x="' + r1(p.x) + '" y="' + r1(p.y + d * 39 + 5) + '">' + (i + 1) + '</text></g>');
     });
     marks = el.querySelectorAll(".cm-mk");
+    var crowdEls = el.querySelectorAll(".cm-q");
     function place(f) { var p = path.getPointAtLength(total * f); walker.setAttribute("transform", "translate(" + r1(p.x) + "," + r1(p.y + 2) + ")"); walker.style.opacity = f > .015 ? 1 : 0; }
-    function showMarks(f) { Array.prototype.forEach.call(marks, function (m) { m.classList.toggle("is-on", f >= parseFloat(m.getAttribute("data-f"))); }); }
-    var st = { raf: 0, t0: 0 }, DUR = 5200, HOPE_AT = .3;
+    function showMarks(f) { Array.prototype.forEach.call(marks, function (m) { m.classList.toggle("is-on", f >= parseFloat(m.getAttribute("data-f"))); }); Array.prototype.forEach.call(crowdEls, function (q) { q.classList.toggle("is-on", f >= .93); }); }
+    var st = { raf: 0, t0: 0 }, DUR = 9500, HOPE_AT = .2;
     function play() {
       cancelAnimationFrame(st.raf);
       el.classList.remove("is-hope");
@@ -363,7 +328,7 @@
       st.t0 = 0;
       function tick(ts) {
         if (!st.t0) st.t0 = ts;
-        var f = Math.min(1, (ts - st.t0) / DUR), e = f < .5 ? 2 * f * f : 1 - Math.pow(-2 * f + 2, 2) / 2;
+        var f = Math.min(1, (ts - st.t0) / DUR), e = .7 * f + .3 * (.5 - .5 * Math.cos(Math.PI * f));
         place(e); showMarks(e);
         if (f >= HOPE_AT) el.classList.add("is-hope");
         if (f < 1) st.raf = requestAnimationFrame(tick);
@@ -381,17 +346,7 @@
     el.setAttribute("role", "img");
     el.setAttribute("tabindex", "0");
     el.setAttribute("aria-label", el.getAttribute("data-label") || "");
-    var play;
-    if (key === "sector-capcalera") {
-      buildHead(el, sec, W, H);
-      play = function () {
-        el.classList.remove("is-hope");
-        if (reduce) { el.classList.add("is-hope"); return; }
-        void el.offsetWidth;
-        el.classList.add("is-hope");
-      };
-    } else play = buildPath(el, sec, W, H, reduce);
-    startOnce(el, play, reduce);
+    startOnce(el, buildPath(el, sec, W, H, reduce), reduce);
   }
 
   function init() {

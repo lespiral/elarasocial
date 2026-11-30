@@ -1007,7 +1007,6 @@ a.feature__opt:hover { background: #245786; color: #fff; }
 .card-group__title:first-of-type { margin-top: 8px; }
 
 /* Pàgines de sector d'entitats: il·lustració de la capçalera, escena del camí, material descarregable i botó de copiar */
-.infografia--sector { max-width: 880px; margin: 30px auto 0; }
 .infografia--cami { max-width: 980px; margin: 4px auto 26px; }
 .copy { margin: -.4em 0 1.2em; }
 .copy__btn { display: inline-flex; align-items: center; gap: 8px; padding: 8px 16px; border-radius: 999px; border: 1.5px solid var(--verd); background: #fff; color: var(--verd-ink); font: 700 .92rem/1.2 var(--font-head); cursor: pointer; min-height: 44px; }

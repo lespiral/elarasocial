@@ -1,6 +1,6 @@
 {# Peces que fan servir totes les pàgines. La macro "section" pinta cada secció de data/ segons el seu "type". #}
 
-{% macro page_head(kicker, title, lead=None, center=True, escena=None, metafora=None, actions=None, sector=None) -%}
+{% macro page_head(kicker, title, lead=None, center=True, escena=None, metafora=None, actions=None) -%}
 <section class="pagehead pagehead--blue{% if center %} pagehead--center{% endif %}">
   <div class="wrap pagehead__in">
     {% if kicker %}<p class="kicker">{{ kicker }}</p>{% endif %}
@@ -8,8 +8,6 @@
     {% if lead %}<p class="lead">{{ lead }}</p>{% endif %}
     {# "actions": [{"text", "href"}] a la pàgina: botons sota el lead (el primer ple, els altres de contorn) #}
     {% if actions %}<p class="pagehead__actions">{% for b in actions %}{{ button(b, root, 'btn--light' if loop.first else 'btn--ghost-light') }}{% endfor %}</p>{% endif %}
-    {# "sector": "salut" | "escoles" | "administracio" | "collectius" a la pàgina: la il·lustració animada del malestar a la claredat, amb l'edifici del sector (escena "sector-capcalera") #}
-    {% if sector %}{% with escena = 'sector-capcalera' %}<div class="infografia infografia--sector">{% include "infografies/infografia-capcalera.html" %}</div>{% endwith %}{% endif %}
   </div>
   <svg class="pagehead__wave" viewBox="0 0 1360 150" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0 70 C240 20 430 70 700 84 C960 98 1140 40 1360 20 L1360 150 L0 150Z" fill="#46703d" opacity=".55"/><path d="M0 104 C260 70 480 108 760 112 C1040 116 1180 82 1360 66 L1360 150 L0 150Z" fill="#b9d4ad" opacity=".85"/><path d="M0 134 C300 118 560 138 820 140 C1060 142 1220 128 1360 120 L1360 150 L0 150Z" fill="#f6f7f4"/></svg>
 </section>
@@ -424,8 +422,8 @@
     {% elif s.type == 'flow' %}
       {# Una cadena de passos amb icona: [{"icon", "title", "text"}]. "vertical": al mòbil, en columna amb fletxes avall; si no, 2 columnes. #}
       {% for p in s.paragraphs or [] %}<p class="flow__lead">{{ p }}</p>{% endfor %}
-      {# "escena": "sector-cami" + "sector": una persona surt de la porta de l'edifici i camina fins al sol, amb 4 marcadors (infografia-capcalera.html) #}
-      {% if s.escena %}<div class="infografia infografia--cami"><div class="escena" data-escena="{{ s.escena }}" data-sector="{{ s.sector }}" data-label="{{ 'Una persona surt de la porta del vostre espai i camina fins al sol' if lang == 'ca' else 'Una persona sale de la puerta de vuestro espacio y camina hasta el sol' }}"></div></div>{% endif %}
+      {# "escena": "sector-cami" + "sector" (salut|escoles|administracio|collectius): una persona surt de la porta de l'edifici, fa una ruta circular i torna al mateix lloc, on es troba amb més persones; 4 marcadors (infografia-capcalera.html) #}
+      {% if s.escena %}<div class="infografia infografia--cami">{% with escena = s.escena, sector = s.sector %}{% include "infografies/infografia-capcalera.html" %}{% endwith %}</div>{% endif %}
       <ol class="flow{% if s.vertical %} flow--v{% endif %}{% if s["items"]|length == 3 %} flow--3{% endif %}{% if s.animated %} flow--anim{% endif %}"{% if s.animated %} data-flow{% endif %}>
         {% for it in s["items"] %}<li class="flow__i"><span class="flow__ic" aria-hidden="true">{{ icon(it.icon) }}</span><strong class="flow__t">{{ it.title }}</strong>{% if it.text %}<span class="flow__d">{{ it.text }}</span>{% endif %}{% if it.link %}<a class="flow__go" href="{{ link_href(it.link.href, root) }}">{{ it.link.text }}</a>{% endif %}</li>{% endfor %}
       </ol>
