@@ -123,7 +123,7 @@
       "band": "soft",
       "id": "propuestas",
       "title": "Propuestas y precios",
-      "intro": "Cada propuesta tiene tres precios: uno reducido, uno estándar y uno sostenedor. El estándar cubre preparación, facilitación, materiales y espacio; el sostenedor ayuda a financiar las plazas reducidas.",
+      "intro": "Las propuestas de pago tienen tres precios: uno reducido, uno estándar y uno sostenedor. El estándar cubre preparación, facilitación, materiales y espacio; el sostenedor ayuda a financiar las plazas reducidas.",
       "tiers": [
         "Reducido",
         "Estándar",
@@ -167,30 +167,18 @@
           "group": {
             "id": "para-profundizar",
             "title": "Para profundizar",
-            "text": "Talleres, ciclos y fines de semana vivenciales, para dedicarles cuerpo y tiempo y aprender a vivir más de acuerdo con lo que es importante para ti."
+            "text": "Talleres y ciclos vivenciales, para dedicarles cuerpo y tiempo y aprender a vivir más de acuerdo con lo que es importante para ti."
           },
-          "kicker": "Taller, ciclo o fin de semana",
+          "kicker": "Taller, ciclo o intensivo · en grupo",
           "title": "El Trabajo que Reconecta",
           "summary": "Un camino en grupo para recorrer la espiral.",
-          "meta": "De 2 h a 2 días",
-          "range": "el-treball-que-reconnecta",
+          "meta": "Convocatorias en las redes",
           "scene": "arrels",
-          "text": "Un camino en grupo para recorrer la espiral: arraigar, hacer sitio al dolor, mirar con ojos nuevos y pasar a la acción. Cuanta más duración, más espacio para dinámicas, reflexión y profundización.",
-          "prices": "el-treball-que-reconnecta",
-          "durations": [
-            {
-              "href": "el-trabajo-que-reconecta?durada=taller"
-            },
-            {
-              "href": "el-trabajo-que-reconecta?durada=cicle"
-            },
-            {
-              "href": "el-trabajo-que-reconecta?durada=cap-de-setmana"
-            }
-          ],
-          "editions": true,
-          "editions_page": "el-trabajo-que-reconecta",
-          "editions_value": ""
+          "text": "Un camino en grupo para recorrer la espiral: arraigar, hacer sitio al dolor, mirar con ojos nuevos y pasar a la acción. Cuando abramos una convocatoria, la anunciaremos en las redes.",
+          "button": {
+            "text": "Conocer El Trabajo que Reconecta",
+            "href": "el-trabajo-que-reconecta"
+          }
         },
         {
           "id": "propuesta-grup-regular",

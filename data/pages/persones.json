@@ -122,7 +122,7 @@
       "band": "soft",
       "id": "propostes",
       "title": "Propostes i preus",
-      "intro": "Cada proposta té tres preus: un de reduït, un d'estàndard i un de sostenidor. L'estàndard cobreix preparació, facilitació, materials i espai; el sostenidor ajuda a finançar les places reduïdes.",
+      "intro": "Les propostes de pagament tenen tres preus: un de reduït, un d’estàndard i un de sostenidor. L’estàndard cobreix preparació, facilitació, materials i espai; el sostenidor ajuda a finançar les places reduïdes.",
       "tiers": [
         "Reduït",
         "Estàndard",
@@ -167,30 +167,18 @@
           "group": {
             "id": "per-aprofundir",
             "title": "Per aprofundir",
-            "text": "Tallers, cicles i caps de setmana vivencials, per dedicar-hi cos i temps i aprendre a viure més d'acord amb el que és important per a tu."
+            "text": "Tallers i cicles vivencials, per dedicar-hi cos i temps i aprendre a viure més d’acord amb el que és important per a tu."
           },
-          "kicker": "Taller, cicle o cap de setmana",
+          "kicker": "Taller, cicle o intensiu · en grup",
           "title": "El Treball que Reconnecta",
           "summary": "Un camí en grup per recórrer l'espiral.",
-          "meta": "De 2 h a 2 dies",
-          "range": "el-treball-que-reconnecta",
+          "meta": "Convocatòries a les xarxes",
           "scene": "arrels",
-          "text": "Un camí en grup per recórrer l'espiral: arrelar, fer lloc al dolor, mirar amb ulls nous i passar a l'acció. Com més durada, més espai per a dinàmiques, reflexió i aprofundiment.",
-          "prices": "el-treball-que-reconnecta",
-          "durations": [
-            {
-              "href": "el-treball-que-reconnecta?durada=taller"
-            },
-            {
-              "href": "el-treball-que-reconnecta?durada=cicle"
-            },
-            {
-              "href": "el-treball-que-reconnecta?durada=cap-de-setmana"
-            }
-          ],
-          "editions": true,
-          "editions_page": "el-treball-que-reconnecta",
-          "editions_value": ""
+          "text": "Un camí en grup per recórrer l’espiral: arrelar, fer lloc al dolor, mirar amb ulls nous i passar a l’acció. Quan obrim una convocatòria, l’anunciarem a les xarxes.",
+          "button": {
+            "text": "Conèixer El Treball que Reconnecta",
+            "href": "el-treball-que-reconnecta"
+          }
         },
         {
           "id": "prop-grup-regular",
