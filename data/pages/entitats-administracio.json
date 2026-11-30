@@ -42,7 +42,9 @@
           "title": "Torna amb una mirada nova",
           "text": "I, si vol, amb un pas per al seu dia a dia."
         }
-      ]
+      ],
+      "escena": "sector-cami",
+      "sector": "administracio"
     },
     {
       "type": "gains",
@@ -141,9 +143,26 @@
       "list_icon": "signpost",
       "items": [
         "Orientació des de serveis socials, centres cívics, equipaments o entitats.",
-        "Un text i una fitxa per a professionals.",
         "Un curs a mida, si teniu recursos propis."
-      ]
+      ],
+      "downloads": {
+        "title": "Material descarregable",
+        "label": "En construcció",
+        "link": "Descarrega l'exemple",
+        "note": "Són exemples genèrics. Els adaptem al vostre servei quan decidiu orientar-hi.",
+        "items": [
+          {
+            "title": "Fitxa per a professionals",
+            "text": "Una pàgina, amb QR.",
+            "url": ""
+          },
+          {
+            "title": "Cartell amb QR",
+            "text": "Per a serveis socials i centres cívics.",
+            "url": ""
+          }
+        ]
+      }
     },
     {
       "type": "note",
@@ -208,5 +227,6 @@
         "672 86 32 02 · esperanza@elarasocial.com"
       ]
     }
-  ]
+  ],
+  "sector": "administracio"
 }

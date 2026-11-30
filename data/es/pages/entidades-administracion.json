@@ -42,7 +42,9 @@
           "title": "Vuelve con una mirada nueva",
           "text": "Y, si quiere, con un paso para su día a día."
         }
-      ]
+      ],
+      "escena": "sector-cami",
+      "sector": "administracio"
     },
     {
       "type": "gains",
@@ -141,9 +143,26 @@
       "list_icon": "signpost",
       "items": [
         "Orientación desde servicios sociales, centros cívicos, equipamientos o entidades.",
-        "Un texto y una ficha para profesionales.",
         "Un curso a medida, si tenéis recursos propios."
-      ]
+      ],
+      "downloads": {
+        "title": "Material descargable",
+        "label": "En construcción",
+        "link": "Descarga el ejemplo",
+        "note": "Son ejemplos genéricos. Los adaptamos a vuestro servicio cuando decidáis orientar.",
+        "items": [
+          {
+            "title": "Ficha para profesionales",
+            "text": "Una página, con QR.",
+            "url": ""
+          },
+          {
+            "title": "Cartel con QR",
+            "text": "Para servicios sociales y centros cívicos.",
+            "url": ""
+          }
+        ]
+      }
     },
     {
       "type": "note",
@@ -209,5 +228,6 @@
       ]
     }
   ],
-  "ca": "entitats-administracio"
+  "ca": "entitats-administracio",
+  "sector": "administracio"
 }

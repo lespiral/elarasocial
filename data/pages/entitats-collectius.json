@@ -42,7 +42,9 @@
           "title": "Torna amb una mirada nova",
           "text": "I, si vol, amb un pas per al seu dia a dia."
         }
-      ]
+      ],
+      "escena": "sector-cami",
+      "sector": "collectius"
     },
     {
       "type": "gains",
@@ -154,7 +156,25 @@
       ],
       "after": [
         "Si voleu també acompanyar el vostre equip, ho trobareu a <a href=\"/entitats/\">Elara Social</a>."
-      ]
+      ],
+      "downloads": {
+        "title": "Material descarregable",
+        "label": "En construcció",
+        "link": "Descarrega l'exemple",
+        "note": "Són exemples genèrics. Els adaptem al vostre espai quan decidiu orientar-hi.",
+        "items": [
+          {
+            "title": "Cartell amb QR",
+            "text": "Per al vostre local.",
+            "url": ""
+          },
+          {
+            "title": "Fitxa per a les persones que passen pel vostre espai",
+            "text": "Una pàgina, amb QR.",
+            "url": ""
+          }
+        ]
+      }
     },
     {
       "type": "limits",
@@ -209,5 +229,6 @@
         "672 86 32 02 · esperanza@elarasocial.com"
       ]
     }
-  ]
+  ],
+  "sector": "collectius"
 }

@@ -13,7 +13,7 @@
   <meta property="og:locale" content="ca_ES">
 <link rel="alternate" hreflang="ca" href="https://elarasocial.com/persones/">
 <link rel="alternate" hreflang="es" href="https://elarasocial.com/es/personas/">
-<link rel="alternate" hreflang="x-default" href="https://elarasocial.com/persones/"><link rel="icon" type="image/png" sizes="48x48" href="../assets/img/favicon-48.png"><link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">  <link rel="stylesheet" href="../assets/site.css?v=1796041822">
+<link rel="alternate" hreflang="x-default" href="https://elarasocial.com/persones/"><link rel="icon" type="image/png" sizes="48x48" href="../assets/img/favicon-48.png"><link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">  <link rel="stylesheet" href="../assets/site.css?v=1796047492">
 </head>
 <body>
   <a class="skip" href="#contingut">Salta al contingut</a>
@@ -132,6 +132,49 @@
 .is-hope .es-hands { opacity: 1; transform: none; }
 .es-chim { fill: none; stroke: #9fa9b3; stroke-width: 2.4; stroke-linecap: round; opacity: 0; transition: opacity 1.2s 2s; }
 .is-hope .es-chim { opacity: 1; }
+
+/* Pàgines de sector d'entitats (salut, escoles, administració, col·lectius): dues escenes que reaprofiten .escena i is-hope.
+   "sector-capcalera": del malestar, passant per l'edifici del sector, a la claredat (sobre el blau de la capçalera).
+   "sector-cami": una persona surt de la porta de l'edifici i camina fins al sol, amb 4 marcadors. Una sola vegada, sense bucles. */
+.escena--sector-capcalera { background: transparent; border: 0; box-shadow: none; border-radius: 0; overflow: visible; }
+.escena--sector-capcalera svg { overflow: visible; }
+.escena--sector-capcalera .es-cloud .es-puff { fill: #7f90a3; }
+.escena--sector-capcalera.is-hope .es-cloud .es-puff { fill: #dfe7ee; }
+.escena--sector-capcalera .es-rain { stroke: #9db0c2; }
+.escena--sector-capcalera .es-rain line, .escena--sector-cami .es-rain line { animation: none; opacity: .85; }
+.escena--sector-capcalera .es-cloud { transition: transform 2.6s cubic-bezier(.4, 0, .2, 1), opacity 2.2s ease .4s; }
+.escena--sector-capcalera.is-hope .es-cloud { opacity: 0; }
+.escena--sector-capcalera .es-rain { transition: opacity .8s; }
+.hd-dots { fill: none; stroke: #b9d4ad; stroke-width: 3; stroke-linecap: round; stroke-dasharray: .1 9; opacity: .3; transition: opacity 1.4s; }
+.is-hope .hd-dots { opacity: .95; }
+.hd-bld { fill: none; stroke: #b9d4ad; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+.hd-bld * { vector-effect: non-scaling-stroke; }
+.hd-p { transform: translateX(0); }
+.hd-p * { fill: #a3a9af; transition: fill 1.4s 2.4s; }
+.is-hope .hd-p { transform: translateX(var(--dx)); animation: hd-walk 3.8s ease-in-out both; }
+.is-hope .hd-p * { fill: #b9d4ad; }
+.hd-sun { transform: translateY(200px); transition: transform 2.4s 2.4s cubic-bezier(.3, .7, .3, 1); }
+.is-hope .hd-sun { transform: none; }
+.hd-rays { opacity: 0; transition: opacity 1.2s 4.2s; }
+.is-hope .hd-rays { opacity: 1; }
+.hd-hill { fill: #1a4a75; }
+@keyframes hd-walk {
+  0% { transform: translateX(0); opacity: 1; }
+  36% { transform: translateX(calc(var(--mx) - 60px)); opacity: 1; }
+  44% { transform: translateX(var(--mx)); opacity: 0; }
+  56% { transform: translateX(var(--mx)); opacity: 0; }
+  64% { transform: translateX(calc(var(--mx) + 60px)); opacity: 1; }
+  100% { transform: translateX(var(--dx)); opacity: 1; }
+}
+.cm-bld { fill: #fff; fill-opacity: .92; stroke: #557e4c; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+.cm-bld * { vector-effect: non-scaling-stroke; }
+.cm-p path, .cm-p circle { fill: #1a4a75; }
+.cm-walker { opacity: 0; }
+.cm-mk { opacity: 0; transform-box: fill-box; transform-origin: 50% 100%; transform: scale(.4); transition: opacity .5s, transform .6s cubic-bezier(.34, 1.56, .64, 1); }
+.cm-mk.is-on { opacity: 1; transform: none; }
+.cm-mk circle { fill: #fff; stroke: #1a4a75; stroke-width: 2.2; }
+.cm-mk line { stroke: #1a4a75; stroke-width: 2; stroke-linecap: round; }
+.cm-mk text { fill: #01315b; font: 800 14px/1 var(--font-head, sans-serif); text-anchor: middle; }
 
 @keyframes es-pulse { 0%, 100% { transform: scale(1); opacity: .45; } 50% { transform: scale(1.5); opacity: .15; } }
 @keyframes es-rain { 0% { transform: translateY(-6px); opacity: 0; } 30% { opacity: 1; } 100% { transform: translateY(14px); opacity: 0; } }
@@ -285,11 +328,127 @@
     } else play();
   }
 
+  /* ---- Pàgines de sector: icones d'edifici (contorn, traç 2,4 px), base a y = 0 i centre a x = 0 ---- */
+  var BUILDING = {
+    salut: '<path d="M-38 0V-66H38V0Z"/><path d="M0 -57V-35M-11 -46H11"/><path d="M-8 0V-17H8V0"/>',
+    escoles: '<path d="M-38 0V-48H38V0Z"/><path d="M-46 -48L0 -80L46 -48"/><path d="M0 -80V-104M0 -104H19L13 -97L19 -90H0"/><path d="M-8 0V-17H8V0"/><path d="M-29 -36h12v10h-12zM17 -36h12v10h-12z"/>',
+    administracio: '<path d="M-47 -60L0 -90L47 -60Z"/><path d="M-37 -56h8v48h-8zM-15 -56h8v48h-8zM7 -56h8v48h-8zM29 -56h8v48h-8z"/><path d="M-49 -8H49V0H-49Z"/>',
+    collectius: '<path d="M-49 -44L0 -84L49 -44"/><path d="M-39 -44V0H39V-44"/><path d="M-8 0V-15H8V0"/><circle cx="-22" cy="-37" r="5"/><circle cx="0" cy="-37" r="5"/><circle cx="22" cy="-37" r="5"/><path d="M-29 -20V-26a7 7 0 0 1 14 0V-20M-7 -20V-26a7 7 0 0 1 14 0V-20M15 -20V-26a7 7 0 0 1 14 0V-20"/>'
+  };
+  function person(cls) { return '<g class="' + cls + '"><circle cx="0" cy="-27" r="9"/><path d="M-12 0V-8a12 12 0 0 1 24 0V0Z"/></g>'; }
+  function sizes() { return window.matchMedia && window.matchMedia("(max-width: 600px)").matches ? [640, 400] : [1000, 340]; }
+  var SEQ = 0;
+
+  function hillsFor(W, H) {
+    var f = function (a, b) { return r1(a * W) + " " + r1(b * H); };
+    return '<path class="es-h1" d="M0 ' + r1(.68 * H) + "C" + f(.15, .59) + " " + f(.30, .635) + " " + f(.45, .60) + "S" + f(.76, .535) + " " + f(1, .62) + "V" + H + 'H0Z"/>' +
+      '<path class="es-h2" d="M0 ' + r1(.78 * H) + "C" + f(.18, .71) + " " + f(.33, .77) + " " + f(.52, .74) + "S" + f(.82, .68) + " " + f(1, .75) + "V" + H + 'H0Z"/>' +
+      '<path class="es-h3" d="M0 ' + r1(.88 * H) + "C" + f(.25, .84) + " " + f(.60, .89) + " " + f(1, .85) + "V" + H + 'H0Z"/>';
+  }
+
+  function startOnce(el, play, reduce) {
+    el.addEventListener("click", play);
+    el.addEventListener("keydown", function (e) { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); play(); } });
+    if (reduce) { play(); return; }
+    if ("IntersectionObserver" in window) {
+      var io = new IntersectionObserver(function (en) { if (en[0].isIntersecting) { io.disconnect(); setTimeout(play, 250); } }, { threshold: .4 });
+      io.observe(el);
+    } else play();
+  }
+
+  /* Capçalera: persona grisa sota un núvol de pluja → edifici del sector → la mateixa persona en verd clar, amb el sol */
+  function buildHead(el, sec, W, H) {
+    var g = H - (W > 700 ? 70 : 84), L = Math.round(W * .16), C = Math.round(W * .5), R = Math.round(W * .84);
+    var bs = 1.5, sy = g - 118;
+    el.innerHTML = '<svg viewBox="0 0 ' + W + " " + H + '" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false">' +
+      '<g class="hd-sun"><g class="hd-rays" stroke="#e2c668" stroke-width="4" stroke-linecap="round" transform="translate(' + R + " " + sy + ')">' + rays(34) + '</g><circle cx="' + R + '" cy="' + sy + '" r="34" fill="#e2c668"/></g>' +
+      '<path class="hd-hill" d="M' + (-W) + " " + (g + 22) + "C" + r1(-W * .3) + " " + (g + 10) + " " + r1(W * .05) + " " + (g + 14) + " " + r1(W * .2) + " " + (g + 8) + "S" + r1(W * .4) + " " + (g + 14) + " " + r1(W * .55) + " " + (g + 9) + "S" + r1(W * .85) + " " + (g - 2) + " " + W + " " + (g + 10) + "C" + r1(W * 1.3) + " " + (g + 14) + " " + r1(W * 1.6) + " " + (g + 10) + " " + (2 * W) + " " + (g + 20) + "V" + (H + 160) + "H" + (-W) + 'Z"/>' +
+      '<path class="hd-dots" d="M' + (L + 30) + " " + (g - 32) + "Q" + r1((L + C) / 2 - 20) + " " + (g - 92) + " " + (C - 88) + " " + (g - 34) + '"/>' +
+      '<path class="hd-dots" d="M' + (C + 88) + " " + (g - 34) + "Q" + r1((C + R) / 2 + 20) + " " + (g - 92) + " " + (R - 30) + " " + (g - 32) + '"/>' +
+      '<g class="hd-bld" transform="translate(' + C + " " + g + ") scale(" + bs + ')">' + BUILDING[sec] + '</g>' +
+      cloud(L, g - 118, 1.15, "es-cloud--l") +
+      '<g transform="translate(' + L + " " + (g + 4) + ')"><g class="hd-p" style="--dx:' + (R - L) + "px;--mx:" + (C - L) + 'px"><g transform="scale(1.4)">' + person("hd-pp") + '</g></g></g>' +
+      '</svg>';
+  }
+
+  /* Camí: la persona surt de la porta de l'edifici del sector i camina fins al sol; 4 marcadors apareixen al camí */
+  function buildPath(el, sec, W, H, reduce) {
+    var id = "sc" + (++SEQ), bx = Math.round(W * .16), by = Math.round(H * .77), sx = Math.round(W * .84), sy = Math.round(H * .4);
+    var road = "M" + bx + " " + by + "C" + (bx + Math.round(W * .05)) + " " + (by + Math.round(H * .12)) + " " + Math.round(W * .3) + " " + Math.round(H * .93) + " " + Math.round(W * .5) + " " + Math.round(H * .9) + "S" + Math.round(W * .78) + " " + Math.round(H * .86) + " " + sx + " " + Math.round(H * .84);
+    el.innerHTML = '<svg viewBox="0 0 ' + W + " " + H + '" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">' +
+      '<defs><linearGradient id="' + id + '-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e3e5e7"/><stop offset="1" stop-color="#eef0ec"/></linearGradient>' +
+      '<linearGradient id="' + id + '-warm" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7f2e2"/><stop offset=".65" stop-color="#f8ebc8"/><stop offset="1" stop-color="#f3dfa3"/></linearGradient>' +
+      '<radialGradient id="' + id + '-glow"><stop offset="0" stop-color="#f6e7b0" stop-opacity=".95"/><stop offset=".5" stop-color="#f8efd2" stop-opacity=".5"/><stop offset="1" stop-color="#fcf8ea" stop-opacity="0"/></radialGradient>' +
+      '<filter id="' + id + '-blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="22"/></filter></defs>' +
+      '<rect width="' + W + '" height="' + H + '" fill="url(#' + id + '-sky)"/>' +
+      '<rect class="es-warm" width="' + W + '" height="' + H + '" fill="url(#' + id + '-warm)"/>' +
+      '<circle class="es-glow" cx="' + sx + '" cy="' + sy + '" r="190" fill="url(#' + id + '-glow)"/>' +
+      '<g class="es-sun"><g class="es-rays" stroke="#e2c668" stroke-width="4" stroke-linecap="round" transform="translate(' + sx + " " + sy + ')">' + rays(38) + '</g><circle cx="' + sx + '" cy="' + sy + '" r="38" fill="#e2c668"/></g>' +
+      hillsFor(W, H) +
+      '<path d="' + road + '" fill="none" stroke="#f3eee3" stroke-width="15" stroke-linecap="round" stroke-opacity=".9"/>' +
+      '<path class="es-road" d="' + road + '" fill="none" stroke="#01315b" stroke-opacity=".35" stroke-width="3" stroke-linecap="round" stroke-dasharray="0.1 9"/>' +
+      '<g class="cm-bld" transform="translate(' + bx + " " + by + ') scale(1.45)">' + BUILDING[sec] + '</g>' +
+      '<g class="cm-marks"></g>' +
+      '<path class="es-bird" d="M' + (sx - 100) + " " + (sy - 52) + "q6-6 12 0q6-6 12 0M" + (sx - 70) + " " + (sy - 70) + "q4-4 8 0q4-4 8 0M" + (sx - 44) + " " + (sy - 46) + 'q5-5 10 0q5-5 10 0"/>' +
+      '<rect class="es-mist" width="' + W + '" height="' + H + '" fill="#dfe2e4"/>' +
+      '<g class="es-fog" filter="url(#' + id + '-blur)" fill="#fff"><ellipse cx="' + Math.round(W * .18) + '" cy="' + Math.round(H * .7) + '" rx="' + Math.round(W * .17) + '" ry="34"/><ellipse cx="' + Math.round(W * .47) + '" cy="' + Math.round(H * .8) + '" rx="' + Math.round(W * .2) + '" ry="30"/><ellipse cx="' + Math.round(W * .82) + '" cy="' + Math.round(H * .69) + '" rx="' + Math.round(W * .18) + '" ry="32"/></g>' +
+      '<g class="cm-walker"><g transform="scale(1.25)">' + person("cm-p") + '</g></g>' +
+      '</svg>';
+    var svg = el.querySelector("svg"), path = el.querySelector(".es-road"), walker = el.querySelector(".cm-walker"), total = path.getTotalLength();
+    var marks = [], F = [.14, .4, .64, .9], mg = el.querySelector(".cm-marks");
+    F.forEach(function (f, i) {
+      var p = path.getPointAtLength(total * f);
+      mg.insertAdjacentHTML("beforeend", '<g class="cm-mk" data-f="' + f + '"><line x1="' + r1(p.x) + '" y1="' + r1(p.y - 3) + '" x2="' + r1(p.x) + '" y2="' + r1(p.y - 27) + '"/><circle cx="' + r1(p.x) + '" cy="' + r1(p.y - 39) + '" r="13"/><text x="' + r1(p.x) + '" y="' + r1(p.y - 34) + '">' + (i + 1) + '</text></g>');
+    });
+    marks = el.querySelectorAll(".cm-mk");
+    function place(f) { var p = path.getPointAtLength(total * f); walker.setAttribute("transform", "translate(" + r1(p.x) + "," + r1(p.y + 2) + ")"); walker.style.opacity = f > .015 ? 1 : 0; }
+    function showMarks(f) { Array.prototype.forEach.call(marks, function (m) { m.classList.toggle("is-on", f >= parseFloat(m.getAttribute("data-f"))); }); }
+    var st = { raf: 0, t0: 0 }, DUR = 5200, HOPE_AT = .3;
+    function play() {
+      cancelAnimationFrame(st.raf);
+      el.classList.remove("is-hope");
+      showMarks(-1); place(0);
+      if (reduce) { el.classList.add("is-hope"); place(1); showMarks(1); return; }
+      void el.offsetWidth;
+      st.t0 = 0;
+      function tick(ts) {
+        if (!st.t0) st.t0 = ts;
+        var f = Math.min(1, (ts - st.t0) / DUR), e = f < .5 ? 2 * f * f : 1 - Math.pow(-2 * f + 2, 2) / 2;
+        place(e); showMarks(e);
+        if (f >= HOPE_AT) el.classList.add("is-hope");
+        if (f < 1) st.raf = requestAnimationFrame(tick);
+      }
+      st.raf = requestAnimationFrame(tick);
+    }
+    return play;
+  }
+
+  function buildSector(el) {
+    var key = el.getAttribute("data-escena"), sec = el.getAttribute("data-sector");
+    if (!BUILDING[sec]) return;
+    var wh = sizes(), W = wh[0], H = wh[1];
+    el.classList.add("escena--" + key);
+    el.setAttribute("role", "img");
+    el.setAttribute("tabindex", "0");
+    el.setAttribute("aria-label", el.getAttribute("data-label") || "");
+    var play;
+    if (key === "sector-capcalera") {
+      buildHead(el, sec, W, H);
+      play = function () {
+        el.classList.remove("is-hope");
+        if (reduce) { el.classList.add("is-hope"); return; }
+        void el.offsetWidth;
+        el.classList.add("is-hope");
+      };
+    } else play = buildPath(el, sec, W, H, reduce);
+    startOnce(el, play, reduce);
+  }
+
   function init() {
     Array.prototype.forEach.call(document.querySelectorAll("[data-escena]"), function (el) {
       if (el.getAttribute("data-ready")) return;
       el.setAttribute("data-ready", "1");
-      build(el);
+      if ((el.getAttribute("data-escena") || "").indexOf("sector-") === 0) buildSector(el); else build(el);
     });
   }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init); else init();
@@ -303,6 +462,7 @@
       <div class="prose">
 <p class="prose__lead">A Elara Social <strong>fem aquest camí en companyia, perquè l&#39;estancament es converteixi en força compartida</strong>.</p>        <div class="prose__box"><p><strong>Sostenir la vida és al centre de la nostra activitat</strong>. Per això no busquem solucions ràpides, sinó processos que es puguin sostenir en el temps, cuidant alhora el que et passa a tu i el món que compartim.</p></div>
       </div>
+
 
   </div>
 </section><section class="band band--cards" id="si-t-hi-reconeixes-mira-per-on-pots-comencar" aria-labelledby="h-si-t-hi-reconeixes-mira-per-on-pots-comencar">
@@ -326,6 +486,7 @@
 <a class="btn btn--soft btn--block" href="#prop-treball-que-reconnecta">Veure els grups</a>  </li>
 </ul>
 
+
   </div>
 </section><section class="band band--white band--cards" id="del-bloqueig-a-un-primer-pas" aria-labelledby="h-del-bloqueig-a-un-primer-pas">
   <div class="wrap">
@@ -348,6 +509,7 @@
   </li>
 </ul>
 
+
   </div>
 </section><section class="band band--white band--cards" id="en-un-mon-que-ens-exigeix-velocitat-i-eficiencia-la-nostra-aposta-es-la-humanitat" aria-labelledby="h-en-un-mon-que-ens-exigeix-velocitat-i-eficiencia-la-nostra-aposta-es-la-humanitat">
   <div class="wrap">
@@ -369,6 +531,7 @@
 <p>T&#39;acompanyem a moure&#39;t, i a fer-ho amb altres persones.</p><p>Fem camí junts, amb passos realistes i a la teva mida.</p>    </div>
   </li>
 </ul>
+
 
   </div>
 </section><section class="band band--soft band--formats" id="propostes" aria-labelledby="h-propostes">
@@ -984,12 +1147,14 @@
         </details></li>
       </ul>
 
+
   </div>
 </section><section class="band band--white band--steps" id="com-tapuntes" aria-labelledby="h-com-tapuntes">
   <div class="wrap">
 <h2 class="band__title" id="h-com-tapuntes">Com t&#39;hi apuntes</h2>
       <ol class="nsteps">
 <li class="nstep"><span class="nstep__n" aria-hidden="true">1</span><span class="nstep__b"><strong class="nstep__t">Tria la proposta</strong><span class="nstep__d">Mira la durada, el grup i el preu. Si dubtes, escriu-nos.</span></span></li><li class="nstep"><span class="nstep__n" aria-hidden="true">2</span><span class="nstep__b"><strong class="nstep__t">Omple el formulari</strong><span class="nstep__d">Tres dades i el preu que triïs. No et compromets a res fins que confirmem.</span></span></li><li class="nstep"><span class="nstep__n" aria-hidden="true">3</span><span class="nstep__b"><strong class="nstep__t">Et confirmem</strong><span class="nstep__d">Et responem.</span></span></li></ol>
+
 
   </div>
 </section><section class="band band--faq" id="preguntes-frequents" aria-labelledby="h-preguntes-frequents">
@@ -1009,11 +1174,13 @@
   <div class="faq__body"><p>Sí. Si ens ho dius amb 7 dies o més d'antelació, et retornem tot l'import. Amb menys temps no hi ha devolució, però pots cedir la plaça a una altra persona o passar-la a una edició futura.</p><p>Si som nosaltres qui cancel·lem, et retornem tot l'import o et guardem la plaça per a la propera edició.</p><p>Les sessions d'acompanyament individual es poden anul·lar o canviar sense cost fins a 24 hores abans.</p></div>
 </details></div>
 
+
   </div>
 </section><section class="band band--white band--cta" id="seccio-8">
   <div class="wrap">
 <div class="cta-box"><p class="band__kicker">Et ve de gust començar?</p>
 <div class="cta-box__text"><p>Pots venir tal com estàs avui. El primer pas no és estar bé, sinó buscar un espai on poder ser tu.</p></div><p class="block__actions block__actions--center"><a class="btn btn--light" href="../contacte/">Escriu-nos i en parlem <svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M221.66,133.66l-72,72a8,8,0,0,1-11.32-11.32L196.69,136H40a8,8,0,0,1,0-16H196.69L138.34,61.66a8,8,0,0,1,11.32-11.32l72,72A8,8,0,0,1,221.66,133.66Z"/></svg></a></p>      </div>
+
 
   </div>
 </section>  </main>
@@ -1047,6 +1214,6 @@
     </div>
   </footer>
 
-  <script src="../assets/site.js?v=1796041822" defer></script>
+  <script src="../assets/site.js?v=1796047492" defer></script>
 </body>
 </html>

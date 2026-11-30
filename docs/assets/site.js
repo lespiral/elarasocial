@@ -180,4 +180,27 @@
     var io = new IntersectionObserver(function (en) { en.forEach(function (x) { if (x.isIntersecting) { x.target.classList.add('is-go'); io.unobserve(x.target); } }); }, { threshold: .35 });
     Array.prototype.forEach.call(els, function (e) { io.observe(e); });
   })();
+  // "Copia el text": copia la citació al porta-retalls i canvia l'etiqueta un parell de segons
+  (function () {
+    Array.prototype.forEach.call(document.querySelectorAll('[data-copy]'), function (b) {
+      var live = b.parentNode.querySelector('[data-copy-live]'), t = b.querySelector('.copy__t'), timer = 0;
+      var quote = b.closest('.prose') && b.closest('.prose').querySelector('.quote');
+      b.addEventListener('click', function () {
+        var txt = quote ? quote.textContent.trim() : '';
+        function done() {
+          t.textContent = b.getAttribute('data-done'); b.classList.add('is-done'); if (live) live.textContent = b.getAttribute('data-done');
+          clearTimeout(timer);
+          timer = setTimeout(function () { t.textContent = b.getAttribute('data-label'); b.classList.remove('is-done'); if (live) live.textContent = ''; }, 2400);
+        }
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(txt).then(done, function () { fallback(txt) && done(); });
+        else if (fallback(txt)) done();
+      });
+    });
+    function fallback(txt) {
+      var a = document.createElement('textarea'); a.value = txt; a.setAttribute('readonly', ''); a.style.position = 'fixed'; a.style.opacity = '0';
+      document.body.appendChild(a); a.select(); var ok = false;
+      try { ok = document.execCommand('copy'); } catch (e) {}
+      document.body.removeChild(a); return ok;
+    }
+  })();
 })();

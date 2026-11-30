@@ -42,7 +42,9 @@
           "title": "Vuelve con una mirada nueva",
           "text": "Y, si quiere, con un paso para su día a día."
         }
-      ]
+      ],
+      "escena": "sector-cami",
+      "sector": "salut"
     },
     {
       "type": "gains",
@@ -144,10 +146,31 @@
       ],
       "quote": "Hay un recurso gratuito con rutas a pie que salen de este centro y cursos en línea que se están preparando. Cada persona lo hace a su ritmo. No es terapia.",
       "list": [
-        "Una ficha para la consulta, con un QR.",
         "No se comparte ningún dato de pacientes: solo un enlace."
       ],
-      "quote_after_lead": true
+      "quote_after_lead": true,
+      "downloads": {
+        "title": "Material descargable",
+        "label": "En construcción",
+        "link": "Descarga el ejemplo",
+        "note": "Son ejemplos genéricos. Los adaptamos a vuestro centro cuando decidáis orientar.",
+        "items": [
+          {
+            "title": "Ficha para la consulta",
+            "text": "Una página, con QR. Para dar en mano.",
+            "url": ""
+          },
+          {
+            "title": "Cartel con QR",
+            "text": "Para la sala de espera o el mostrador.",
+            "url": ""
+          }
+        ]
+      },
+      "copiar": {
+        "text": "Copiar el texto",
+        "done": "Texto copiado"
+      }
     },
     {
       "type": "limits",
@@ -203,5 +226,6 @@
       ]
     }
   ],
-  "ca": "entitats-salut"
+  "ca": "entitats-salut",
+  "sector": "salut"
 }

@@ -1005,3 +1005,26 @@ a.feature__opt:hover { background: #245786; color: #fff; }
 
 .card-group__title { text-align: center; margin: 40px auto 22px; max-width: 760px; font: 800 clamp(1.1rem, 2.6vw, 1.4rem)/1.25 var(--font-head); letter-spacing: -.01em; color: var(--verd-ink); }
 .card-group__title:first-of-type { margin-top: 8px; }
+
+/* Pàgines de sector d'entitats: il·lustració de la capçalera, escena del camí, material descarregable i botó de copiar */
+.infografia--sector { max-width: 880px; margin: 30px auto 0; }
+.infografia--cami { max-width: 980px; margin: 4px auto 26px; }
+.copy { margin: -.4em 0 1.2em; }
+.copy__btn { display: inline-flex; align-items: center; gap: 8px; padding: 8px 16px; border-radius: 999px; border: 1.5px solid var(--verd); background: #fff; color: var(--verd-ink); font: 700 .92rem/1.2 var(--font-head); cursor: pointer; min-height: 44px; }
+.copy__btn .i { width: 1.1em; height: 1.1em; }
+.copy__btn:hover { background: var(--verd-50); }
+.copy__btn:focus-visible { outline: 3px solid var(--blau-700); outline-offset: 2px; }
+.copy__btn.is-done { background: var(--verd-50); }
+.dl { margin-top: 28px; }
+.dl__t { font-size: 1.15rem; margin: 0 0 12px; color: var(--blau-800); }
+.dl__l { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
+@media (min-width: 700px) { .dl__l { grid-template-columns: 1fr 1fr; } }
+.dl__i { display: flex; gap: 14px; align-items: flex-start; padding: 16px; border: 1.5px dashed var(--verd-200); border-radius: 16px; background: #fff; }
+.dl__ic { flex: none; display: grid; place-items: center; width: 44px; height: 44px; border-radius: 12px; background: var(--verd-50); color: var(--verd-ink); }
+.dl__ic .i { width: 24px; height: 24px; }
+.dl__b { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+.dl__n { color: var(--blau-800); line-height: 1.3; }
+.dl__d { color: var(--ink-soft); font-size: .95rem; line-height: 1.45; }
+.dl__tag { align-self: flex-start; margin-top: 4px; padding: 3px 10px; border-radius: 999px; background: #fbf3d9; color: #8a6d10; font: 700 .8rem/1.3 var(--font-head); }
+.dl__go { align-self: flex-start; margin-top: 4px; font-weight: 700; color: var(--verd-ink); }
+.dl__note { margin: 12px 0 0; font-size: .92rem; color: var(--ink-soft); }

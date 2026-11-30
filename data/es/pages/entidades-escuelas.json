@@ -42,7 +42,9 @@
           "title": "Vuelve con una mirada nueva",
           "text": "Y, si quiere, con un paso para su día a día."
         }
-      ]
+      ],
+      "escena": "sector-cami",
+      "sector": "escoles"
     },
     {
       "type": "gains",
@@ -141,9 +143,26 @@
       "list_icon": "signpost",
       "items": [
         "Una ruta que sale del centro (en preparación).",
-        "Materiales para la AFA y el claustro.",
         "El centro solo comparte el recurso."
-      ]
+      ],
+      "downloads": {
+        "title": "Material descargable",
+        "label": "En construcción",
+        "link": "Descarga el ejemplo",
+        "note": "Son ejemplos genéricos. Los adaptamos a vuestro centro cuando decidáis orientar.",
+        "items": [
+          {
+            "title": "Ficha para la AFA y el claustro",
+            "text": "Una página, con QR.",
+            "url": ""
+          },
+          {
+            "title": "Cartel con QR",
+            "text": "Para el tablón de anuncios del centro.",
+            "url": ""
+          }
+        ]
+      }
     },
     {
       "type": "note",
@@ -209,5 +228,6 @@
       ]
     }
   ],
-  "ca": "entitats-escoles"
+  "ca": "entitats-escoles",
+  "sector": "escoles"
 }
