@@ -1,61 +1,20 @@
 {
-  "title": "Para entidades, colectivos y espacios afines",
+  "title": "Un recurso gratuito para las personas que pasan por vuestro espacio",
   "kicker": "Para entidades, colectivos y espacios afines",
-  "lead": "Si vuestro espacio trabaja por el bien común, la economía social y solidaria, el cuidado del clima o la atención a personas, podéis ofrecer un camino gratuito a quien pasa por él y, si queréis, acompañar a vuestro equipo.",
-  "description": "Si vuestro espacio trabaja por el bien común, la economía social y solidaria, el cuidado del clima o la atención a personas, podéis ofrecer un camino gratuito a quien pasa por él y, si queréis, acompañar a vuestro equipo.",
+  "lead": "Si vuestro espacio trabaja por el bien común, la economía social y solidaria o el cuidado del clima, podéis ofrecer un camino gratuito a quien pasa por él.",
+  "description": "Si vuestro espacio trabaja por el bien común, la economía social y solidaria o el cuidado del clima, podéis ofrecer un camino gratuito a quien pasa por él.",
   "section": "entidades",
   "actions": [
     {
-      "text": "Hablemos de cómo lo haríamos en vuestro espacio",
-      "href": "entidades#pide-propuesta"
+      "text": "Hablamos de cómo lo haríamos en vuestro espacio",
+      "href": "#parlem"
     },
     {
-      "text": "Ver la ruta",
-      "href": "entidades/caminos#personas-reciben"
+      "text": "Ver Camins d'Esperança",
+      "href": "https://esperanzaactiva.org/"
     }
   ],
   "sections": [
-    {
-      "type": "ribbon",
-      "band": "white",
-      "id": "exemple",
-      "label": "Ejemplo de formato",
-      "text": "Muestra cómo podría ser para vuestro sector."
-    },
-    {
-      "type": "flow",
-      "band": "soft",
-      "id": "cami",
-      "vertical": true,
-      "title": "Un camino que pasa por vuestro espacio",
-      "items": [
-        {
-          "icon": "cloud-rain",
-          "title": "El dolor y la incertidumbre"
-        },
-        {
-          "icon": "house",
-          "title": "Vuestro espacio"
-        },
-        {
-          "icon": "compass",
-          "title": "Claridad, apoyo y acción"
-        },
-        {
-          "icon": "sun",
-          "title": "Esperanza Activa sostenida por la comunidad"
-        }
-      ],
-      "after": [
-        "Una breve explicación, una práctica guiada y una caminata de reflexión, desde Lo que amo hasta El siguiente paso posible."
-      ],
-      "buttons": [
-        {
-          "text": "Ver los 7 pasos en Caminos",
-          "href": "https://esperanzaactiva.org/"
-        }
-      ]
-    },
     {
       "type": "flow",
       "band": "soft",
@@ -66,22 +25,22 @@
         {
           "icon": "signpost",
           "title": "Recibe la orientación en vuestro espacio",
-          "text": "Con un cartel, un QR o una página propia de vuestro espacio, que podéis enviar por correo o poner en vuestra web."
+          "text": "Una persona del espacio le habla del recurso y le enseña cómo acceder."
         },
         {
           "icon": "headphones",
           "title": "Hace la práctica",
-          "text": "Guiada, de unos 15 minutos, en casa. Puede ser una que ya tenemos o una que valoramos crear para que encaje con vuestro espacio."
+          "text": "Guiada, de unos 15 minutos, donde esté bien: en casa, en el mismo espacio o en un banco cercano."
         },
         {
           "icon": "person-simple-walk",
           "title": "Camina desde vuestro espacio",
-          "text": "A su ritmo, por una ruta que ya tenemos o por una creada a medida: de distintas longitudes o pasando por diferentes espacios."
+          "text": "La ruta sale de vuestra puerta, a pie y a su ritmo."
         },
         {
           "icon": "sparkle",
-          "title": "Vuelve con una nueva mirada",
-          "text": "Una nueva comprensión y un paso decidido para su día a día y para la relación con vuestro espacio."
+          "title": "Vuelve con una mirada nueva",
+          "text": "Y, si quiere, con un paso para su día a día."
         }
       ]
     },
@@ -93,16 +52,16 @@
       "gain": {
         "title": "Qué ganáis",
         "items": [
-          "Un recurso que puede ser gratuito para las personas que atendéis y sin lista de espera.",
-          "Algo concreto que ofrecer a quien atendéis, cerca de casa.",
-          "Solo hace falta orientar: el resto lo hace cada persona a su ritmo."
+          "Un recurso gratuito para las personas que pasan por vuestro espacio.",
+          "Solo hace falta orientar: no hay ningún circuito nuevo para vuestro equipo.",
+          "No sustituye vuestra atención: suma."
         ]
       },
       "ask": {
         "title": "Qué os pedimos",
         "items": [
-          "Hablar con vosotros y que nos ayudéis a visibilizar y dar a conocer este proyecto a las personas que atendéis y a vuestra comunidad, para empoderarlas y ayudarlas a pasar del malestar individual a la acción colectiva.",
-          "Para ser centro colaborador, lo concretamos juntos."
+          "Hablar con vosotros.",
+          "Que nos ayudéis a dar a conocer el proyecto entre las personas que atendéis y en vuestra comunidad."
         ]
       }
     },
@@ -112,7 +71,7 @@
       "band": "soft",
       "id": "cursos",
       "title": "Qué curso orientar",
-      "intro": "Los cursos están en preparación; las rutas ya se pueden hacer.",
+      "intro": "Gratuitos y en línea, para hacer a su ritmo. Los cursos se están preparando; las rutas ya se pueden hacer.",
       "items": [
         {
           "icon": "lifebuoy",
@@ -153,7 +112,7 @@
       "id": "cursos-a-mida",
       "title": "Cursos adaptables a vuestro espacio",
       "paragraphs": [
-        "Podemos adecuarlos específicamente y redefinirlos para que encajen aún más con vuestro espacio, de modo que, cuando estén disponibles, las personas que atendéis puedan hacerlos teniendo esto presente."
+        "Podemos adaptarlos a vuestro espacio para que encajen con las personas que pasan por vuestro espacio."
       ]
     },
     {
@@ -161,8 +120,8 @@
       "band": "white",
       "id": "ruta",
       "tone": "accent",
-      "title": "Una ruta de ejemplo",
-      "intro": "Rutas de dos espacios promotores del proyecto, como muestra de formato: una caminata que sale de la puerta del espacio.",
+      "title": "Una ruta que sale de la puerta de vuestro espacio",
+      "intro": "Para vuestro espacio, diseñaríamos una con vosotros.",
       "items": [
         {
           "icon": "map-trifold",
@@ -183,16 +142,18 @@
       ]
     },
     {
-      "type": "list",
+      "type": "text",
       "band": "soft",
       "id": "donar-ho-a-coneixer",
+      "html": true,
       "title": "Cómo darlo a conocer",
       "list_icon": "signpost",
-      "items": [
-        "Orientar sin ningún acuerdo.",
+      "list": [
         "Haceros centro colaborador: página propia en Caminos (para espacios afines).",
-        "Acompañamiento al equipo: Burnout y El Trabajo que Reconecta (4 × 2 h), con precio a medida.",
         "Un curso a medida, si tenéis recursos propios."
+      ],
+      "after": [
+        "Si queréis también acompañar a vuestro equipo, lo encontraréis en <a href=\"/es/entidades/\">Elara Social</a>."
       ]
     },
     {
@@ -223,16 +184,21 @@
     },
     {
       "type": "cta",
-      "band": "white",
+      "band": "soft",
       "id": "parlem",
-      "kicker": "Hablemos de cómo lo haríamos en vuestro espacio",
+      "title": "Hablamos",
       "paragraphs": [
-        "Os respondemos. La primera conversación es sin compromiso."
+        "Si os interesa, escribidnos y lo hablamos. Os explicamos cómo lo haríamos en vuestro espacio."
       ],
       "buttons": [
         {
-          "text": "Hablemos de cómo lo haríamos en vuestro espacio",
-          "href": "entidades#pide-propuesta"
+          "text": "Escribir por WhatsApp",
+          "href": "https://wa.me/34672863202?text=Hola%2C%20soy%20de%20una%20entidad%20o%20espacio%20y%20me%20interesa%20Camins%20d%27Esperan%C3%A7a."
+        },
+        {
+          "text": "Escribir un correo",
+          "href": "mailto:esperanza@elarasocial.com?subject=Camins%20para%20entidades%20y%20colectivos",
+          "aria": "Escribir un correo (abre un correo)"
         },
         {
           "text": "Centro colaborador",
@@ -242,6 +208,9 @@
           "text": "Administraciones y servicios",
           "href": "entidades-administracion"
         }
+      ],
+      "after": [
+        "672 86 32 02 · esperanza@elarasocial.com"
       ]
     }
   ],

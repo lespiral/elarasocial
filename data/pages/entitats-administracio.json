@@ -1,69 +1,20 @@
 {
-  "title": "Esperança Activa per a administracions, serveis i entitats",
-  "kicker": "Per a administracions, serveis i entitats",
+  "title": "Un recurs públic i gratuït per orientar des de qualsevol administració o servei",
+  "kicker": "Per a administracions i serveis públics",
   "lead": "Un recurs públic i gratuït per orientar persones amb malestar, soledat o incertesa, sense crear cap circuit nou ni llista d'espera.",
-  "description": "Un recurs públic i gratuït per orientar persones amb malestar, soledat o incertesa des de qualsevol administració, servei o entitat, sense crear cap circuit nou ni llista d'espera.",
+  "description": "Un recurs públic i gratuït per orientar persones amb malestar, soledat o incertesa, sense crear cap circuit nou ni llista d'espera.",
   "section": "entitats",
   "actions": [
     {
       "text": "Parlem de com ho faríem al vostre servei",
-      "href": "entitats#demana-proposta"
+      "href": "#parlem"
     },
     {
-      "text": "Entrar a Camins",
-      "href": "#entra-a-camins"
+      "text": "Veure Camins d'Esperança",
+      "href": "https://xn--esperanaactiva-mjb.cat/"
     }
   ],
   "sections": [
-    {
-      "type": "ribbon",
-      "band": "white",
-      "id": "proposta",
-      "label": "Proposta",
-      "text": "Pàgina informativa per a qualsevol administració, servei o entitat."
-    },
-    {
-      "type": "list",
-      "band": "white",
-      "id": "en-una-mirada",
-      "title": "Com és la nostra proposta",
-      "list_icon": "check",
-      "items": [
-        "**Gratuït** per a les persones, sense llista d'espera.",
-        "**Sense cap circuit nou**: només cal orientar.",
-        "Cursos en línia i **caminades que surten de la porta** del vostre espai.",
-        "**No substitueix** cap atenció que ja feu."
-      ]
-    },
-    {
-      "type": "infografia",
-      "name": "administracio",
-      "band": "soft",
-      "id": "cami",
-      "title": "Què passa quan una persona arriba al vostre servei",
-      "intro": "El desgast actual no és només individual, és estructural. Des del vostre servei orienteu cap a El Treball que Reconnecta."
-    },
-    {
-      "type": "text",
-      "band": "white",
-      "html": true,
-      "id": "set-passes",
-      "title": "Per on passa una persona: les 7 passes",
-      "infografia": "7-passes",
-      "variant": "persones",
-      "paragraphs": [
-        "Una breu explicació, una pràctica guiada i una caminada de reflexió, des d'Allò que estimo fins a El següent pas possible."
-      ],
-      "list": [
-        "<strong>\"M’encanta… / M’estimo…\":</strong> Tornar a l’arrel: reconèixer el que et nodreix i et dona força.",
-        "<strong>\"M’agradaria donar les gràcies a…\":</strong> Obrir la gratitud cap als altres i recordar la interdependència.",
-        "<strong>\"Quan miro el futur, les meves preocupacions inclouen…\":</strong> Donar espai al que inquieta amb honestedat i tendresa.",
-        "<strong>\"El que m’inspira és…\":</strong> Eixamplar la mirada: deixar entrar aire, perspectiva i sentit.",
-        "<strong>\"El que espero profundament és…\":</strong> Escoltar l’esperança profunda com una direcció interna (encara que sigui subtil).",
-        "<strong>\"Un paper que m’agradaria tenir és…\":</strong> Reconèixer quin tipus de presència vols aportar al món (i a la teva vida).",
-        "<strong>\"Un pas que faré la setmana vinent és…\":</strong> Aterrar l’espiral en un gest realista, coherent i amable."
-      ]
-    },
     {
       "type": "flow",
       "band": "soft",
@@ -73,90 +24,54 @@
       "items": [
         {
           "icon": "signpost",
-          "title": "Rep l'orientació al vostre espai",
-          "text": "Amb un cartell, un QR o una pàgina pròpia del vostre servei, que podeu enviar per correu o posar a la vostra web."
+          "title": "Rep l'orientació al vostre servei",
+          "text": "Un professional li parla del recurs i li ensenya com accedir-hi."
         },
         {
           "icon": "headphones",
           "title": "Fa la pràctica",
-          "text": "Guiada, d'uns 15 minuts, a casa. Pot ser una que ja tenim o una que valorem crear perquè encaixi amb el vostre espai."
+          "text": "Guiada, d'uns 15 minuts, allà on estigui bé: a casa, al mateix servei o en un banc a prop."
         },
         {
           "icon": "person-simple-walk",
-          "title": "Camina des del vostre espai",
-          "text": "Al seu ritme, per una ruta que ja tenim o per una de creada a mida: de diverses llargades o passant per diferents espais."
+          "title": "Camina des del vostre servei",
+          "text": "La ruta surt de la vostra porta, a peu i al seu ritme."
         },
         {
           "icon": "sparkle",
-          "title": "Torna amb una nova mirada",
-          "text": "Una nova comprensió i una passa decidida per al seu dia a dia i per a la relació amb el vostre espai."
+          "title": "Torna amb una mirada nova",
+          "text": "I, si vol, amb un pas per al seu dia a dia."
         }
       ]
     },
     {
-      "type": "feature",
-      "band": "white",
-      "id": "entra-a-camins",
-      "variant": "dark",
-      "pill": "Què veu qui hi entra avui",
-      "title": "Entreu a Camins d'Esperança [Activa]",
-      "paragraphs": [
-        "Això és el que troba avui qualsevol persona que se n'assabenta del projecte pel carrer i hi entra.",
-        "El botó us porta a Camins: les rutes a peu i els quatre cursos, del malestar individual al canvi climàtic, la prescripció social i el bé comú."
-      ],
-      "buttons": [
-        {
-          "text": "Veure Camins d'Esperança [Activa]",
-          "href": "https://xn--esperanaactiva-mjb.cat/"
-        }
-      ],
-      "side": {
-        "title": "Dues webs, una per llengua",
-        "items": [
-          {
-            "title": "esperançaactiva.cat",
-            "text": "Camins d'Esperança [Activa], en català",
-            "href": "https://xn--esperanaactiva-mjb.cat/"
-          },
-          {
-            "title": "esperanzaactiva.org",
-            "text": "Caminos de Esperanza [Activa], en castellà",
-            "href": "https://esperanzaactiva.org/"
-          }
-        ]
-      },
-      "notice": {
-        "label": "Important",
-        "text": "Això és la proposta oberta a tothom, que no passa per cap entitat ni administració. La pàgina per al vostre servei —disseny, maquetació i què diu i què no— l'acordaríem amb vosaltres."
-      }
-    },
-    {
       "type": "gains",
-      "band": "soft",
+      "band": "white",
       "id": "guanyeu-demanem",
       "title": "Què hi guanyeu i què us demanem",
       "gain": {
         "title": "Què hi guanyeu",
         "items": [
-          "Un recurs que pot ser gratuït per a les persones que atengueu i sense llista d'espera.",
-          "Alguna cosa concreta a oferir a qui atenen, a prop de casa.",
-          "Només cal orientar: la resta ho fa cada persona al seu ritme."
+          "Un recurs públic i gratuït per a les persones que atengueu, sense llista d'espera.",
+          "Només cal orientar: no hi ha cap circuit nou per al vostre equip.",
+          "No substitueix els vostres serveis: hi suma."
         ]
       },
       "ask": {
         "title": "Què us demanem",
         "items": [
-          "Parlar amb vosaltres i que ens ajudeu a visibilitzar i donar a conèixer aquest projecte a la ciutadania, per empoderar les persones i ajudar-les a passar del malestar individual a l'acció col·lectiva."
+          "Parlar amb vosaltres.",
+          "Que ens ajudeu a donar a conèixer el projecte entre les persones que atengueu i a la vostra comunitat."
         ]
       }
     },
     {
       "type": "cards",
       "tone": "courses",
-      "band": "white",
+      "band": "soft",
       "id": "cursos",
-      "title": "Quatre àmbits, quatre cursos",
-      "intro": "El dolor i la incertesa tenen moltes cares. Cada curs parteix d'un àmbit: el malestar individual, la prescripció social, l'acció climàtica i el bé comú. Els cursos són en preparació; les rutes ja es poden fer.",
+      "title": "Quin curs orientar",
+      "intro": "Gratuïts i en línia, a fer al seu ritme. Els cursos s'estan preparant; les rutes ja es poden fer.",
       "items": [
         {
           "icon": "lifebuoy",
@@ -195,18 +110,18 @@
       "style": "care",
       "band": "soft",
       "id": "cursos-a-mida",
-      "title": "Cursos adaptables al vostre espai",
+      "title": "Cursos adaptables al vostre servei",
       "paragraphs": [
-        "Podem adequar-los específicament i redefinir-los perquè encaixin encara més amb el vostre espai, de manera que, quan estiguin disponibles, les persones que atengueu els puguin fer tenint-ho present."
+        "Podem adaptar-los al vostre servei perquè encaixin amb les persones que atengueu."
       ]
     },
     {
       "type": "cards",
-      "band": "soft",
+      "band": "white",
       "id": "ruta",
       "tone": "accent",
-      "title": "Una ruta d'exemple",
-      "intro": "Una caminada que surt de la porta d'un espai, com a mostra de format: la de L'Espiral del Prat, un dels espais promotors del projecte. A Camins podeu veure les rutes, cadascuna amb el mapa i la ruta a Wikiloc.",
+      "title": "Una ruta que surt de la porta del vostre servei",
+      "intro": "Una caminada que surt de la porta d'un espai, com la de L'Espiral del Prat, un dels espais promotors. Per al vostre servei, en dissenyaríem una amb vosaltres.",
       "items": [
         {
           "icon": "map-trifold",
@@ -220,7 +135,7 @@
     },
     {
       "type": "list",
-      "band": "white",
+      "band": "soft",
       "id": "donar-ho-a-coneixer",
       "title": "Com donar-ho a conèixer",
       "list_icon": "signpost",
@@ -233,16 +148,16 @@
     {
       "type": "note",
       "style": "care",
-      "band": "soft",
+      "band": "white",
       "id": "condicions",
       "title": "Contractació",
       "paragraphs": [
-        "Si cal contractar-ho, mirem juntes quin procediment encaixa. No és assessorament jurídic."
+        "Si cal contractar-ho, mirem plegats quin procediment encaixa. No és assessorament jurídic."
       ]
     },
     {
       "type": "limits",
-      "band": "white",
+      "band": "soft",
       "id": "limits",
       "title": "Els límits",
       "paragraphs": [
@@ -268,21 +183,29 @@
     },
     {
       "type": "cta",
-      "band": "soft",
+      "band": "white",
       "id": "parlem",
-      "kicker": "Parlem de com ho faríem al vostre servei",
+      "title": "Parlem",
       "paragraphs": [
-        "Us responem. La primera conversa és sense compromís."
+        "Si us interessa, escriviu-nos i en parlem. Us expliquem com ho faríem al vostre servei."
       ],
       "buttons": [
         {
-          "text": "Parlem de com ho faríem al vostre servei",
-          "href": "entitats#demana-proposta"
+          "text": "Escriure per WhatsApp",
+          "href": "https://wa.me/34672863202?text=Hola%2C%20s%C3%B3c%20d%27una%20administraci%C3%B3%20o%20servei%20p%C3%BAblic%20i%20m%27interessa%20Camins%20d%27Esperan%C3%A7a."
+        },
+        {
+          "text": "Escriure un correu",
+          "href": "mailto:esperanza@elarasocial.com?subject=Camins%20per%20a%20administracions%20i%20serveis%20p%C3%BAblics",
+          "aria": "Escriure un correu (obre un correu)"
         },
         {
           "text": "Curs a mida",
           "href": "entitats-curs-a-mida"
         }
+      ],
+      "after": [
+        "672 86 32 02 · esperanza@elarasocial.com"
       ]
     }
   ]

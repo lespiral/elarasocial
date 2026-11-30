@@ -1,71 +1,20 @@
 {
-  "title": "Para escuelas y proyectos educativos",
+  "title": "Un recurso gratuito para maestros, educadores y familias",
   "kicker": "Para escuelas y proyectos educativos",
-  "lead": "Para maestros, educadores y familias: cursos gratuitos y rutas a pie que salen de la puerta del centro.",
-  "description": "Para maestros, educadores y familias: cursos gratuitos y rutas a pie que salen de la puerta del centro.",
+  "lead": "Rutas a pie que salen de la puerta del centro y cursos en línea que estamos preparando, todo gratuito. Para maestros, educadores y familias.",
+  "description": "Rutas a pie que salen de la puerta del centro y cursos en línea que estamos preparando, todo gratuito. Para maestros, educadores y familias.",
   "section": "entidades",
   "actions": [
     {
-      "text": "Hablemos de cómo lo haríamos en vuestro centro educativo",
-      "href": "entidades#pide-propuesta"
+      "text": "Hablamos de cómo lo haríamos en vuestro centro",
+      "href": "#parlem"
     },
     {
-      "text": "Entrar en Caminos",
-      "href": "#entra-a-camins"
+      "text": "Ver Camins d'Esperança",
+      "href": "https://esperanzaactiva.org/"
     }
   ],
   "sections": [
-    {
-      "type": "ribbon",
-      "band": "white",
-      "id": "proposta",
-      "label": "Propuesta",
-      "text": "Página informativa para cualquier centro educativo o proyecto educativo."
-    },
-    {
-      "type": "list",
-      "band": "white",
-      "id": "en-una-mirada",
-      "title": "Cómo es nuestra propuesta",
-      "list_icon": "check",
-      "items": [
-        "**Gratuito** para las personas, sin lista de espera.",
-        "**Sin ningún circuito nuevo**: solo hay que orientar.",
-        "Cursos en línea y **caminatas que salen de la puerta** de vuestro espacio.",
-        "**No sustituye** ninguna atención ni proyecto que ya hacéis."
-      ]
-    },
-    {
-      "type": "infografia",
-      "name": "administracio",
-      "band": "soft",
-      "id": "cami",
-      "title": "Qué pasa cuando una persona llega a vuestro centro educativo",
-      "intro": "El desgaste actual no es solo individual, es estructural. Desde vuestro centro orientáis hacia El Trabajo que Reconecta.",
-      "edifici": "escola",
-      "lloc": "centro educativo"
-    },
-    {
-      "type": "text",
-      "band": "white",
-      "html": true,
-      "id": "set-passes",
-      "title": "Por dónde pasa una persona: los 7 pasos",
-      "infografia": "7-passes",
-      "variant": "persones",
-      "paragraphs": [
-        "Una breve explicación, una práctica guiada y una caminata de reflexión, desde Lo que amo hasta El siguiente paso posible."
-      ],
-      "list": [
-        "<strong>\"Amo… / Me encanta…\":</strong> Volver a la raíz: reconocer lo que te nutre y te da fuerza.",
-        "<strong>\"Me gustaría dar las gracias a…\":</strong> Abrir la gratitud hacia los demás y recordar la interdependencia.",
-        "<strong>\"Cuando miro el futuro, mis preocupaciones incluyen…\":</strong> Dar espacio a lo que inquieta con honestidad y ternura.",
-        "<strong>\"Lo que me inspira es…\":</strong> Ensanchar la mirada: dejar entrar aire, perspectiva y sentido.",
-        "<strong>\"Lo que espero profundamente es…\":</strong> Escuchar la esperanza profunda como una dirección interna (aunque sea sutil).",
-        "<strong>\"Un papel que me gustaría tener es…\":</strong> Reconocer qué tipo de presencia quieres aportar al mundo (y a tu vida).",
-        "<strong>\"Un paso que daré la semana que viene es…\":</strong> Aterrizar la espiral en un gesto realista, coherente y amable."
-      ]
-    },
     {
       "type": "flow",
       "band": "soft",
@@ -75,91 +24,54 @@
       "items": [
         {
           "icon": "signpost",
-          "title": "Recibe la orientación en vuestro espacio",
-          "text": "Con un cartel, un QR o una página propia de vuestro centro, que podéis enviar por correo o poner en vuestra web."
+          "title": "Recibe la orientación en vuestro centro",
+          "text": "Un maestro, un educador o la AFA le habla del recurso y le enseña cómo acceder."
         },
         {
           "icon": "headphones",
           "title": "Hace la práctica",
-          "text": "Guiada, de unos 15 minutos, en casa. Puede ser una que ya tenemos o una que valoramos crear para que encaje con vuestro espacio."
+          "text": "Guiada, de unos 15 minutos, donde esté bien: en casa, en el mismo centro o en un banco cercano."
         },
         {
           "icon": "person-simple-walk",
-          "title": "Camina desde vuestro espacio",
-          "text": "A su ritmo, por una ruta que ya tenemos o por una creada a medida: de distintas longitudes o pasando por diferentes espacios."
+          "title": "Camina desde vuestro centro",
+          "text": "La ruta sale de vuestra puerta, a pie y a su ritmo."
         },
         {
           "icon": "sparkle",
-          "title": "Vuelve con una nueva mirada",
-          "text": "Una nueva comprensión y un paso decidido para su día a día y para la relación con vuestro espacio."
+          "title": "Vuelve con una mirada nueva",
+          "text": "Y, si quiere, con un paso para su día a día."
         }
       ]
     },
     {
-      "type": "feature",
-      "band": "white",
-      "id": "entra-a-camins",
-      "variant": "dark",
-      "pill": "Qué ve quien entra hoy",
-      "title": "Entrad en Caminos de Esperanza [Activa]",
-      "paragraphs": [
-        "Esto es lo que encuentra hoy cualquier persona que se entera del proyecto por la calle y entra.",
-        "El botón os lleva a Caminos: las rutas a pie y los cuatro cursos, del malestar individual al cambio climático, la prescripción social y el bien común."
-      ],
-      "buttons": [
-        {
-          "text": "Ver Caminos de Esperanza [Activa]",
-          "href": "https://esperanzaactiva.org/"
-        }
-      ],
-      "side": {
-        "title": "Dos webs, una por idioma",
-        "items": [
-          {
-            "title": "esperançaactiva.cat",
-            "text": "Camins d'Esperança [Activa], en catalán",
-            "href": "https://xn--esperanaactiva-mjb.cat/"
-          },
-          {
-            "title": "esperanzaactiva.org",
-            "text": "Caminos de Esperanza [Activa], en castellano",
-            "href": "https://esperanzaactiva.org/"
-          }
-        ]
-      },
-      "notice": {
-        "label": "Importante",
-        "text": "Esta es la propuesta abierta a todo el mundo, que no pasa por ningún centro ni entidad. La página para vuestro centro —diseño, maquetación y qué dice y qué no— la acordaríamos con vosotros."
-      }
-    },
-    {
       "type": "gains",
-      "band": "soft",
+      "band": "white",
       "id": "ganais-pedimos",
       "title": "Qué ganáis y qué os pedimos",
       "gain": {
         "title": "Qué ganáis",
         "items": [
-          "Un recurso que puede ser gratuito para las personas que atendéis y sin lista de espera.",
-          "Algo concreto que ofrecer a quien atendéis, cerca de casa.",
-          "Solo hace falta orientar: el resto lo hace cada persona a su ritmo."
+          "Un recurso gratuito para las personas de vuestro centro, sin lista de espera.",
+          "Solo hace falta orientar: no hay ningún circuito nuevo para vuestro equipo.",
+          "No sustituye vuestro trabajo: suma."
         ]
       },
       "ask": {
         "title": "Qué os pedimos",
         "items": [
-          "Hablar con vosotros y que nos ayudéis a visibilizar y dar a conocer este proyecto a las personas que atendéis y a vuestra comunidad, para empoderarlas y ayudarlas a pasar del malestar individual a la acción colectiva.",
-          "Para ser centro colaborador, lo concretamos juntos."
+          "Hablar con vosotros.",
+          "Que nos ayudéis a dar a conocer el proyecto entre las personas que atendéis y en vuestra comunidad."
         ]
       }
     },
     {
       "type": "cards",
       "tone": "courses",
-      "band": "white",
+      "band": "soft",
       "id": "cursos",
       "title": "Qué curso orientar",
-      "intro": "Los cursos están en preparación; las rutas ya se pueden hacer.",
+      "intro": "Gratuitos y en línea, para hacer a su ritmo. Los cursos se están preparando; las rutas ya se pueden hacer.",
       "items": [
         {
           "icon": "lifebuoy",
@@ -198,18 +110,18 @@
       "style": "care",
       "band": "soft",
       "id": "cursos-a-mida",
-      "title": "Cursos adaptables a vuestro espacio",
+      "title": "Cursos adaptables a vuestro centro",
       "paragraphs": [
-        "Podemos adecuarlos específicamente y redefinirlos para que encajen aún más con vuestro espacio, de modo que, cuando estén disponibles, las personas que atendéis puedan hacerlos teniendo esto presente."
+        "Podemos adaptarlos a vuestro centro para que encajen con las personas de vuestro centro."
       ]
     },
     {
       "type": "cards",
-      "band": "soft",
+      "band": "white",
       "id": "ruta",
       "tone": "accent",
-      "title": "Rutas desde centros educativos",
-      "intro": "Las caminatas de \"Cuando cuidarnos es una tarea colectiva\" salen de la puerta de espacios donde la gente se encuentra, también de centros educativos. Para vuestro centro, diseñaríamos una con vosotros.",
+      "title": "Una ruta que sale de la puerta de vuestro centro",
+      "intro": "Las caminatas salen de la puerta de espacios donde la gente se encuentra, también de centros educativos, como las de Girona. Para vuestro centro, diseñaríamos una con vosotros.",
       "items": [
         {
           "icon": "map-trifold",
@@ -223,7 +135,7 @@
     },
     {
       "type": "list",
-      "band": "white",
+      "band": "soft",
       "id": "donar-ho-a-coneixer",
       "title": "Cómo darlo a conocer",
       "list_icon": "signpost",
@@ -236,7 +148,7 @@
     {
       "type": "note",
       "style": "care",
-      "band": "soft",
+      "band": "white",
       "id": "condicions",
       "title": "Condiciones",
       "paragraphs": [
@@ -245,7 +157,7 @@
     },
     {
       "type": "limits",
-      "band": "white",
+      "band": "soft",
       "id": "limits",
       "title": "Los límites",
       "paragraphs": [
@@ -271,16 +183,21 @@
     },
     {
       "type": "cta",
-      "band": "soft",
+      "band": "white",
       "id": "parlem",
-      "kicker": "Hablemos de cómo lo haríamos en vuestro centro educativo",
+      "title": "Hablamos",
       "paragraphs": [
-        "Os respondemos. La primera conversación es sin compromiso."
+        "Si os interesa, escribidnos y lo hablamos. Os explicamos cómo lo haríamos en vuestro centro."
       ],
       "buttons": [
         {
-          "text": "Hablemos de cómo lo haríamos en vuestro centro educativo",
-          "href": "entidades#pide-propuesta"
+          "text": "Escribir por WhatsApp",
+          "href": "https://wa.me/34672863202?text=Hola%2C%20soy%20de%20un%20centro%20educativo%20y%20me%20interesa%20Camins%20d%27Esperan%C3%A7a."
+        },
+        {
+          "text": "Escribir un correo",
+          "href": "mailto:esperanza@elarasocial.com?subject=Camins%20para%20centros%20educativos",
+          "aria": "Escribir un correo (abre un correo)"
         },
         {
           "text": "Centro colaborador",
@@ -290,6 +207,9 @@
           "text": "Curso a medida",
           "href": "entidades-curso-a-medida"
         }
+      ],
+      "after": [
+        "672 86 32 02 · esperanza@elarasocial.com"
       ]
     }
   ],

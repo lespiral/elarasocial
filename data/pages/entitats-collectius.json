@@ -1,61 +1,20 @@
 {
-  "title": "Per a entitats, col·lectius i espais afins",
+  "title": "Un recurs gratuït per a les persones que passen pel vostre espai",
   "kicker": "Per a entitats, col·lectius i espais afins",
-  "lead": "Si el vostre espai treballa pel bé comú, l'economia social i solidària, la cura del clima o l'atenció a persones, podeu oferir un camí gratuït a qui hi passa i, si voleu, acompanyar el vostre equip.",
-  "description": "Si el vostre espai treballa pel bé comú, l'economia social i solidària, la cura del clima o l'atenció a persones, podeu oferir un camí gratuït a qui hi passa i, si voleu, acompanyar el vostre equip.",
+  "lead": "Si el vostre espai treballa pel bé comú, l'economia social i solidària o la cura del clima, podeu oferir un camí gratuït a qui hi passa.",
+  "description": "Si el vostre espai treballa pel bé comú, l'economia social i solidària o la cura del clima, podeu oferir un camí gratuït a qui hi passa.",
   "section": "entitats",
   "actions": [
     {
       "text": "Parlem de com ho faríem al vostre espai",
-      "href": "entitats#demana-proposta"
+      "href": "#parlem"
     },
     {
-      "text": "Veure la ruta",
-      "href": "entitats/camins#persones-reben"
+      "text": "Veure Camins d'Esperança",
+      "href": "https://xn--esperanaactiva-mjb.cat/"
     }
   ],
   "sections": [
-    {
-      "type": "ribbon",
-      "band": "white",
-      "id": "exemple",
-      "label": "Exemple de format",
-      "text": "Mostra com podria ser per al vostre sector."
-    },
-    {
-      "type": "flow",
-      "band": "soft",
-      "id": "cami",
-      "vertical": true,
-      "title": "Un camí que passa pel vostre espai",
-      "items": [
-        {
-          "icon": "cloud-rain",
-          "title": "El dolor i la incertesa"
-        },
-        {
-          "icon": "house",
-          "title": "El vostre espai"
-        },
-        {
-          "icon": "compass",
-          "title": "Claredat, suport i acció"
-        },
-        {
-          "icon": "sun",
-          "title": "Esperança Activa sostinguda per la comunitat"
-        }
-      ],
-      "after": [
-        "Una breu explicació, una pràctica guiada i una caminada de reflexió, des d'Allò que estimo fins a El següent pas possible."
-      ],
-      "buttons": [
-        {
-          "text": "Veure les 7 passes a Camins",
-          "href": "https://xn--esperanaactiva-mjb.cat/"
-        }
-      ]
-    },
     {
       "type": "flow",
       "band": "soft",
@@ -66,22 +25,22 @@
         {
           "icon": "signpost",
           "title": "Rep l'orientació al vostre espai",
-          "text": "Amb un cartell, un QR o una pàgina pròpia del vostre espai, que podeu enviar per correu o posar a la vostra web."
+          "text": "Una persona de l'espai li parla del recurs i li ensenya com accedir-hi."
         },
         {
           "icon": "headphones",
           "title": "Fa la pràctica",
-          "text": "Guiada, d'uns 15 minuts, a casa. Pot ser una que ja tenim o una que valorem crear perquè encaixi amb el vostre espai."
+          "text": "Guiada, d'uns 15 minuts, allà on estigui bé: a casa, al mateix espai o en un banc a prop."
         },
         {
           "icon": "person-simple-walk",
           "title": "Camina des del vostre espai",
-          "text": "Al seu ritme, per una ruta que ja tenim o per una de creada a mida: de diverses llargades o passant per diferents espais."
+          "text": "La ruta surt de la vostra porta, a peu i al seu ritme."
         },
         {
           "icon": "sparkle",
-          "title": "Torna amb una nova mirada",
-          "text": "Una nova comprensió i una passa decidida per al seu dia a dia i per a la relació amb el vostre espai."
+          "title": "Torna amb una mirada nova",
+          "text": "I, si vol, amb un pas per al seu dia a dia."
         }
       ]
     },
@@ -93,16 +52,16 @@
       "gain": {
         "title": "Què hi guanyeu",
         "items": [
-          "Un recurs que pot ser gratuït per a les persones que atengueu i sense llista d'espera.",
-          "Alguna cosa concreta a oferir a qui atenen, a prop de casa.",
-          "Només cal orientar: la resta ho fa cada persona al seu ritme."
+          "Un recurs gratuït per a les persones que passen pel vostre espai.",
+          "Només cal orientar: no hi ha cap circuit nou per al vostre equip.",
+          "No substitueix la vostra atenció: hi suma."
         ]
       },
       "ask": {
         "title": "Què us demanem",
         "items": [
-          "Parlar amb vosaltres i que ens ajudeu a visibilitzar i donar a conèixer aquest projecte a les persones que atengueu i a la vostra comunitat, per empoderar-les i ajudar-les a passar del malestar individual a l'acció col·lectiva.",
-          "Per ser centre col·laborador, ho concretem plegats."
+          "Parlar amb vosaltres.",
+          "Que ens ajudeu a donar a conèixer el projecte entre les persones que atengueu i a la vostra comunitat."
         ]
       }
     },
@@ -112,7 +71,7 @@
       "band": "soft",
       "id": "cursos",
       "title": "Quin curs orientar",
-      "intro": "Els cursos són en preparació; les rutes ja es poden fer.",
+      "intro": "Gratuïts i en línia, a fer al seu ritme. Els cursos s'estan preparant; les rutes ja es poden fer.",
       "items": [
         {
           "icon": "lifebuoy",
@@ -153,7 +112,7 @@
       "id": "cursos-a-mida",
       "title": "Cursos adaptables al vostre espai",
       "paragraphs": [
-        "Podem adequar-los específicament i redefinir-los perquè encaixin encara més amb el vostre espai, de manera que, quan estiguin disponibles, les persones que atengueu els puguin fer tenint-ho present."
+        "Podem adaptar-los al vostre espai perquè encaixin amb les persones que passen pel vostre espai."
       ]
     },
     {
@@ -161,8 +120,8 @@
       "band": "white",
       "id": "ruta",
       "tone": "accent",
-      "title": "Una ruta d'exemple",
-      "intro": "Rutes de dos espais promotors del projecte, com a mostra de format: una caminada que surt de la porta de l'espai.",
+      "title": "Una ruta que surt de la porta del vostre espai",
+      "intro": "Per al vostre espai, en dissenyaríem una amb vosaltres.",
       "items": [
         {
           "icon": "map-trifold",
@@ -183,16 +142,18 @@
       ]
     },
     {
-      "type": "list",
+      "type": "text",
       "band": "soft",
       "id": "donar-ho-a-coneixer",
+      "html": true,
       "title": "Com donar-ho a conèixer",
       "list_icon": "signpost",
-      "items": [
-        "Orientar sense cap acord.",
+      "list": [
         "Fer-vos centre col·laborador: pàgina pròpia a Camins (per a espais afins).",
-        "Acompanyament a l'equip: Burnout i El Treball que Reconnecta (4 × 2 h), amb preu a mida.",
         "Un curs a mida, si teniu recursos propis."
+      ],
+      "after": [
+        "Si voleu també acompanyar el vostre equip, ho trobareu a <a href=\"/entitats/\">Elara Social</a>."
       ]
     },
     {
@@ -223,16 +184,21 @@
     },
     {
       "type": "cta",
-      "band": "white",
+      "band": "soft",
       "id": "parlem",
-      "kicker": "Parlem de com ho faríem al vostre espai",
+      "title": "Parlem",
       "paragraphs": [
-        "Us responem. La primera conversa és sense compromís."
+        "Si us interessa, escriviu-nos i en parlem. Us expliquem com ho faríem al vostre espai."
       ],
       "buttons": [
         {
-          "text": "Parlem de com ho faríem al vostre espai",
-          "href": "entitats#demana-proposta"
+          "text": "Escriure per WhatsApp",
+          "href": "https://wa.me/34672863202?text=Hola%2C%20s%C3%B3c%20d%27una%20entitat%20o%20espai%20i%20m%27interessa%20Camins%20d%27Esperan%C3%A7a."
+        },
+        {
+          "text": "Escriure un correu",
+          "href": "mailto:esperanza@elarasocial.com?subject=Camins%20per%20a%20entitats%20i%20col%C2%B7lectius",
+          "aria": "Escriure un correu (obre un correu)"
         },
         {
           "text": "Centre col·laborador",
@@ -242,6 +208,9 @@
           "text": "Administracions i serveis",
           "href": "entitats-administracio"
         }
+      ],
+      "after": [
+        "672 86 32 02 · esperanza@elarasocial.com"
       ]
     }
   ]
