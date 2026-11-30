@@ -99,9 +99,9 @@
           "text": "Recursos de autocuidado y estabilidad para acompañar emociones difíciles."
         },
         {
-          "icon": "tree",
-          "title": "Mirar la naturaleza",
-          "text": "Prácticas inspiradas en la naturaleza y en lo que sabemos hacer juntos."
+          "icon": "users-three",
+          "title": "Sentirnos parte",
+          "text": "Prácticas para mirarlo en conjunto y recordar que formamos parte de algo más grande."
         },
         {
           "icon": "path",
@@ -122,8 +122,8 @@
           "title": "Puedes parar"
         },
         {
-          "icon": "flower-lotus",
-          "title": "Puedes respirar"
+          "icon": "arrow",
+          "title": "Puedes saltarte una práctica"
         },
         {
           "icon": "heart",

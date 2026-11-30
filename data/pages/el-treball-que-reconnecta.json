@@ -119,9 +119,9 @@
           "text": "Recursos d’autocura i estabilitat per acompanyar emocions difícils."
         },
         {
-          "icon": "tree",
-          "title": "Mirar la natura",
-          "text": "Pràctiques inspirades en la natura i en el que sabem fer plegats."
+          "icon": "users-three",
+          "title": "Sentir-nos part",
+          "text": "Pràctiques per mirar-ho en conjunt i recordar que formem part d’alguna cosa més gran."
         },
         {
           "icon": "path",
@@ -142,8 +142,8 @@
           "title": "Pots parar"
         },
         {
-          "icon": "flower-lotus",
-          "title": "Pots respirar"
+          "icon": "arrow",
+          "title": "Pots saltar-te una pràctica"
         },
         {
           "icon": "heart",
