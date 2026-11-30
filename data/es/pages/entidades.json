@@ -99,7 +99,7 @@
       "band": "white",
       "id": "propuestas",
       "title": "Cómo son las propuestas",
-      "intro": "Dos grupos de propuestas, del equipo a las personas que atendéis. Una es gratuita para ellas: Caminos de Esperanza [Activa].",
+      "intro": "Dos grupos de propuestas, del equipo a las personas que atendéis. Una es gratuita para ellas: Camins d'Esperança.",
       "items": [
         {
           "id": "prop-burnout",
@@ -179,10 +179,10 @@
           "id": "prop-camins",
           "open": true,
           "kicker": "Para las personas que atendéis",
-          "title": "Caminos de Esperanza [Activa] para las personas que atendéis",
+          "title": "Camins d'Esperança para las personas que atendéis",
           "summary": "Cursos en línea y caminatas que salen de vuestro espacio. Solo hace falta orientar.",
           "scene": "ruta",
-          "text": "Caminos de Esperanza son cursos en línea gratuitos, que se están preparando, y caminatas que salen de la puerta de vuestro espacio. Vosotros solo orientáis; cada persona lo hace a su ritmo.",
+          "text": "Camins d'Esperança son cursos en línea gratuitos, que se están preparando, y caminatas que salen de la puerta de vuestro espacio. Vosotros solo orientáis; cada persona lo hace a su ritmo.",
           "rows": [
             [
               "Precio",

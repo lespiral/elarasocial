@@ -98,7 +98,7 @@
       "band": "white",
       "id": "propostes",
       "title": "Com són les propostes",
-      "intro": "Dos grups de propostes, de l'equip a les persones que atengueu. Una és gratuïta per a elles: Camins d'Esperança [Activa].",
+      "intro": "Dos grups de propostes, de l'equip a les persones que ateneu. Una és gratuïta per a elles: Camins d'Esperança.",
       "items": [
         {
           "id": "prop-burnout",
@@ -177,8 +177,8 @@
         {
           "id": "prop-camins",
           "open": true,
-          "kicker": "Per a les persones que atengueu",
-          "title": "Camins d'Esperança [Activa] per a les persones que atengueu",
+          "kicker": "Per a les persones que ateneu",
+          "title": "Camins d'Esperança per a les persones que ateneu",
           "summary": "Cursos en línia i caminades que surten del vostre espai. Només cal orientar.",
           "scene": "ruta",
           "text": "Camins d'Esperança són cursos en línia gratuïts, que s'estan preparant, i caminades que surten de la porta del vostre espai. Vosaltres només orienteu; cada persona ho fa al seu ritme.",
@@ -201,7 +201,7 @@
           "tag": "Gratuït per a les persones · Properament",
           "group": {
             "id": "atenen",
-            "title": "Per a les persones que atengueu",
+            "title": "Per a les persones que ateneu",
             "text": "Un recurs gratuït que només cal orientar."
           }
         }

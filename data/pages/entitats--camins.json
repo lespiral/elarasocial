@@ -1,13 +1,13 @@
 {
-  "title": "Doneu a les persones que atenen alguna cosa concreta a fer",
-  "kicker": "Camins d'Esperança [Activa] per a entitats",
-  "lead": "Esperança Activa són cursos en línia gratuïts i caminades que surten de la porta del vostre espai. Vosaltres només orienteu; cada persona ho fa al seu ritme.",
-  "description": "Cursos en línia gratuïts i caminades que surten de la porta del vostre espai: com ho fa una persona, què hi guanyeu i què us demanem.",
+  "title": "Un recurs gratuït per recomanar a les persones que ateneu",
+  "kicker": "Camins d'Esperança per a entitats",
+  "lead": "Cursos en línia gratuïts i caminades que surten de la porta del vostre espai. Vosaltres només orienteu; cada persona ho fa al seu ritme.",
+  "description": "Cursos en línia gratuïts i caminades que surten de la porta del vostre espai. Vosaltres només orienteu; cada persona ho fa al seu ritme.",
   "section": "entitats",
   "actions": [
     {
-      "text": "Veure què rebran les persones",
-      "href": "#persones-reben"
+      "text": "Veure el recurs per al vostre espai",
+      "href": "#portes"
     },
     {
       "text": "Parlem de la vostra entitat",
@@ -15,69 +15,6 @@
     }
   ],
   "sections": [
-    {
-      "type": "flow",
-      "vertical": true,
-      "band": "white",
-      "id": "persones-reben",
-      "title": "Com ho fa una persona",
-      "animated": true,
-      "items": [
-        {
-          "icon": "map-trifold",
-          "title": "Escriu on viu",
-          "text": "Un poble, una ciutat o una adreça, o la seva ubicació."
-        },
-        {
-          "icon": "signpost",
-          "title": "Veu les rutes properes",
-          "text": "Per a cada curs, les rutes que comencen més a prop."
-        },
-        {
-          "icon": "person-simple-walk",
-          "title": "Tria un curs i camina",
-          "text": "El curs en línia al seu ritme i la ruta a peu."
-        }
-      ],
-      "after": [
-        "Si el poble encara no té ruta, Camins ho diu clarament. Els cursos en línia es poden fer des de qualsevol lloc."
-      ],
-      "buttons": [
-        {
-          "text": "Veure les rutes a Camins d'Esperança [Activa]",
-          "href": "https://xn--esperanaactiva-mjb.cat/ciutats/"
-        }
-      ]
-    },
-    {
-      "type": "flow",
-      "band": "soft",
-      "id": "com-ho-viuria",
-      "title": "Com ho viuria una persona del vostre espai",
-      "items": [
-        {
-          "icon": "signpost",
-          "title": "Rep l'orientació al vostre espai",
-          "text": "Amb un cartell, un QR o una pàgina pròpia del vostre servei, que podeu enviar per correu o posar a la vostra web."
-        },
-        {
-          "icon": "headphones",
-          "title": "Fa la pràctica",
-          "text": "Guiada, d'uns 15 minuts, a casa. Pot ser una que ja tenim o una que valorem crear perquè encaixi amb el vostre espai."
-        },
-        {
-          "icon": "person-simple-walk",
-          "title": "Camina des del vostre espai",
-          "text": "Al seu ritme, per una ruta que ja tenim o per una de creada a mida: de diverses llargades o passant per diferents espais."
-        },
-        {
-          "icon": "sparkle",
-          "title": "Torna amb una nova mirada",
-          "text": "Una nova comprensió i una passa decidida per al seu dia a dia i per a la relació amb el vostre espai."
-        }
-      ],
-      "animated": true
-    },
     {
       "type": "doors",
       "band": "white",
@@ -119,106 +56,9 @@
       ]
     },
     {
-      "type": "gains",
-      "band": "soft",
-      "id": "guanyeu-demanem",
-      "title": "Què hi guanyeu i què us demanem",
-      "gain": {
-        "title": "Què hi guanyeu",
-        "items": [
-          "Un recurs que pot ser gratuït per a les persones que atengueu i sense llista d'espera.",
-          "Alguna cosa concreta a oferir a qui atenen, a prop de casa.",
-          "Només cal orientar: la resta ho fa cada persona al seu ritme."
-        ]
-      },
-      "ask": {
-        "title": "Què us demanem",
-        "items": [
-          "Parlar amb vosaltres i que ens ajudeu a visibilitzar i donar a conèixer aquest projecte a les persones que atengueu i a la vostra comunitat, per empoderar-les i ajudar-les a passar del malestar individual a l'acció col·lectiva.",
-          "Per ser centre col·laborador, ho concretem plegats."
-        ]
-      }
-    },
-    {
-      "type": "cards",
-      "tone": "compact",
-      "band": "white",
-      "id": "cursos",
-      "title": "Els quatre cursos",
-      "intro": "Gratuïts i en línia, a fer al seu ritme. Els cursos són en preparació; les rutes ja es poden fer.",
-      "items": [
-        {
-          "icon": "lifebuoy",
-          "badge": "Malestar individual",
-          "title": "Quan la vida et desborda",
-          "text": "Ansietat, dol, conflictes i cansament emocional"
-        },
-        {
-          "icon": "users-three",
-          "badge": "Prescripció social",
-          "title": "Quan cuidar-nos és una tasca col·lectiva",
-          "text": "Suport mutu, xarxes de cura i necessitat de connexió"
-        },
-        {
-          "icon": "globe",
-          "badge": "Acció climàtica",
-          "title": "Quan el món et preocupa",
-          "text": "Crisi climàtica, ecoansietat i futur incert"
-        },
-        {
-          "icon": "house",
-          "badge": "Bé comú",
-          "title": "Quan sostenir la vida es fa difícil",
-          "text": "Feina, habitatge, precarietat i incertesa econòmica"
-        }
-      ],
-      "buttons": [
-        {
-          "text": "Veure tots els cursos a Camins",
-          "href": "https://xn--esperanaactiva-mjb.cat/"
-        }
-      ]
-    },
-    {
-      "type": "note",
-      "style": "care",
-      "band": "soft",
-      "id": "cursos-a-mida",
-      "title": "Cursos adaptables al vostre espai",
-      "paragraphs": [
-        "Podem adequar-los específicament i redefinir-los perquè encaixin encara més amb el vostre espai, de manera que, quan estiguin disponibles, les persones que atengueu els puguin fer tenint-ho present."
-      ]
-    },
-    {
-      "type": "limits",
-      "band": "soft",
-      "id": "limits",
-      "title": "Els límits",
-      "paragraphs": [
-        "No és teràpia ni un servei d'urgències. Si algú necessita un acompanyament més profund, Elara Social forma part de L'Espiral, on hi ha psicòlegs, terapeutes i tallers: podem encaminar-lo o oferir-li aquests serveis. En una urgència, orienteu cap al 061 o el 112."
-      ],
-      "buttons": [
-        {
-          "text": "L'Espiral",
-          "note": "Psicòlegs, terapeutes i acompanyament emocional",
-          "href": "https://lespiral.cat/"
-        },
-        {
-          "text": "061",
-          "note": "Salut Respon (només Catalunya)",
-          "href": "tel:061"
-        },
-        {
-          "text": "112",
-          "note": "Emergències",
-          "href": "tel:112"
-        }
-      ]
-    },
-    {
       "type": "cards",
       "tone": "accent",
-      "band": "white",
+      "band": "soft",
       "id": "mes-enlla",
       "title": "Si voleu anar més enllà",
       "intro": "Tres maneres de fer-ho, de menys a més compromís. Podeu parar quan vulgueu.",
@@ -249,7 +89,7 @@
     },
     {
       "type": "contact",
-      "band": "soft",
+      "band": "white",
       "id": "parlem",
       "title": "Parlem de com ho faríem al vostre espai",
       "paragraphs": [
