@@ -1,6 +1,9 @@
 {
   "title": "7 passes cap a l’Esperança Activa",
-  "metafora": {"name": "passes", "text": "Set passes petites, d’una en una, per travessar allò que et preocupa."},
+  "metafora": {
+    "name": "passes",
+    "text": "Set passes petites, d’una en una, per travessar allò que et preocupa."
+  },
   "kicker": "4 mini-cursos gratuïts online",
   "lead": "Un recorregut gratuït inspirat en l’Espiral d’El Treball que Reconnecta.",
   "description": "Les 7 passes cap a l’Esperança Activa són un recorregut gratuït inspirat en l’Espiral d’El Treball que Reconnecta.",
@@ -45,7 +48,7 @@
             "Exploraràs què voldries cuidar, quins suports existeixen, quin paper pots tenir dins d’una resposta més col·lectiva i quin primer pas és possible per a tu."
           ],
           "href": "https://espiral-elara-social.thinkific.com/products/courses/Quan-sostenir-la-vida-es-fa-difIcil-7-passes-esperanca-activa",
-          "button": "Accedeix a «Quan sostenir la vida es fa difícil»"
+          "button": "Accedeix a \"Quan sostenir la vida es fa difícil\""
         },
         {
           "title": "Quan el futur del planeta et preocupa",
@@ -60,7 +63,7 @@
             "La proposta és reconnectar amb allò que estimes del món viu i explorar quin lloc pots ocupar dins d’una resposta que necessàriament és compartida."
           ],
           "href": "https://espiral-elara-social.thinkific.com/products/courses/Quan-el-mon-et-preocupa-7-passes-esperanca-activa",
-          "button": "Accedeix a «Quan el futur del planeta et preocupa»"
+          "button": "Accedeix a \"Quan el futur del planeta et preocupa\""
         },
         {
           "title": "Quan cuidar-nos és una tasca col·lectiva",
@@ -75,7 +78,7 @@
             "Exploraràs els vincles, els recursos i les formes de suport que poden formar part de la resposta, tant per cuidar-te com per contribuir a construir entorns més cuidadors."
           ],
           "href": "https://espiral-elara-social.thinkific.com/products/courses/Quan-cuidar-nos-es-una-tasca-col-lectiva-7-passes-esperanca-activa",
-          "button": "Accedeix a «Quan cuidar-nos és una tasca col·lectiva»"
+          "button": "Accedeix a \"Quan cuidar-nos és una tasca col·lectiva\""
         },
         {
           "title": "Quan la vida et desborda",
@@ -90,7 +93,7 @@
             "No es tracta de solucionar-ho tot en set passes, sinó de reconnectar amb allò que et sosté, aclarir què et preocupa i trobar un següent pas possible."
           ],
           "href": "https://espiral-elara-social.thinkific.com/products/courses/Quan-la-vida-et-desborda-ansietat-malestar-emocional-7-passes-cap-esperanca-activa",
-          "button": "Accedeix a «Quan la vida et desborda»"
+          "button": "Accedeix a \"Quan la vida et desborda\""
         }
       ]
     },

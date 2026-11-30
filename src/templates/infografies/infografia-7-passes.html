@@ -1,4 +1,4 @@
-{# infografia-7-passes.html: l'espiral de les 7 passes, amb les frases d'Elara i els tres moments de cada passa (pràctica, caminada i, opcional, un àudio de tancament). A partir de la de Camins, amb els colors d'Elara. Per pàgina: «variant» de la secció (persones o organitzacions). #}
+{# infografia-7-passes.html: l'espiral de les 7 passes, amb les frases d'Elara i els tres moments de cada passa (pràctica, caminada i, opcional, un àudio de tancament). A partir de la de Camins, amb els colors d'Elara. Per pàgina: "variant" de la secció (persones o organitzacions). #}
 <div class="espi" data-espi data-variant="{{ s.variant|default('persones') }}">
   <div class="espi__grid">
     <div class="espi__scene" role="group" aria-label="L'espiral de les 7 passes; cada passa té tres moments">
@@ -153,7 +153,7 @@
   var NAMES = ["M’encanta… M’estimo…", "Donar les gràcies a…", "Quan miro el futur…", "El que m’inspira…",
     "El que espero profundament…", "Un paper que m’agradaria tenir…", "Un pas que faré…"];
   var PHRASES = {
-    // Pàgina «7 passes cap a l'Esperança Activa» (El recorregut en 7 passes)
+    // Pàgina "7 passes cap a l'Esperança Activa" (El recorregut en 7 passes)
     persones: ["M’encanta… / M’estimo…", "M’agradaria donar les gràcies a…", "Quan miro el futur, les meves preocupacions inclouen…",
       "El que m’inspira és…", "El que espero profundament és…", "Un paper que m’agradaria tenir és…", "Un pas que faré la setmana vinent és…"],
     // Pàgina per a organitzacions i comunitats (Com seria l'experiència)
@@ -226,7 +226,7 @@
   function geometry(W) {
     var g = { W: W, lab: W >= LABELS }, size, node;
     if (g.lab) { size = clamp(W * .7, 430, 520); node = 50; g.r0 = .21 * size; g.r1 = .40 * size; }
-    else { size = Math.min(W - 16, 420); node = Math.round(clamp(W * .115, 38, 46)); g.r0 = .24 * size; g.r1 = .415 * size; } // «W - 16»: marge perquè la passa 7 no es talli a la vora (canvi de la web)
+    else { size = Math.min(W - 16, 420); node = Math.round(clamp(W * .115, 38, 46)); g.r0 = .24 * size; g.r1 = .415 * size; } // "W - 16": marge perquè la passa 7 no es talli a la vora (canvi de la web)
     // Amb noms al voltant, el text de la passa va al centre; al mòbil, a sota de l'espiral
     g.H = Math.round(g.lab ? size + 16 : size + 120); g.cx = W / 2; g.cy = g.lab ? g.H / 2 : size / 2 + 6; g.node = node;
     var span = 6 * DTH, n = Math.round((span + TAIL) / STEP), pts = [];

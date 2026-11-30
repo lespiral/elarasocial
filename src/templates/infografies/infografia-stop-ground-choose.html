@@ -1,9 +1,9 @@
-{# infografia-stop-ground-choose.html: el protocol de seguretat Stop–Ground–Choose (aturar, ancorar, triar un pas mínim), a «Practicarem…» de Burnout.
+{# infografia-stop-ground-choose.html: tres passos per als moments de pressió (atura't, ancora't, tria un pas mínim), a "Practicarem…" de Burnout.
    Nova, amb l'estil de les infografies de Camins i els colors d'Elara. #}
 <div class="sgc" data-sgc>
   <div class="sgc__body">
-    <p class="sgc__lh">Protocol de seguretat</p>
-    <div class="sgc__row" role="group" aria-label="Stop–Ground–Choose: aturar, ancorar i triar un pas mínim">
+    <p class="sgc__lh">Tres passos per als moments de pressió</p>
+    <div class="sgc__row" role="group" aria-label="Atura’t, ancora’t i tria un pas mínim">
       <div class="sgc__line" aria-hidden="true"><span class="sgc__fill"></span></div>
     </div>
     <div class="sgc__cap" aria-live="polite"><p class="sgc__ck"></p><p class="sgc__ct"></p></div>
@@ -123,14 +123,14 @@
   if (!root || root.getAttribute("data-ready")) return;
   root.setAttribute("data-ready", "1");
 
-  /* ---------- TEXTOS (els de «Practicarem…» de Burnout; es poden canviar aquí) ---------- */
+  /* ---------- TEXTOS (els de "Practicarem…" de Burnout; es poden canviar aquí) ---------- */
   var STEPS = [
-    { en: "Stop", ca: "Aturar", text: "Micro-pauses d’autocompassió per a moments reals de pressió." },
-    { en: "Ground", ca: "Ancorar", text: "Grounding discret: plantes dels peus, orientació, retorn al cos quan hi ha saturació." },
-    { en: "Choose", ca: "Triar un pas mínim", text: "Traduir valors en intencions observables i passos de 7 dies." }
+    { en: "Atura’t", ca: "una micropausa", text: "Una micropausa d’autocompassió en un moment real de pressió." },
+    { en: "Ancora’t", ca: "torna al cos", text: "Torna al cos amb discreció (plantes dels peus, mirar al voltant) quan hi ha saturació." },
+    { en: "Tria", ca: "un pas mínim", text: "Converteix un valor en una intenció concreta per als propers 7 dies." }
   ];
-  var INTRO = ["Stop–Ground–Choose", "Aturar, ancorar, triar un pas mínim."];
-  var OUTRO = ["Stop–Ground–Choose", "L’autocompassió no ens fa menys compromesos. Ens fa més sostenibles."];
+  var INTRO = ["Atura’t · Ancora’t · Tria", "Tres gestos petits que es poden fer enmig d’una jornada difícil."];
+  var OUTRO = INTRO;
   function kick(i) { return "Pas " + (i + 1) + " de 3 · " + STEPS[i].en; }
 
   var SCENES = [
@@ -159,7 +159,7 @@
   function clamp(v, a, b) { return Math.max(a, Math.min(b, v)); }
 
   row.insertAdjacentHTML("beforeend", STEPS.map(function (s, i) {
-    return '<button type="button" class="sgc__step" data-k="' + i + '" aria-label="' + esc(s.en + ", " + s.ca + ": " + s.text) + '">' +
+    return '<button type="button" class="sgc__step" data-k="' + i + '" aria-label="' + esc(s.en + ": " + s.text) + '">' +
       '<span class="sgc__med"><svg viewBox="0 0 64 64" aria-hidden="true">' + SCENES[i] + '</svg></span>' +
       '<span class="sgc__num" aria-hidden="true">' + (i + 1) + '</span>' +
       '<span class="sgc__en" aria-hidden="true">' + esc(s.en) + '</span><span class="sgc__ca" aria-hidden="true">' + esc(s.ca) + '</span></button>';

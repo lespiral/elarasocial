@@ -209,12 +209,12 @@
       "id": "ruta",
       "tone": "accent",
       "title": "Rutes des de serveis públics de cura",
-      "intro": "Les caminades de «Quan la vida et desborda» surten de serveis públics de cura, inspirades en les Rutes Saludables del PAFES. Per al vostre centre, en dissenyaríem una amb vosaltres.",
+      "intro": "Les caminades de \"Quan la vida et desborda\" surten de serveis públics de cura, inspirades en les Rutes Saludables del PAFES. Per al vostre centre, en dissenyaríem una amb vosaltres.",
       "items": [
         {
           "icon": "map-trifold",
           "badge": "Malestar individual",
-          "title": "El Prat: «Quan la vida et desborda»",
+          "title": "El Prat: \"Quan la vida et desborda\"",
           "text": "Caminades curtes (de 2 a 4 km aproximadament) que surten de serveis públics de cura.",
           "href": "https://xn--esperanaactiva-mjb.cat/el-prat/",
           "button": "Veure les rutes del Prat"

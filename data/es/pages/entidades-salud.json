@@ -209,12 +209,12 @@
       "id": "ruta",
       "tone": "accent",
       "title": "Rutas desde servicios públicos de cuidado",
-      "intro": "Las caminatas de «Cuando la vida te desborda» salen de servicios públicos de cuidado, inspiradas en las Rutas Saludables del PAFES. Para vuestro centro, diseñaríamos una con vosotros.",
+      "intro": "Las caminatas de \"Cuando la vida te desborda\" salen de servicios públicos de cuidado, inspiradas en las Rutas Saludables del PAFES. Para vuestro centro, diseñaríamos una con vosotros.",
       "items": [
         {
           "icon": "map-trifold",
           "badge": "Malestar individual",
-          "title": "El Prat: «Cuando la vida te desborda»",
+          "title": "El Prat: \"Cuando la vida te desborda\"",
           "text": "Caminatas cortas (de 2 a 4 km aproximadamente) que salen de servicios públicos de cuidado.",
           "href": "https://esperanzaactiva.org/el-prat/",
           "button": "Ver las rutas del Prat"

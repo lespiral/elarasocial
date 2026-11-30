@@ -1,7 +1,10 @@
 {
   "ca": "7-passes-cap-a-lesperanca-activa",
   "title": "7 pasos hacia la Esperanza Activa",
-  "metafora": {"name": "passes", "text": "Siete pasos pequeños, de uno en uno, para atravesar aquello que te preocupa."},
+  "metafora": {
+    "name": "passes",
+    "text": "Siete pasos pequeños, de uno en uno, para atravesar aquello que te preocupa."
+  },
   "kicker": "4 mini-cursos gratuitos online",
   "lead": "Un recorrido gratuito inspirado en la Espiral de El Trabajo que Reconecta.",
   "description": "Los 7 pasos hacia la Esperanza Activa son un recorrido gratuito inspirado en la Espiral de El Trabajo que Reconecta.",
@@ -46,7 +49,7 @@
             "Explorarás qué querrías cuidar, qué apoyos existen, qué papel puedes tener dentro de una respuesta más colectiva y qué primer paso es posible para ti."
           ],
           "href": "https://espiral-elara-social.thinkific.com/products/courses/Quan-sostenir-la-vida-es-fa-difIcil-7-passes-esperanca-activa",
-          "button": "Accede a «Cuando sostener la vida se hace difícil»"
+          "button": "Accede a \"Cuando sostener la vida se hace difícil\""
         },
         {
           "title": "Cuando el futuro del planeta te preocupa",
@@ -61,7 +64,7 @@
             "La propuesta es reconectar con aquello que amas del mundo vivo y explorar qué lugar puedes ocupar dentro de una respuesta que necesariamente es compartida."
           ],
           "href": "https://espiral-elara-social.thinkific.com/products/courses/Quan-el-mon-et-preocupa-7-passes-esperanca-activa",
-          "button": "Accede a «Cuando el futuro del planeta te preocupa»"
+          "button": "Accede a \"Cuando el futuro del planeta te preocupa\""
         },
         {
           "title": "Cuando cuidarnos es una tarea colectiva",
@@ -76,7 +79,7 @@
             "Explorarás los vínculos, los recursos y las formas de apoyo que pueden formar parte de la respuesta, tanto para cuidarte como para contribuir a construir entornos más cuidadores."
           ],
           "href": "https://espiral-elara-social.thinkific.com/products/courses/Quan-cuidar-nos-es-una-tasca-col-lectiva-7-passes-esperanca-activa",
-          "button": "Accede a «Cuando cuidarnos es una tarea colectiva»"
+          "button": "Accede a \"Cuando cuidarnos es una tarea colectiva\""
         },
         {
           "title": "Cuando la vida te desborda",
@@ -91,7 +94,7 @@
             "No se trata de solucionarlo todo en siete pasos, sino de reconectar con aquello que te sostiene, aclarar qué te preocupa y encontrar un siguiente paso posible."
           ],
           "href": "https://espiral-elara-social.thinkific.com/products/courses/Quan-la-vida-et-desborda-ansietat-malestar-emocional-7-passes-cap-esperanca-activa",
-          "button": "Accede a «Cuando la vida te desborda»"
+          "button": "Accede a \"Cuando la vida te desborda\""
         }
       ]
     },

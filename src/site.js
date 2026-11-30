@@ -1,8 +1,8 @@
-// Elara Social · menú del mòbil, enllaços directes a seccions, desplegables «Vés directament a…» i títols que es mouen
+// Elara Social · menú del mòbil, enllaços directes a seccions, desplegables "Vés directament a…" i títols que es mouen
 (function () {
   window.elaraMoviment = true;
 
-  // Títols que es mouen (només sense «reduir moviment»; els estils són a site.css, «Moviment»)
+  // Títols que es mouen (només sense "reduir moviment"; els estils són a site.css, "Moviment")
   var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   if (!reduce) {
     // El títol de la capçalera surt paraula a paraula
@@ -69,7 +69,7 @@
   window.addEventListener('hashchange', openTarget);
   openTarget();
 
-  // Desplegables «Vés directament a…»: porten al lloc triat dins la mateixa pàgina
+  // Desplegables "Vés directament a…": porten al lloc triat dins la mateixa pàgina
   Array.prototype.forEach.call(document.querySelectorAll('select[data-jump]'), function (sel) {
     sel.addEventListener('change', function () {
       var id = sel.value;
@@ -157,7 +157,7 @@
         o.focus(); show(o.getAttribute('data-d'), true, true);
       });
     });
-    // Un botó que porta al formulari («Inscripció», «Reserva la meva plaça», «Avisa'm…») el preomple amb la seva durada o edició
+    // Un botó que porta al formulari ("Inscripció", "Reserva la meva plaça", "Avisa'm…") el preomple amb la seva durada o edició
     document.addEventListener('click', function (e) {
       var a = e.target.closest && e.target.closest('a');
       if (!a) return;

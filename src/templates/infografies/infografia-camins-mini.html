@@ -1,6 +1,6 @@
 {# infografia-camins-mini.html: mini escena decorativa de la targeta de Camins de la portada (sense text; una sola vegada, uns 11 s d'acció).
-   Escena de «Com funciona» (infografia-camins-com-funciona.html), retallada i sense edifici ni persones. Codi base: «13b-mini-escena-targeta-portada.html» (Drive, Gestor de disseny).
-   Es posa amb "scene": "camins-mini" a una secció «feature». #}
+   Escena de "Com funciona" (infografia-camins-com-funciona.html), retallada i sense edifici ni persones. Codi base: "13b-mini-escena-targeta-portada.html" (Drive, Gestor de disseny).
+   Es posa amb "scene": "camins-mini" a una secció "feature". #}
 <div class="cmnm" data-cmnm aria-hidden="true">
 <svg class="cmn-anim cmn-mini" viewBox="110 150 980 480" aria-hidden="true"><g id="world"><rect x="-400" y="-400" width="2000" height="1500" fill="#F6F4EC" />
   <rect width="1200" height="675" fill="#F6F4EC" />
@@ -139,7 +139,7 @@
 .cmnm .cmn-anim { border-radius: 0; }
 /* Es reprodueix una sola vegada, quan l'escena és a la pantalla. Sense JS es veu el primer fotograma. */
 .cmnm.js:not(.is-play) .cmn-anim * { animation-play-state: paused !important; }
-/* Amb «reduir moviment»: només la imatge fixa (el final: la persona asseguda al banc amb els auriculars) */
+/* Amb "reduir moviment": només la imatge fixa (el final: la persona asseguda al banc amb els auriculars) */
 @media (prefers-reduced-motion: reduce) {
   .cmnm .cmn-anim * { animation: none !important; }
   .cmnm #protagonist { transform: translate(262px,282px) scale(.94); }

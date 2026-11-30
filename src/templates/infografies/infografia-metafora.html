@@ -2,7 +2,7 @@
    A data/pages/<proposta>.json: "metafora": {"name": "<escena>", "text": "La frase de sota"}.
    Escenes: passes, passes-comunitat, costat, falguera, arrels, pont, llunes, paraula, sostenir, foc, ruta.
    Com les altres: comença grisa i, quan es veu a la pantalla, s'anima i s'escalfa (el sol). Tocar-la la torna a fer.
-   Amb «reduir moviment», surt directament acabada. #}
+   Amb "reduir moviment", surt directament acabada. #}
 {% if metafora %}<figure class="metafora">
   <div class="mt" data-metafora="{{ metafora.name }}" aria-label="{{ metafora.text }}"></div>
   {% if metafora.text %}<figcaption class="metafora__cap">{{ metafora.text }}</figcaption>{% endif %}
@@ -477,7 +477,7 @@
     };
   };
 
-  // Equips (home, «sostenir»): l'equip es tanca en cercle i el projecte (la casa) es redreça
+  // Equips (home, "sostenir"): l'equip es tanca en cercle i el projecte (la casa) es redreça
   SCENES.sostenir = function (id) {
     var cx = 500, cy = 262, P = [], g = "";
     [90, 40, -10, -60, -120, -170, 140].forEach(function (deg, i) {

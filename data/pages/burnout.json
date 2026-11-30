@@ -1,20 +1,22 @@
 {
   "title": "Burnout",
-  "metafora": {"name": "foc", "text": "Que el foc que et mou no et cremi: que escalfi i que duri."},
+  "metafora": {
+    "name": "foc",
+    "text": "Que el foc que et mou no et cremi: que escalfi i que duri."
+  },
   "kicker": "Propostes",
-  "lead": "Reconnectar amb la força sense cremar-se. Un programa en 8 sessions per transformar esgotament, sobrecàrrega i culpa en regulació, claredat i límits sostenibles.",
-  "description": "Reconnectar amb la força sense cremar-se. Un programa en 8 sessions per transformar esgotament, sobrecàrrega i culpa en regulació, claredat i límits sostenibles.",
+  "lead": "Per a persones i equips que cuiden, acompanyen o treballen pel bé comú. Un programa de 8 sessions per parlar de l’esgotament sense culpa i construir límits que es puguin sostenir.",
+  "description": "Per a persones i equips que cuiden, acompanyen o treballen pel bé comú. Un programa de 8 sessions per parlar de l’esgotament sense culpa i construir límits que es puguin sostenir.",
   "sections": [
     {
       "type": "text",
       "band": "white",
       "id": "presentacio",
       "paragraphs": [
-        "Quan treballes per al bé comú, la pressió no queda fora. Entra dins: urgències constants, casos d’alt impacte, manca de recursos, decisions difícils, frustració sistèmica, i la sensació que mai n’hi ha prou.",
-        "Això desgasta. I no només per cansament: perquè va tocant el sentit, la vocació i la manera com et parles per dins.",
-        "Aquest taller és un itinerari pràctic per a persones i grups que volen **recuperar energia i coherència sense endurir-se ni col·lapsar**.",
-        "Ho fem entrenant una habilitat clau: **l’autocompassió**, entesa com una manera concreta de respondre al patiment amb presència, humanitat compartida i acció útil, amb tendresa i amb fermesa.",
-        "No és un espai per “aguantar més”. És un espai per **sostenir el que és important sense destruir-te**."
+        "Quan treballes per al bé comú, la pressió no queda fora: entra dins. Urgències, casos d’alt impacte, manca de recursos, decisions difícils i la sensació que mai n’hi ha prou.",
+        "Això desgasta, i no només per cansament: va tocant el sentit, la vocació i la manera com et parles per dins.",
+        "Aquest programa és un itinerari pràctic per **recuperar energia i coherència sense endurir-te ni col·lapsar**, entrenant **l’autocompassió**: respondre al patiment amb presència i amb fermesa.",
+        "No és un espai per \"aguantar més\". És un espai per **sostenir el que és important sense destruir-te**."
       ],
       "buttons": [
         {
@@ -32,20 +34,19 @@
       "html": true,
       "title": "Què t'emportaràs del programa",
       "paragraphs": [
-        "Aquest taller et dona **un marc replicable** per sortir del “mode supervivència” i recuperar capacitat de decidir i cuidar-te en entorns exigents. En lloc de quedar-te amb “estic esgotat però he de tirar”, entrenaràs recursos que ajuden a:"
+        "Un marc per sortir del \"mode supervivència\" i recuperar capacitat de decidir i de cuidar-te en entorns exigents. En lloc de quedar-te amb \"ja no puc més, però he de tirar\", entrenaràs recursos per:"
       ],
       "list": [
-        "**reconèixer el burnout** (i diferenciar-lo de l’estrès “normal”) sense culpa ni vergonya",
-        "**baixar reactivitat i recuperar presència** en moments d’urgència i tensió",
-        "**canviar el diàleg intern** (de crític implacable a veu útil i sostenible)",
-        "**gestionar el backdraft**: quan començar a cuidar-te activa dolor antic o resistències",
-        "**practicar acceptació tendra**: reduir resistència, recuperar energia i claredat",
-        "**reconnectar amb valors i propòsit** (sense convertir-los en autoexigència)",
-        "**posar límits i protegir-te amb autocompassió activa** (fermament i sense agressió)",
-        "construir un **pla de manteniment realista** (micropràctiques, revisió i prevenció de recaiguda)"
+        "**reconèixer els senyals del burnout**, i diferenciar-los de l’estrès \"normal\", sense culpa ni vergonya",
+        "**baixar la reactivitat i recuperar presència** en moments d’urgència i tensió",
+        "**canviar el diàleg intern**: de crític implacable a veu útil i sostenible",
+        "**acompanyar el dolor antic o les resistències** que poden aparèixer quan comences a cuidar-te",
+        "**reconnectar amb els teus valors** sense convertir-los en autoexigència",
+        "**posar límits amb autocompassió**, amb fermesa i sense agressió",
+        "**construir un pla de manteniment realista**, amb micropràctiques i revisió"
       ],
       "after": [
-        "El resultat és doble: millora el benestar i el clima humà, i també la qualitat operativa (priorització, coherència, decisions i sostenibilitat del ritme)."
+        "Ho pensem perquè sumi: més benestar i millor clima humà, i també una manera de treballar més sostenible (prioritzar, decidir, mantenir el ritme)."
       ]
     },
     {
@@ -54,16 +55,15 @@
       "band": "soft",
       "title": "Explorarem…",
       "list": [
-        "<strong>Burnout:</strong> els tres pilars (esgotament, cinisme/desconnexió, eficàcia reduïda) i per què “descansar un cap de setmana” ja no basta.",
-        "<strong>Autocompassió:</strong> què és i què no és (no és autocomplaença, ni egoisme, ni feblesa).",
-        "<strong>Neurobiologia pràctica:</strong> com el sistema d’amenaça domina en burnout i com activar senyals de seguretat.",
-        "<strong>Backdraft i zones de tolerància:</strong> dosi, límits i criteris per practicar sense desbordar.",
-        "<strong>Equació del patiment:</strong> dolor × resistència = patiment, i com transformar resistència en acció útil.",
-        "<strong>Valors i intencionalitat:</strong> diferenciar metes i valors; recuperar brúixola i coherència.",
+        "<strong>Què és el burnout:</strong> esgotament, desconnexió i sensació de no arribar, i per què descansar un cap de setmana ja no n’hi ha prou.",
+        "<strong>Què és l’autocompassió i què no:</strong> no és autocomplaença, ni egoisme, ni feblesa.",
+        "<strong>Com respon el cos a l’amenaça</strong> quan hi ha esgotament, i com crear senyals de seguretat.",
+        "<strong>Backdraft i finestra de tolerància:</strong> quan cuidar-te remou dolor antic, i com practicar a poc a poc sense desbordar-te.",
+        "<strong>Dolor, resistència i patiment:</strong> com la resistència fa créixer el dolor, i com convertir-la en acció útil.",
+        "<strong>Valors i direcció:</strong> diferenciar metes i valors per recuperar la brúixola.",
         "<strong>Lesió moral (quan apareix):</strong> què passa quan el sistema t’obliga a actuar contra el que consideres just.",
-        "<strong>Autocompassió Activa:</strong> límits, protecció i “claredat empoderada”.",
-        "<strong>Motivació sàvia:</strong> substituir el crític intern per un “entrenador savi” que sosté canvi real.",
-        "<strong>Consolidació:</strong> pla de manteniment, savoring i gratitud com a reentrenament atencional (sense positivisme)."
+        "<strong>Límits i motivació sàvia:</strong> protegir-te amb claredat i fermesa, i canviar el crític intern per un entrenador savi.",
+        "<strong>Consolidar:</strong> un pla de manteniment, assaborir el que va bé i la gratitud com a entrenament de l’atenció, sense positivisme forçat."
       ]
     },
     {
@@ -72,32 +72,28 @@
       "title": "Practicarem…",
       "infografia": "stop-ground-choose",
       "list": [
-        "Micro-pauses d’autocompassió per a moments reals de pressió",
-        "<strong>Grounding discret:</strong> plantes dels peus, orientació, retorn al cos quan hi ha saturació",
-        "Respiració i ritme per baixar activació (adaptat a cada persona)",
-        "Tacte de suport (auto-tacte) i alternatives quan activa rebuig o tristesa",
-        "<strong>Protocols de seguretat:</strong> Stop–Ground–Choose (aturar, ancorar, triar un pas mínim)",
-        "Descans d’autocompassió tendra (pràctica troncal)",
-        "Traduir valors en intencions observables i passos de 7 dies",
-        "<strong>Assaig de límits:</strong> frases curtes, clares, respectuoses (role-play)",
-        "Disseny del teu pla mínim viable post-taller (2 minuts/dia + revisió setmanal)"
+        "Respiració i ritme per baixar l’activació, adaptats a cada persona",
+        "Tacte de suport i alternatives, per si et desperta rebuig o tristesa",
+        "Descans d’autocompassió tendra, la pràctica central del programa",
+        "<strong>Assaig de límits:</strong> frases curtes, clares i respectuoses, en joc de rol",
+        "El teu pla mínim per a després del programa: 2 minuts al dia i una revisió setmanal"
       ]
     },
     {
       "type": "text",
       "band": "white",
       "id": "per-que",
-      "kicker": "Sostenir la feina sense trencar-se per dins",
+      "kicker": "Cuidar qui cuida",
       "paragraphs": [
-        "Perquè cap projecte es manté a llarg termini si la gent que el sosté viu en mode emergència.",
-        "Cuidar-nos no és un luxe ni un premi: **és una condició de possibilitat**.",
+        "Cap projecte es manté a llarg termini si la gent que el sosté viu en mode emergència.",
+        "Cuidar-nos no és un luxe ni un premi: **és el que fa possible continuar**.",
         "L’autocompassió no ens fa menys compromesos. **Ens fa més sostenibles.**"
       ]
     },
     {
       "type": "faq",
       "id": "preguntes",
-      "title": "FAQ",
+      "title": "Preguntes freqüents",
       "intro": "Si tens dubtes sobre si aquest taller és per a tu, aquí tens respostes ràpides. Si vols, escriu-nos i t’orientem.",
       "items": [
         [

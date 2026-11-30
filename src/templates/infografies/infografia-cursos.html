@@ -1,4 +1,4 @@
-{# infografia-cursos.html: els quatre cursos de les 7 passes (Thinkific) com a portes d'entrada a un mateix camí. A partir de «Els cursos» de Camins, sense el tram de les ciutats i amb els colors d'Elara. Per pàgina: «variant» de la secció (persones o organitzacions). #}
+{# infografia-cursos.html: els quatre cursos de les 7 passes (Thinkific) com a portes d'entrada a un mateix camí. A partir de "Els cursos" de Camins, sense el tram de les ciutats i amb els colors d'Elara. Per pàgina: "variant" de la secció (persones o organitzacions). #}
 <div class="vies" data-vies data-variant="{{ s.variant|default('persones') }}">
   <div class="vies__scene" role="group" aria-label="Els quatre cursos: portes d'entrada diferents a un mateix camí cap a l'Esperança Activa">
     <svg class="vies__svg" aria-hidden="true" focusable="false"></svg>
@@ -212,7 +212,7 @@
   var BASE = ""; // els cursos són a Thinkific: enllaços complets
   var TK = "https://espiral-elara-social.thinkific.com/products/courses/";
   var ORG = root.getAttribute("data-variant") === "organitzacions";
-  // En el mateix ordre que les targetes de sota. «text»: el subtítol de la targeta (per a persones / per a organitzacions)
+  // En el mateix ordre que les targetes de sota. "text": el subtítol de la targeta (per a persones / per a organitzacions)
   var COURSES = [
     { scene: "casa", title: "Quan sostenir la vida es fa difícil", short: "Sostenir la vida", themes: "feina, habitatge, precarietat…",
       text: ORG ? "Feina, habitatge, precarietat i incertesa econòmica" : "Feina, habitatge, precarietat i incertesa econòmica",
@@ -227,7 +227,7 @@
       text: ORG ? "Ansietat, dols i moments difícils" : "Ansietat, dols, separacions, conflictes i moments de vulnerabilitat",
       badge: "Malestar personal", href: TK + "Quan-la-vida-et-desborda-ansietat-malestar-emocional-7-passes-cap-esperanca-activa" }
   ];
-  // Un curs nou que encara no estigui actiu: afegeix-hi «soon: true» i surt amb la marca «Properament» i sense enllaç
+  // Un curs nou que encara no estigui actiu: afegeix-hi "soon: true" i surt amb la marca "Properament" i sense enllaç
   var PASSES = { kick: "Cada curs", title: "7 passes", sub: "set frases senzilles",
     text: "En aquests quatre recorreguts hem convertit l’Espiral d’El Treball que Reconnecta en set frases senzilles. Ho pots fer en 7 dies o al teu ritme." };
   var END = { kick: "On porta el camí", title: "Esperança Activa",

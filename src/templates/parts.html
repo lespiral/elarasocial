@@ -1,4 +1,4 @@
-{# Peces que fan servir totes les pàgines. La macro «section» pinta cada secció de data/ segons el seu "type". #}
+{# Peces que fan servir totes les pàgines. La macro "section" pinta cada secció de data/ segons el seu "type". #}
 
 {% macro page_head(kicker, title, lead=None, center=True, escena=None, metafora=None, actions=None) -%}
 <section class="pagehead pagehead--blue{% if center %} pagehead--center{% endif %}">
@@ -162,7 +162,7 @@
 </ol>
 {%- endmacro %}
 
-{# Preus: una fila de tres preus per opció, agafats del JSON de la proposta (vegeu «Preus: una sola font» a build.py) #}
+{# Preus: una fila de tres preus per opció, agafats del JSON de la proposta (vegeu "Preus: una sola font" a build.py) #}
 {% macro tiers(rows, names) -%}
 {% for o in rows %}
 <div class="tiers">
@@ -172,7 +172,7 @@
 {% endfor %}
 {%- endmacro %}
 
-{# «Propera edició» d'El Treball que Reconnecta. "eds": les edicions que encara no han passat (data/edicions.json); "page": adreça de la pàgina de la proposta
+{# "Propera edició" d'El Treball que Reconnecta. "eds": les edicions que encara no han passat (data/edicions.json); "page": adreça de la pàgina de la proposta
    (si el bloc és a una altra pàgina, p. ex. Persones); "value": el valor que es preomple al formulari quan no hi ha edició. #}
 {% macro edition_block(eds, root, page=none, value='', names=none) -%}
 {% set ui = site.ui.edicions %}
@@ -196,7 +196,7 @@
 </div>
 {%- endmacro %}
 
-{# Propostes en grups: "prices" (amb els tres preus de cada proposta) i "offers" (sense preu fix: «a mida») #}
+{# Propostes en grups: "prices" (amb els tres preus de cada proposta) i "offers" (sense preu fix: "a mida") #}
 {% macro offer_groups(s, root, with_prices) -%}
 {% for g in s.groups %}
 <div class="pgroup"{% if g.id %} id="{{ g.id }}"{% endif %}>
@@ -231,7 +231,7 @@
     {% if s.type == 'cta' %}<div class="cta-box">{% endif %}
     {% if s.kicker %}<p class="band__kicker">{{ s.kicker|cap }}</p>{% endif %}
     {% if s.title and s.type not in ('note', 'feature', 'strip') %}<h2 class="band__title{% if s.subtitle %} band__title--bridge{% endif %}" id="h-{{ s.id }}">{{ s.title }}</h2>{% endif %}
-    {# "subtitle": un h3 més petit sota el títol (p. ex. «Què és l'Esperança Activa?» a la portada) #}
+    {# "subtitle": un h3 més petit sota el títol (p. ex. "Què és l'Esperança Activa?" a la portada) #}
     {% if s.subtitle %}<h3 class="band__subtitle">{{ s.subtitle }}</h3>{% endif %}
     {% if s.intro %}<div class="band__intro"><p>{{ s.intro }}</p></div>{% endif %}
     {# "infografia": "<nom>" a qualsevol secció: la infografia surt sota el títol (o sota el text de "before" de les targetes), a tota l'amplada, i després el contingut #}
@@ -312,13 +312,13 @@
       {{ steps(s["items"]) }}
       {% for p in s.after or [] %}<p class="nsteps__after">{{ p }}</p>{% endfor %}
     {% elif s.type == 'formats' %}
-      {# Cada format amb la seva escena (infografia «metafora»). Portada: a mòbil es plega (el primer, obert); a l'ordinador, tot obert (site.js).
+      {# Cada format amb la seva escena (infografia "metafora"). Portada: a mòbil es plega (el primer, obert); a l'ordinador, tot obert (site.js).
          "layout": "list" (Persones): una columna, es pot plegar a tots els amples; només s'obre la targeta amb "open": true. Cada targeta pot portar
-         "id", "summary", "meta", "prices" (proposta de la qual surten els preus), "range" (proposta de la qual surt «31–179 €»), "durations" (enllaços de cada durada),
-         "editions": true (bloc «Propera edició») i "buttons". #}
+         "id", "summary", "meta", "prices" (proposta de la qual surten els preus), "range" (proposta de la qual surt "31–179 €"), "durations" (enllaços de cada durada),
+         "editions": true (bloc "Propera edició") i "buttons". #}
       {% set metafora = none %}{% include "infografies/infografia-metafora.html" %}
       {% set lst = s.layout == 'list' %}
-      {# "group": {"id", "title", "text"} en una targeta: davant d'ella surt el títol del grup (Entitats). "tag": etiqueta destacada (p. ex. «Gratuït per a les persones»); "free": true → franja de color diferent. #}
+      {# "group": {"id", "title", "text"} en una targeta: davant d'ella surt el títol del grup (Entitats). "tag": etiqueta destacada (p. ex. "Gratuït per a les persones"); "free": true → franja de color diferent. #}
       <ul class="formats{% if lst %} formats--list{% endif %}">
         {% for f in s["items"] %}
         <li class="fmt-li{% if f.free %} fmt-li--free{% endif %}{% if f.group %} fmt-li--g{% endif %}">{% if f.group %}<div class="fmt-group"><h3 class="fmt-group__t"{% if f.group.id %} id="{{ f.group.id }}"{% endif %}>{{ f.group.title }}</h3>{% if f.group.text %}<p class="fmt-group__p">{{ f.group.text }}</p>{% endif %}</div>{% endif %}<details class="fmt{% if f.free %} fmt--free{% endif %}"{% if f.id %} id="{{ f.id }}"{% endif %}{% if not lst or f.open %} open{% endif %}>

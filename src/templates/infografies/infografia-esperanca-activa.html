@@ -50,7 +50,7 @@
 .nus__tag--pain.nus--c { transform: translate(-50%, -50%); }
 .nus__tag--pain.nus--t { transform: translate(-50%, 0); max-width: 290px; }
 .nus__pl { display: block; }
-/* «es transformen en…»: surt sola al cap d'uns segons, sota «El malestar i la incertesa» */
+/* "es transformen en…": surt sola al cap d'uns segons, sota "El malestar i la incertesa" */
 .nus__say { display: grid; grid-template-rows: 0fr; opacity: 0; transition: grid-template-rows .6s ease, opacity .5s .2s, margin-top .6s; }
 .nus__say-in { min-height: 0; overflow: hidden; display: flex; align-items: center; justify-content: center; gap: .35em; color: var(--verd-fosc, #46703d); font-family: var(--fb); font-style: italic; font-weight: 700; font-size: 1.04em; }
 .nus__say-in svg { flex: none; width: 1em; height: 1em; fill: none; stroke: currentColor; stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round; }
@@ -114,18 +114,18 @@
   if (!root || root.getAttribute("data-ready")) return;
   root.setAttribute("data-ready", "1");
 
-  /* ---------- TEXTOS (de la web d'Elara: Inici, Què fem, Comunitats i la resposta «Què vol dir esperança activa?» de les 7 passes) ---------- */
+  /* ---------- TEXTOS (de la web d'Elara: Inici, Què fem, Comunitats i la resposta "Què vol dir esperança activa?" de les 7 passes) ---------- */
   var PAIN = { label: "El malestar i la incertesa", say: "es transformen en", kick: "On comences", title: "El malestar i la incertesa", text: "El desgast actual no és només individual, és estructural." };
   var THREADS = [
     { label: "Claredat", col: "#e2c668", kick: "", title: "Claredat", text: "Espais per sostenir moments difícils, elaborar el malestar i recuperar direcció." },
     { label: "Suport", col: "#557e4c", kick: "", title: "Suport", text: "Generem xarxes de confiança on sostenir-nos emocionalment i materialment davant la incertesa del context." },
     { label: "Acció", col: "#01315b", kick: "", title: "Acció significativa", text: "T’acompanyem a fer passos concrets i arrelats a terra ferma, fugint de la immediatesa per construir canvis reals que el teu dia a dia pugui sostenir." }
   ];
-  var CENTER = { title: "Esperança Activa", sub: "sostinguda per la comunitat", kick: "Què vol dir «esperança activa»?",
+  var CENTER = { title: "Esperança Activa", sub: "sostinguda per la comunitat", kick: "Què vol dir \"esperança activa\"?",
     text: "Transformar el dolor i la incertesa en claredat, suport i acció significativa, sostinguda per la comunitat." };
 
   /* ---------- RITME (ms) ----------
-     El nus tremola (malestar) → surt «es transformen en…» → el nus es desembolica →
+     El nus tremola (malestar) → surt "es transformen en…" → el nus es desembolica →
      en surten els tres fils → la corda → les persones → Esperança Activa. */
   var T = { say: 800, loose0: 1100, loose1: 2700, threads0: 2000, threads1: 3400, fade0: 2400, fade1: 3600,
             braid0: 3400, braid1: 4900, figs0: 4800, figStep: 150, center: 6000, end: 6700 };
@@ -258,7 +258,7 @@
     svg.innerHTML = out.join("");
 
     var html = [];
-    // La fletxa de «es transformen en…» apunta cap on van els fils: avall al mòbil, a la dreta a l'ordinador
+    // La fletxa de "es transformen en…" apunta cap on van els fils: avall al mòbil, a la dreta a l'ordinador
     var arrow = G.tall ? "M12 4.5v15M6 13.5l6 6 6-6" : "M4.5 12h15M13.5 6l6 6-6 6";
     html.push('<div class="nus__node" style="left:' + r1(G.painLab.x) + 'px;top:' + r1(G.painLab.y) + 'px"><button type="button" class="nus__tag nus__tag--pain ' + G.painLab.cls + '" data-k="pain">' +
       '<span class="nus__pl">' + esc(PAIN.label) + '</span>' +
@@ -284,7 +284,7 @@
 
   /* ---------- ESTAT ---------- */
   // El nus: primer tremola, embolicat; després es desembolica fins a fer una anella tranquil·la i s'esvaeix
-  // mentre en surten els fils. Amb «reduir moviment» es queda embolicat i esvaït (el punt de partida).
+  // mentre en surten els fils. Amb "reduir moviment" es queda embolicat i esvaït (el punt de partida).
   function knot(t) {
     var u = reduce ? 0 : ease((t - T.loose0) / (T.loose1 - T.loose0)), calm = 1 - u, w = t / 1000;
     var jit = G.rk * .08 * calm;
@@ -337,7 +337,7 @@
     var at = [r.left - sr.left + r.width / 2, r.top - sr.top + r.height / 2], half = r.height / 2 + 10;
     var pk = pop.querySelector(".nus__pk");
     pk.textContent = d.kick;
-    pk.hidden = !d.kick; // els fils no en porten: «es transformen en…» ja surt al quadre de dalt
+    pk.hidden = !d.kick; // els fils no en porten: "es transformen en…" ja surt al quadre de dalt
     pop.querySelector(".nus__pt").textContent = d.title;
     pop.querySelector(".nus__px").textContent = d.text;
     pop.classList.add("is-open");

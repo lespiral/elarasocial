@@ -1,21 +1,23 @@
 {
   "ca": "burnout",
   "title": "Burnout",
-  "metafora": {"name": "foc", "text": "Que el fuego que te mueve no te queme: que caliente y que dure."},
+  "metafora": {
+    "name": "foc",
+    "text": "Que el fuego que te mueve no te queme: que caliente y que dure."
+  },
   "kicker": "Propuestas",
-  "lead": "Reconectar con la fuerza sin quemarse. Un programa en 8 sesiones para transformar agotamiento, sobrecarga y culpa en regulación, claridad y límites sostenibles.",
-  "description": "Reconectar con la fuerza sin quemarse. Un programa en 8 sesiones para transformar agotamiento, sobrecarga y culpa en regulación, claridad y límites sostenibles.",
+  "lead": "Para personas y equipos que cuidan, acompañan o trabajan por el bien común. Un programa de 8 sesiones para hablar del agotamiento sin culpa y construir límites que se puedan sostener.",
+  "description": "Para personas y equipos que cuidan, acompañan o trabajan por el bien común. Un programa de 8 sesiones para hablar del agotamiento sin culpa y construir límites que se puedan sostener.",
   "sections": [
     {
       "type": "text",
       "band": "white",
       "id": "presentacion",
       "paragraphs": [
-        "Cuando trabajas por el bien común, la presión no se queda fuera. Entra dentro: urgencias constantes, casos de alto impacto, falta de recursos, decisiones difíciles, frustración sistémica y la sensación de que nunca es suficiente.",
-        "Eso desgasta. Y no solo por cansancio: porque va tocando el sentido, la vocación y la manera en que te hablas por dentro.",
-        "Este taller es un itinerario práctico para personas y grupos que quieren **recuperar energía y coherencia sin endurecerse ni colapsar**.",
-        "Lo hacemos entrenando una habilidad clave: **la autocompasión**, entendida como una manera concreta de responder al sufrimiento con presencia, humanidad compartida y acción útil, con ternura y con firmeza.",
-        "No es un espacio para “aguantar más”. Es un espacio para **sostener lo que es importante sin destruirte**."
+        "Cuando trabajas por el bien común, la presión no se queda fuera: entra dentro. Urgencias, casos de alto impacto, falta de recursos, decisiones difíciles y la sensación de que nunca es suficiente.",
+        "Eso desgasta, y no solo por cansancio: va tocando el sentido, la vocación y la manera en que te hablas por dentro.",
+        "Este programa es un itinerario práctico para **recuperar energía y coherencia sin endurecerte ni colapsar**, entrenando **la autocompasión**: responder al sufrimiento con presencia y con firmeza.",
+        "No es un espacio para \"aguantar más\". Es un espacio para **sostener lo que es importante sin destruirte**."
       ],
       "buttons": [
         {
@@ -33,20 +35,19 @@
       "html": true,
       "title": "Qué te llevarás del programa",
       "paragraphs": [
-        "Este taller te da **un marco replicable** para salir del “modo supervivencia” y recuperar la capacidad de decidir y cuidarte en entornos exigentes. En lugar de quedarte con “estoy agotado pero tengo que tirar”, entrenarás recursos que ayudan a:"
+        "Un marco para salir del \"modo supervivencia\" y recuperar la capacidad de decidir y de cuidarte en entornos exigentes. En lugar de quedarte con \"ya no puedo más, pero tengo que tirar\", entrenarás recursos para:"
       ],
       "list": [
-        "**reconocer el burnout** (y diferenciarlo del estrés “normal”) sin culpa ni vergüenza",
+        "**reconocer las señales del burnout**, y diferenciarlas del estrés \"normal\", sin culpa ni vergüenza",
         "**bajar la reactividad y recuperar presencia** en momentos de urgencia y tensión",
-        "**cambiar el diálogo interno** (de crítico implacable a voz útil y sostenible)",
-        "**gestionar el backdraft**: cuando empezar a cuidarte activa dolor antiguo o resistencias",
-        "**practicar la aceptación tierna**: reducir la resistencia, recuperar energía y claridad",
-        "**reconectar con valores y propósito** (sin convertirlos en autoexigencia)",
-        "**poner límites y protegerte con autocompasión activa** (con firmeza y sin agresión)",
-        "construir un **plan de mantenimiento realista** (microprácticas, revisión y prevención de recaídas)"
+        "**cambiar el diálogo interno**: de crítico implacable a voz útil y sostenible",
+        "**acompañar el dolor antiguo o las resistencias** que pueden aparecer cuando empiezas a cuidarte",
+        "**reconectar con tus valores** sin convertirlos en autoexigencia",
+        "**poner límites con autocompasión**, con firmeza y sin agresión",
+        "**construir un plan de mantenimiento realista**, con microprácticas y revisión"
       ],
       "after": [
-        "El resultado es doble: mejora el bienestar y el clima humano, y también la calidad operativa (priorización, coherencia, decisiones y sostenibilidad del ritmo)."
+        "Lo pensamos para que sume: más bienestar y mejor clima humano, y también una manera de trabajar más sostenible (priorizar, decidir, mantener el ritmo)."
       ]
     },
     {
@@ -55,16 +56,15 @@
       "band": "soft",
       "title": "Exploraremos…",
       "list": [
-        "<strong>Burnout:</strong> los tres pilares (agotamiento, cinismo/desconexión, eficacia reducida) y por qué “descansar un fin de semana” ya no basta.",
-        "<strong>Autocompasión:</strong> qué es y qué no es (no es autocomplacencia, ni egoísmo, ni debilidad).",
-        "<strong>Neurobiología práctica:</strong> cómo el sistema de amenaza domina en el burnout y cómo activar señales de seguridad.",
-        "<strong>Backdraft y zonas de tolerancia:</strong> dosis, límites y criterios para practicar sin desbordarse.",
-        "<strong>Ecuación del sufrimiento:</strong> dolor × resistencia = sufrimiento, y cómo transformar la resistencia en acción útil.",
-        "<strong>Valores e intencionalidad:</strong> diferenciar metas y valores; recuperar la brújula y la coherencia.",
+        "<strong>Qué es el burnout:</strong> agotamiento, desconexión y sensación de no llegar, y por qué descansar un fin de semana ya no es suficiente.",
+        "<strong>Qué es la autocompasión y qué no:</strong> no es autocomplacencia, ni egoísmo, ni debilidad.",
+        "<strong>Cómo responde el cuerpo a la amenaza</strong> cuando hay agotamiento, y cómo crear señales de seguridad.",
+        "<strong>Backdraft y ventana de tolerancia:</strong> cuando cuidarte remueve dolor antiguo, y cómo practicar poco a poco sin desbordarte.",
+        "<strong>Dolor, resistencia y sufrimiento:</strong> cómo la resistencia hace crecer el dolor, y cómo convertirla en acción útil.",
+        "<strong>Valores y dirección:</strong> diferenciar metas y valores para recuperar la brújula.",
         "<strong>Lesión moral (cuando aparece):</strong> qué pasa cuando el sistema te obliga a actuar en contra de lo que consideras justo.",
-        "<strong>Autocompasión Activa:</strong> límites, protección y “claridad empoderada”.",
-        "<strong>Motivación sabia:</strong> sustituir al crítico interno por un “entrenador sabio” que sostiene un cambio real.",
-        "<strong>Consolidación:</strong> plan de mantenimiento, savoring y gratitud como reentrenamiento atencional (sin positivismo)."
+        "<strong>Límites y motivación sabia:</strong> protegerte con claridad y firmeza, y cambiar al crítico interno por un entrenador sabio.",
+        "<strong>Consolidar:</strong> un plan de mantenimiento, saborear lo que va bien y la gratitud como entrenamiento de la atención, sin positivismo forzado."
       ]
     },
     {
@@ -73,25 +73,21 @@
       "title": "Practicaremos…",
       "infografia": "stop-ground-choose",
       "list": [
-        "Micro-pausas de autocompasión para momentos reales de presión",
-        "<strong>Grounding discreto:</strong> plantas de los pies, orientación, regreso al cuerpo cuando hay saturación",
-        "Respiración y ritmo para bajar la activación (adaptado a cada persona)",
-        "Tacto de apoyo (auto-tacto) y alternativas cuando activa rechazo o tristeza",
-        "<strong>Protocolos de seguridad:</strong> Stop–Ground–Choose (parar, anclarse, elegir un paso mínimo)",
-        "Descanso de autocompasión tierna (práctica troncal)",
-        "Traducir valores en intenciones observables y pasos de 7 días",
-        "<strong>Ensayo de límites:</strong> frases cortas, claras y respetuosas (role-play)",
-        "Diseño de tu plan mínimo viable después del taller (2 minutos/día + revisión semanal)"
+        "Respiración y ritmo para bajar la activación, adaptados a cada persona",
+        "Tacto de apoyo y alternativas, por si te despierta rechazo o tristeza",
+        "Descanso de autocompasión tierna, la práctica central del programa",
+        "<strong>Ensayo de límites:</strong> frases cortas, claras y respetuosas, en juego de rol",
+        "Tu plan mínimo para después del programa: 2 minutos al día y una revisión semanal"
       ]
     },
     {
       "type": "text",
       "band": "white",
       "id": "por-que",
-      "kicker": "Sostener el trabajo sin romperse por dentro",
+      "kicker": "Cuidar a quien cuida",
       "paragraphs": [
-        "Porque ningún proyecto se mantiene a largo plazo si la gente que lo sostiene vive en modo emergencia.",
-        "Cuidarnos no es un lujo ni un premio: **es una condición de posibilidad**.",
+        "Ningún proyecto se mantiene a largo plazo si la gente que lo sostiene vive en modo emergencia.",
+        "Cuidarnos no es un lujo ni un premio: **es lo que hace posible continuar**.",
         "La autocompasión no nos hace menos comprometidos. **Nos hace más sostenibles.**"
       ]
     },

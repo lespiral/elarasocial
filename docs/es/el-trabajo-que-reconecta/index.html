@@ -13,7 +13,7 @@
   <meta property="og:locale" content="es_ES">
 <link rel="alternate" hreflang="ca" href="https://elarasocial.com/el-treball-que-reconnecta/">
 <link rel="alternate" hreflang="es" href="https://elarasocial.com/es/el-trabajo-que-reconecta/">
-<link rel="alternate" hreflang="x-default" href="https://elarasocial.com/el-treball-que-reconnecta/"><link rel="icon" type="image/png" sizes="48x48" href="../../assets/img/favicon-48.png"><link rel="apple-touch-icon" href="../../assets/img/apple-touch-icon.png">  <link rel="stylesheet" href="../../assets/site.css?v=1796025065">
+<link rel="alternate" hreflang="x-default" href="https://elarasocial.com/el-treball-que-reconnecta/"><link rel="icon" type="image/png" sizes="48x48" href="../../assets/img/favicon-48.png"><link rel="apple-touch-icon" href="../../assets/img/apple-touch-icon.png">  <link rel="stylesheet" href="../../assets/site.css?v=1796030801">
 </head>
 <body>
   <a class="skip" href="#contingut">Saltar al contenido</a>
@@ -521,7 +521,7 @@
     };
   };
 
-  // Equips (home, «sostenir»): l'equip es tanca en cercle i el projecte (la casa) es redreça
+  // Equips (home, "sostenir"): l'equip es tanca en cercle i el projecte (la casa) es redreça
   SCENES.sostenir = function (id) {
     var cx = 500, cy = 262, P = [], g = "";
     [90, 40, -10, -60, -120, -170, 140].forEach(function (deg, i) {
@@ -842,9 +842,9 @@
   if (!root || root.getAttribute("data-ready")) return;
   root.setAttribute("data-ready", "1");
 
-  /* ---------- TEXTOS (es poden canviar aquí). Per pàgina, «variant» de la secció ---------- */
+  /* ---------- TEXTOS (es poden canviar aquí). Per pàgina, "variant" de la secció ---------- */
   var V = root.getAttribute("data-variant") || "metodologia";
-  // Què fem («La nostra metodologia»)
+  // Què fem ("La nostra metodologia")
   var STEPS = [
     { scene: "arrel", title: "Arraigar", sub: "El primer paso hacia la resiliencia",
       text: "Entendemos la gratitud lejos del optimismo naíf; la trabajamos como un gesto radical de arraigo." },
@@ -858,18 +858,18 @@
   var BACK = { title: "Y vuelta a empezar", sub: "Al ritmo que el cuerpo puede sostener",
     kick: "La Espiral de El Trabajo que Reconecta",
     text: "Las cuatro estaciones para transformar la incertidumbre: Arraigar, Dolor, Nuevas Miradas y Acción." };
-  // L'Espiral de l'Esperança Activa, El Treball que Reconnecta i Un pont d'Esperança («Explorarem…» de cada pàgina)
+  // L'Espiral de l'Esperança Activa, El Treball que Reconnecta i Un pont d'Esperança ("Explorarem…" de cada pàgina)
   var TQR = [
     { scene: "arrel", title: "Arraigar", sub: "La gratitud como raíz", text: "Aquello que nos sostiene (personas, recursos internos, naturaleza)." },
     { scene: "pluja", title: "Honrar el dolor", sub: "El sentido del dolor por el mundo", text: "Emociones difíciles (tristeza, miedo, rabia) como expresión de vínculo con la vida." },
-    { scene: "xarxa", title: "Ver con nuevos ojos", sub: "Del «yo separado» al «yo comunitario»", text: "Mirada sistémica y pertenencia al tejido de la vida." },
+    { scene: "xarxa", title: "Ver con nuevos ojos", sub: "Del \"yo separado\" al \"yo comunitario\"", text: "Mirada sistémica y pertenencia al tejido de la vida." },
     { scene: "camina", title: "Pasar a la acción", sub: "Cómo cerrar con pequeños pasos", text: "Propósito vital, continuidad y redes de apoyo." }
   ];
   // El Treball que Reconnecta (grup regular)
   var GRUP = [
     { scene: "arrel", title: "Arraigar", sub: "La raíz de la Gratitud", text: "Cómo utilizarla como herramienta de resiliencia cuando todo se tambalea." },
     { scene: "pluja", title: "Honrar el dolor", sub: "El sentido del malestar", text: "Aprender a mirar de frente las emociones difíciles para transformarlas en fuerza." },
-    { scene: "xarxa", title: "Ver con nuevos ojos", sub: "El salto al «nosotros»", text: "Herramientas para entender nuestro lugar en el mundo desde la pertenencia y no desde la soledad." },
+    { scene: "xarxa", title: "Ver con nuevos ojos", sub: "El salto al \"nosotros\"", text: "Herramientas para entender nuestro lugar en el mundo desde la pertenencia y no desde la soledad." },
     { scene: "camina", title: "Pasar a la acción", sub: "El cierre activo", text: "Cómo definir pequeños pasos y propósitos que puedas sostener en tu día a día." }
   ];
   // El ritme de cada proposta (la nota de durada de cada pàgina)
@@ -1010,7 +1010,7 @@
       '<span class="volta__sub">' + esc(BACK.sub) + '</span></button></div>');
     nodesBox.innerHTML = html.join("");
 
-    // Al mòbil, l'alçada de la infografia s'ajusta a l'etiqueta «I torna a començar»
+    // Al mòbil, l'alçada de la infografia s'ajusta a l'etiqueta "Y vuelta a empezar"
     if (G.tall) {
       var bh = nodesBox.querySelector(".volta__node--back .volta__lab").offsetHeight;
       if (bh && !(S.backFix && S.backFix.w === W && Math.abs(S.backFix.h - bh) < 2)) { S.backFix = { w: W, h: bh }; return render(); }
@@ -1295,6 +1295,6 @@
     </div>
   </footer>
 
-  <script src="../../assets/site.js?v=1796025065" defer></script>
+  <script src="../../assets/site.js?v=1796030801" defer></script>
 </body>
 </html>

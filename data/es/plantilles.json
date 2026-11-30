@@ -140,8 +140,8 @@
       "\"sostenida por la comunidad\""
     ],
     [
-      "\"Què vol dir «esperança activa»?\"",
-      "\"¿Qué quiere decir «esperanza activa»?\""
+      "\"Què vol dir \\\"esperança activa\\\"?\"",
+      "\"¿Qué quiere decir \\\"esperanza activa\\\"?\""
     ],
     [
       "\"Transformar el dolor i la incertesa en claredat, suport i acció significativa, sostinguda per la comunitat.\"",
@@ -238,8 +238,8 @@
       "\"Emociones difíciles (tristeza, miedo, rabia) como expresión de vínculo con la vida.\""
     ],
     [
-      "\"Del «jo separat» al «jo comunitari»\"",
-      "\"Del «yo separado» al «yo comunitario»\""
+      "\"Del \\\"jo separat\\\" al \\\"jo comunitari\\\"\"",
+      "\"Del \\\"yo separado\\\" al \\\"yo comunitario\\\"\""
     ],
     [
       "\"Mirada sistèmica i pertinença al teixit de la vida.\"",
@@ -274,8 +274,8 @@
       "\"Aprender a mirar de frente las emociones difíciles para transformarlas en fuerza.\""
     ],
     [
-      "\"El salt al «nosaltres»\"",
-      "\"El salto al «nosotros»\""
+      "\"El salt al \\\"nosaltres\\\"\"",
+      "\"El salto al \\\"nosotros\\\"\""
     ],
     [
       "\"Eines per entendre el nostre lloc al món des de la pertinença i no des de la soledat.\"",
@@ -728,12 +728,12 @@
   ],
   "infografies/infografia-stop-ground-choose.html": [
     [
-      "Protocol de seguretat",
-      "Protocolo de seguridad"
+      "Tres passos per als moments de pressió",
+      "Tres pasos para los momentos de presión"
     ],
     [
-      "aria-label=\"Stop–Ground–Choose: aturar, ancorar i triar un pas mínim\"",
-      "aria-label=\"Stop–Ground–Choose: parar, anclarse y elegir un paso mínimo\""
+      "aria-label=\"Atura’t, ancora’t i tria un pas mínim\"",
+      "aria-label=\"Párate, ánclate y elige un paso mínimo\""
     ],
     [
       "Toca cada pas per saber-ne més.",
@@ -744,36 +744,32 @@
       "Volver a verlo"
     ],
     [
-      "ca: \"Aturar\"",
-      "ca: \"Parar\""
+      "en: \"Atura’t\", ca: \"una micropausa\"",
+      "en: \"Párate\", ca: \"una micropausa\""
     ],
     [
-      "ca: \"Ancorar\"",
-      "ca: \"Anclarse\""
+      "en: \"Ancora’t\", ca: \"torna al cos\"",
+      "en: \"Ánclate\", ca: \"vuelve al cuerpo\""
     ],
     [
-      "ca: \"Triar un pas mínim\"",
-      "ca: \"Elegir un paso mínimo\""
+      "en: \"Tria\", ca: \"un pas mínim\"",
+      "en: \"Elige\", ca: \"un paso mínimo\""
     ],
     [
-      "\"Micro-pauses d’autocompassió per a moments reals de pressió.\"",
-      "\"Micro-pausas de autocompasión para momentos reales de presión.\""
+      "\"Una micropausa d’autocompassió en un moment real de pressió.\"",
+      "\"Una micropausa de autocompasión en un momento real de presión.\""
     ],
     [
-      "\"Grounding discret: plantes dels peus, orientació, retorn al cos quan hi ha saturació.\"",
-      "\"Grounding discreto: plantas de los pies, orientación, regreso al cuerpo cuando hay saturación.\""
+      "\"Torna al cos amb discreció (plantes dels peus, mirar al voltant) quan hi ha saturació.\"",
+      "\"Vuelve al cuerpo con discreción (plantas de los pies, mirar alrededor) cuando hay saturación.\""
     ],
     [
-      "\"Traduir valors en intencions observables i passos de 7 dies.\"",
-      "\"Traducir valores en intenciones observables y pasos de 7 días.\""
+      "\"Converteix un valor en una intenció concreta per als propers 7 dies.\"",
+      "\"Convierte un valor en una intención concreta para los próximos 7 días.\""
     ],
     [
-      "\"Aturar, ancorar, triar un pas mínim.\"",
-      "\"Parar, anclarse, elegir un paso mínimo.\""
-    ],
-    [
-      "\"L’autocompassió no ens fa menys compromesos. Ens fa més sostenibles.\"",
-      "\"La autocompasión no nos hace menos comprometidos. Nos hace más sostenibles.\""
+      "\"Atura’t · Ancora’t · Tria\", \"Tres gestos petits que es poden fer enmig d’una jornada difícil.\"",
+      "\"Párate · Ánclate · Elige\", \"Tres gestos pequeños que se pueden hacer en mitad de una jornada difícil.\""
     ],
     [
       "\"Pas \" + (i + 1) + \" de 3 · \"",
@@ -886,8 +882,8 @@
       "\"Te acompañamos a dar pasos concretos y arraigados en tierra firme, huyendo de la inmediatez para construir cambios reales que tu día a día pueda sostener.\""
     ],
     [
-      "\"Què vol dir «esperança activa»?\"",
-      "\"¿Qué significa «esperanza activa»?\""
+      "\"Què vol dir \\\"esperança activa\\\"?\"",
+      "\"¿Qué significa \\\"esperanza activa\\\"?\""
     ],
     [
       "\"Esperança Activa\"",
@@ -1090,8 +1086,8 @@
       "\"Emociones difíciles (tristeza, miedo, rabia) como expresión de vínculo con la vida.\""
     ],
     [
-      "\"Del «jo separat» al «jo comunitari»\"",
-      "\"Del «yo separado» al «yo comunitario»\""
+      "\"Del \\\"jo separat\\\" al \\\"jo comunitari\\\"\"",
+      "\"Del \\\"yo separado\\\" al \\\"yo comunitario\\\"\""
     ],
     [
       "\"Mirada sistèmica i pertinença al teixit de la vida.\"",
@@ -1126,8 +1122,8 @@
       "\"Aprender a mirar de frente las emociones difíciles para transformarlas en fuerza.\""
     ],
     [
-      "\"El salt al «nosaltres»\"",
-      "\"El salto al «nosotros»\""
+      "\"El salt al \\\"nosaltres\\\"\"",
+      "\"El salto al \\\"nosotros\\\"\""
     ],
     [
       "\"Eines per entendre el nostre lloc al món des de la pertinença i no des de la soledat.\"",
