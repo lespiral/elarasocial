@@ -1,11 +1,19 @@
 {
   "ca": "acompanyament-individual",
   "title": "Acompañamiento individual",
-  "metafora": {"name": "costat", "text": "Alguien que camina a tu lado, a tu ritmo, mientras la niebla se levanta."},
+  "metafora": {
+    "name": "costat",
+    "text": "Alguien que camina a tu lado, a tu ritmo, mientras la niebla se levanta."
+  },
   "kicker": "A tu lado y a tu ritmo",
   "lead": "Del malestar a la acción con sentido",
   "description": "Del malestar a la acción con sentido",
-  "prices": {"labels": ["Sesión de 1 hora", "Sesión de 1,5 horas"]},
+  "prices": {
+    "labels": [
+      "Sesión de 1 hora",
+      "Sesión de 1,5 horas"
+    ]
+  },
   "sections": [
     {
       "type": "text",
@@ -85,7 +93,7 @@
         "Hay momentos en los que la información no es el problema.",
         "Lo que pesa es la carga emocional, la sensación de ir sola/o, la fatiga de aguantarlo todo, o el vacío de no saber cómo continuar.",
         "Las mentorías individuales son un espacio para **recuperar tu capacidad de sostener la realidad sin romperte**, y transformar la reacción (bloqueo, prisa, autoexigencia, desesperanza) en un proceso que te dé estructura, sentido y dirección.",
-        "**No buscamos “arreglarte”.** Buscamos que puedas volver a ti, escuchar qué es esencial y avanzar con pasos que respeten tu vida: tu cuerpo, tus relaciones y tus límites."
+        "**No buscamos \"arreglarte\".** Buscamos que puedas volver a ti, escuchar qué es esencial y avanzar con pasos que respeten tu vida: tu cuerpo, tus relaciones y tus límites."
       ]
     },
     {
@@ -123,7 +131,7 @@
           "<p>Sí. Todo el proceso es confidencial.</p>"
         ],
         [
-          "¿Y si me preocupa “desbordarme” emocionalmente durante la sesión?",
+          "¿Y si me preocupa \"desbordarme\" emocionalmente durante la sesión?",
           "<p>Es una preocupación habitual. Las mentorías están planteadas como un espacio seguro y respetuoso, donde tú marcas el ritmo.</p><p>Trabajamos recursos de autocuidado y estabilización para que las emociones difíciles puedan ser escuchadas sin quedarnos atrapados en ellas.</p><p>Si estás en un momento especialmente sensible, nos lo puedes comentar antes y lo valoramos juntos para asegurar que sea el entorno adecuado para ti.</p>"
         ],
         [

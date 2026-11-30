@@ -1,10 +1,32 @@
 {
   "title": "El Treball que Reconnecta (grup regular)",
-  "metafora": {"name": "llunes", "text": "Trobada rere trobada, com les fases de la lluna: un ritme que torna i ens sosté."},
+  "metafora": {
+    "name": "llunes",
+    "text": "Trobada rere trobada, com les fases de la lluna: un ritme que torna i ens sosté."
+  },
   "kicker": "Propostes",
   "lead": "Grups regulars amb trobades (quinzenals / mensuals) on aturar-nos, reconnectar amb la vida i transformar el malestar en força col·lectiva al nostre propi ritme.",
   "description": "Grups regulars amb trobades (quinzenals / mensuals) on aturar-nos, reconnectar amb la vida i transformar el malestar en força col·lectiva al nostre propi ritme.",
-  "prices": {"options": [{"label": "Mensual (1 sessió al mes)", "values": [15, 22.5, 30]}, {"label": "Quinzenal (2 sessions al mes)", "values": [30, 45, 60]}]},
+  "prices": {
+    "options": [
+      {
+        "label": "Mensual (1 sessió al mes)",
+        "values": [
+          15,
+          22.5,
+          30
+        ]
+      },
+      {
+        "label": "Quinzenal (2 sessions al mes)",
+        "values": [
+          30,
+          45,
+          60
+        ]
+      }
+    ]
+  },
   "sections": [
     {
       "type": "text",
@@ -47,7 +69,7 @@
         "En lloc de seguir un temari rígid, farem servir El Treball que Reconnecta **com a brúixola**.",
         "A partir de les necessitats que bateguin al grup o de propostes guiades, dedicarem cada trobada a acollir els malestars del dia a dia, o bé a aprofundir en etapes concretes de l’Espiral (Arrelar, Honrar el dolor, Veure amb nous ulls i Passar a l’acció).",
         "Sessió a sessió, anirem teixint un camí compartit d’autocura, resiliència i xarxa.",
-        "Treballarem recursos vius per sostenir les emocions difícils i recuperar la claredat davant la incertesa. L’objectiu no és “arribar al final”, sinó que trobada rere trobada **cultivis la força interior** i la mirada àmplia necessàries per sostenir el teu quotidià."
+        "Treballarem recursos vius per sostenir les emocions difícils i recuperar la claredat davant la incertesa. L’objectiu no és \"arribar al final\", sinó que trobada rere trobada **cultivis la força interior** i la mirada àmplia necessàries per sostenir el teu quotidià."
       ]
     },
     {
@@ -107,11 +129,11 @@
           "<p>No és obligatori.</p><p>Pots participar amb més o menys paraula segons el moment; l’entorn està pensat perquè sigui segur.</p>"
         ],
         [
-          "Què vol dir “esperança activa”?",
+          "Què vol dir \"esperança activa\"?",
           "<p>És el resultat d’aquest recorregut: transformar dolor i incertesa en claredat, suport i acció significativa, sostinguda per la comunitat.</p>"
         ],
         [
-          "I si em preocupa “desbordar-me” emocionalment durant les trobades?",
+          "I si em preocupa \"desbordar-me\" emocionalment durant les trobades?",
           "<p>És una preocupació habitual. Les trobades estan plantejades com un espai segur i respectuós, on tu marques el ritme: pots parar, respirar, no compartir o sortir un moment si ho necessites.</p><p>Treballem recursos d’autocura i estabilització perquè les emocions difícils puguin ser escoltades sense quedar-hi atrapats. Si estàs en un moment especialment sensible, ens ho pots comentar abans i ho valorem plegats per assegurar que sigui l’entorn adequat per a tu.</p>"
         ],
         [

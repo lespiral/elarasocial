@@ -1,7 +1,10 @@
 {
   "ca": "7-passes-cap-a-lesperanca-activa-comunitats",
   "title": "7 pasos hacia la Esperanza Activa",
-  "metafora": {"name": "passes-comunitat", "text": "Los mismos siete pasos, y en la otra orilla os espera vuestra comunidad."},
+  "metafora": {
+    "name": "passes-comunitat",
+    "text": "Los mismos siete pasos, y en la otra orilla os espera vuestra comunidad."
+  },
   "kicker": "Una experiencia que podemos adaptar a la realidad de tu organización",
   "lead": "Cuatro recorridos. Una misma Espiral. Vuestro contexto.",
   "sections": [
@@ -132,7 +135,7 @@
       "paragraphs": [
         "Muchas organizaciones disponen de proyectos, servicios, recursos y oportunidades de participación, pero a menudo es difícil que las personas los conozcan, los sientan propios o identifiquen qué papel podrían tener en ellos.",
         "Los 7 pasos ofrecen **otra puerta de entrada**.",
-        "En lugar de empezar explicando: “Esta es nuestra entidad y estos son nuestros servicios”, podemos empezar preguntando:"
+        "En lugar de empezar explicando: \"Esta es nuestra entidad y estos son nuestros servicios\", podemos empezar preguntando:"
       ],
       "list": [
         "¿Qué te importa?",
@@ -213,11 +216,11 @@
           "<p>No. Es un mini-curso vivencial de prácticas y reflexión.</p><p>Puede ayudar mucho, pero no sustituye la psicoterapia si estás en un momento clínicamente delicado.</p>"
         ],
         [
-          "¿Qué quiere decir “esperanza activa”?",
+          "¿Qué quiere decir \"esperanza activa\"?",
           "<p>Es el resultado de este recorrido: transformar dolor e incertidumbre en claridad, apoyo y acción significativa, sostenida por la comunidad.</p>"
         ],
         [
-          "¿Y si me preocupa “desbordarme” emocionalmente durante el curso?",
+          "¿Y si me preocupa \"desbordarme\" emocionalmente durante el curso?",
           "<p>Es una preocupación habitual. El ciclo está planteado como un espacio seguro y respetuoso, donde tú marcas el ritmo: puedes parar, respirar o dejarlo si lo necesitas.</p><p>Si estás en un momento especialmente sensible, nos lo puedes comentar antes y lo valoramos juntos para asegurar que sea el entorno adecuado para ti.</p>"
         ]
       ]
