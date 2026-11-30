@@ -23,7 +23,7 @@
         "title": "Què hi guanyeu",
         "items": [
           "Un recurs que pot ser gratuït per a les persones que ateneu i sense llista d'espera.",
-          "Un recurs gratuït per a les persones que ateneu.",
+          "Un recurs gratuït per a les persones que ateneu, a prop de casa.",
           "Només cal orientar: la resta ho fa cada persona al seu ritme."
         ]
       },
@@ -37,22 +37,16 @@
       }
     },
     {
-      "type": "cards",
-      "tone": "accent",
+      "type": "text",
       "band": "soft",
-      "id": "criteri-cost",
-      "title": "Criteri d'entrada i cost",
-      "items": [
-        {
-          "icon": "seal-check",
-          "title": "Criteri d'entrada",
-          "text": "Es dona en començar la col·laboració."
-        },
-        {
-          "icon": "coins",
-          "title": "Quant costa",
-          "text": "A concretar en la primera conversa."
-        }
+      "id": "criteri",
+      "html": true,
+      "title": "Criteri d'entrada",
+      "paragraphs": [
+        "Treballem amb espais que comparteixen el que ens mou: la salut mental i comunitària, l'economia social i solidària, l'acció climàtica i el bé comú. Volem que el camí encaixi amb els valors del vostre espai i amb els nostres: cura de la vida, presència i consciència, suport mutu i acció concreta. Ho parlem en la primera conversa."
+      ],
+      "after": [
+        "<a href=\"/sobre-nosaltres/\">Els nostres valors</a>"
       ]
     },
     {
@@ -68,7 +62,7 @@
           "title": "Parlem i confirmem que encaixem"
         },
         {
-          "title": "Signeu el consentiment"
+          "title": "Decidiu què compartim"
         },
         {
           "title": "Preparem la pàgina i el cartell"
@@ -83,10 +77,9 @@
       "band": "soft",
       "id": "comencem",
       "variant": "sun",
-      "pill": "Estem començant",
-      "title": "Busquem els primers centres col·laboradors",
+      "title": "Un camí preparat per obrir al vostre espai.",
       "paragraphs": [
-        "Encara no hi ha centres col·laboradors. Busquem els primers."
+        "Les rutes ja es poden fer i els cursos s'estan preparant. Us acompanyem perquè arribi a les persones del vostre espai, amb una pàgina i un cartell propis."
       ],
       "buttons": [
         {
@@ -102,8 +95,8 @@
       "title": "Preguntes freqüents",
       "items": [
         [
-          "Cal pagar?",
-          "A concretar en la primera conversa."
+          "Quant costa?",
+          "Depèn del que necessiteu: només un cartell o fulls per al vostre local, o una web pròpia per a l'espai. Ho concretem en la primera conversa."
         ],
         [
           "I si no encaixem amb els valors?",

@@ -23,7 +23,7 @@
         "title": "Qué ganáis",
         "items": [
           "Un recurso que puede ser gratuito para las personas que atendéis y sin lista de espera.",
-          "Un recurso gratuito para las personas que atendéis.",
+          "Un recurso gratuito para las personas que atendéis, cerca de casa.",
           "Solo hace falta orientar: el resto lo hace cada persona a su ritmo."
         ]
       },
@@ -37,22 +37,16 @@
       }
     },
     {
-      "type": "cards",
-      "tone": "accent",
+      "type": "text",
       "band": "soft",
-      "id": "criteri-cost",
-      "title": "Criterio de entrada y coste",
-      "items": [
-        {
-          "icon": "seal-check",
-          "title": "Criterio de entrada",
-          "text": "Se da al empezar la colaboración."
-        },
-        {
-          "icon": "coins",
-          "title": "Cuánto cuesta",
-          "text": "A concretar en la primera conversación."
-        }
+      "id": "criteri",
+      "html": true,
+      "title": "Criterio de entrada",
+      "paragraphs": [
+        "Trabajamos con espacios que comparten lo que nos mueve: la salud mental y comunitaria, la economía social y solidaria, la acción climática y el bien común. Queremos que el camino encaje con los valores de vuestro espacio y con los nuestros: cuidado de la vida, presencia y conciencia, apoyo mutuo y acción concreta. Lo hablamos en la primera conversación."
+      ],
+      "after": [
+        "<a href=\"/es/sobre-nosotros/\">Nuestros valores</a>"
       ]
     },
     {
@@ -68,7 +62,7 @@
           "title": "Hablamos y confirmamos que encajamos"
         },
         {
-          "title": "Firmáis el consentimiento"
+          "title": "Decidid qué compartimos"
         },
         {
           "title": "Preparamos la página y el cartel"
@@ -83,10 +77,9 @@
       "band": "soft",
       "id": "comencem",
       "variant": "sun",
-      "pill": "Estamos empezando",
-      "title": "Buscamos los primeros centros colaboradores",
+      "title": "Un camino preparado para abrir en vuestro espacio.",
       "paragraphs": [
-        "Todavía no hay centros colaboradores. Buscamos los primeros."
+        "Las rutas ya se pueden hacer y los cursos se están preparando. Os acompañamos para que llegue a las personas de vuestro espacio, con una página y un cartel propios."
       ],
       "buttons": [
         {
@@ -102,8 +95,8 @@
       "title": "Preguntas frecuentes",
       "items": [
         [
-          "¿Hay que pagar?",
-          "A concretar en la primera conversación."
+          "¿Cuánto cuesta?",
+          "Depende de lo que necesitéis: solo un cartel o folletos para vuestro local, o una web propia para el espacio. Lo concretamos en la primera conversación."
         ],
         [
           "¿Y si no encajamos con los valores?",
