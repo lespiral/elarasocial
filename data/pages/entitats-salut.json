@@ -146,7 +146,8 @@
       "list": [
         "Una fitxa per a la consulta, amb un QR.",
         "No es comparteix cap dada de pacients: només un enllaç."
-      ]
+      ],
+      "quote_after_lead": true
     },
     {
       "type": "limits",
@@ -195,10 +196,6 @@
         {
           "text": "Centre col·laborador",
           "href": "entitats-centre-colaborador"
-        },
-        {
-          "text": "Curs a mida",
-          "href": "entitats-curs-a-mida"
         }
       ],
       "after": [

@@ -100,7 +100,7 @@
       ],
       "buttons": [
         {
-          "text": "Ver todos los cursos en Caminos",
+          "text": "Ver todos los cursos en Camins d'Esperança",
           "href": "https://esperanzaactiva.org/"
         }
       ]
@@ -146,7 +146,8 @@
       "list": [
         "Una ficha para la consulta, con un QR.",
         "No se comparte ningún dato de pacientes: solo un enlace."
-      ]
+      ],
+      "quote_after_lead": true
     },
     {
       "type": "limits",
@@ -195,10 +196,6 @@
         {
           "text": "Centro colaborador",
           "href": "entidades-centro-colaborador"
-        },
-        {
-          "text": "Curso a medida",
-          "href": "entidades-curso-a-medida"
         }
       ],
       "after": [

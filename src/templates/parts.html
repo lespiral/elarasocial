@@ -245,8 +245,10 @@
       {# El primer paràgraf, més gran; si no hi ha llista, la resta va dins d'un quadre de color #}
       {% set pars = s.paragraphs or [] %}
       <div class="prose">
-        {% if s.quote %}<blockquote class="quote"><p>{{ s.quote }}</p></blockquote>{% endif %}
+        {# "quote_after_lead": true: l'etiqueta (primer paràgraf) va abans de la citació #}
+        {% if s.quote and not s.quote_after_lead %}<blockquote class="quote"><p>{{ s.quote }}</p></blockquote>{% endif %}
         {% if pars %}<p class="prose__lead">{{ pars[0] }}</p>{% endif %}
+        {% if s.quote and s.quote_after_lead %}<blockquote class="quote"><p>{{ s.quote }}</p></blockquote>{% endif %}
         {% if pars|length > 1 and not s.list %}
         <div class="prose__box">{% for p in pars[1:] %}<p>{{ p }}</p>{% endfor %}</div>
         {% else %}

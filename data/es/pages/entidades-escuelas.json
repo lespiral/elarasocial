@@ -100,7 +100,7 @@
       ],
       "buttons": [
         {
-          "text": "Ver todos los cursos en Caminos",
+          "text": "Ver todos los cursos en Camins d'Esperança",
           "href": "https://esperanzaactiva.org/"
         }
       ]
@@ -202,10 +202,6 @@
         {
           "text": "Centro colaborador",
           "href": "entidades-centro-colaborador"
-        },
-        {
-          "text": "Curso a medida",
-          "href": "entidades-curso-a-medida"
         }
       ],
       "after": [

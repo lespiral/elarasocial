@@ -100,7 +100,7 @@
       ],
       "buttons": [
         {
-          "text": "Ver todos los cursos en Caminos",
+          "text": "Ver todos los cursos en Camins d'Esperança",
           "href": "https://esperanzaactiva.org/"
         }
       ]
@@ -149,7 +149,7 @@
       "title": "Cómo darlo a conocer",
       "list_icon": "signpost",
       "list": [
-        "Haceros centro colaborador: página propia en Caminos (para espacios afines).",
+        "Haceros centro colaborador: página propia en Camins d'Esperança (para espacios afines).",
         "Un curso a medida, si tenéis recursos propios."
       ],
       "after": [
@@ -203,10 +203,6 @@
         {
           "text": "Centro colaborador",
           "href": "entidades-centro-colaborador"
-        },
-        {
-          "text": "Administraciones y servicios",
-          "href": "entidades-administracion"
         }
       ],
       "after": [
