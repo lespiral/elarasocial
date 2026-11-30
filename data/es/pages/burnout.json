@@ -132,23 +132,26 @@
       ]
     },
     {
-      "type": "form",
+      "type": "cta",
       "id": "inscripcion",
-      "title": "Inscripción",
-      "forms": [
+      "title": "Inscripción: escríbenos y hablamos",
+      "paragraphs": [
+        "Para apuntarte o para adaptar el programa a tu equipo, escríbenos y hablamos."
+      ],
+      "buttons": [
         {
-          "label": "Inscripción al programa",
-          "form": "1FAIpQLSd2fnk6tLNd6tHTiBtmcFY_0Q7m4NXu0BOXPQKDFvBgnpaF1w",
-          "height": 2800
+          "text": "Escríbenos por WhatsApp",
+          "href": "https://wa.me/34672863202?text=Hola%2C%20me%20interesa%20el%20Programa%20Burnout.%20Me%20gustar%C3%ADa%20recibir%20m%C3%A1s%20informaci%C3%B3n."
         },
         {
-          "label": "¿Quieres que adaptemos el programa a tu equipo?",
-          "form": "1FAIpQLScoYITN7EBxzQ7e0aYXMBTRbcKH4zUWjBMDlSfJqXVy_lWgYQ",
-          "height": 3200
+          "text": "Escríbenos por correo",
+          "href": "mailto:esperanza@elarasocial.com?subject=Programa%20Burnout",
+          "aria": "Escríbenos por correo (abre un correo)"
         }
       ],
-      "paragraphs": [
-        "¿Quieres que adaptemos el programa a tu equipo? Explicadnos brevemente qué os pasa y os proponemos una versión a medida."
+      "after": [
+        "WhatsApp: 672 86 32 02 · Correo: esperanza@elarasocial.com",
+        "Si nos cuentas quién eres, de dónde eres y qué buscas, podremos responderte antes. Te respondemos en pocos días."
       ]
     }
   ]

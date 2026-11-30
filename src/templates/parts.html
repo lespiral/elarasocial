@@ -286,6 +286,8 @@
     {% elif s.type == 'cta' %}
       {% if s.paragraphs %}<div class="cta-box__text">{% for p in s.paragraphs %}<p>{{ p }}</p>{% endfor %}</div>{% endif %}
       {% if s.buttons %}<p class="block__actions block__actions--center">{% for b in s.buttons %}{{ button(b, root, 'btn--light' if loop.first else 'btn--ghost-light') }}{% endfor %}</p>{% endif %}
+      {# "after": línies petites sota els botons (p. ex. l'adreça per copiar-la) #}
+      {% if s.after %}<div class="cta-box__small">{% for p in s.after %}<p>{{ p }}</p>{% endfor %}</div>{% endif %}
       </div>
     {% elif s.type == 'form' %}
       {% for p in s.paragraphs or [] %}<p>{{ p }}</p>{% endfor %}

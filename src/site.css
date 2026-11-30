@@ -558,6 +558,9 @@ h1 { font-weight: 800; letter-spacing: -.022em; }
 .cta-box__text p { color: #dfe8f1; }
 .cta-box__text p:last-child { margin-bottom: 0; }
 .cta-box .block__actions { margin-top: 28px; }
+.cta-box__small { max-width: 640px; margin: 20px auto 0; font-size: .95rem; }
+.cta-box__small p { color: #dfe8f1; margin: 0 0 6px; }
+.cta-box__small p:last-child { margin-bottom: 0; }
 
 /* Les propostes, en tres columnes a l'ordinador (en quatre, el text quedava massa estret) */
 .cards--left { grid-template-columns: repeat(auto-fit, minmax(min(100%, 290px), 1fr)); }
