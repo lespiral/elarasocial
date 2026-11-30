@@ -181,7 +181,6 @@
           "kicker": "Para las personas que atendéis",
           "title": "Caminos de Esperanza [Activa] para las personas que atendéis",
           "summary": "Cursos en línea y caminatas que salen de vuestro espacio. Solo hace falta orientar.",
-          "meta": "Sin acuerdo ni trámite",
           "scene": "ruta",
           "text": "Caminos de Esperanza son cursos en línea gratuitos, que se están preparando, y caminatas que salen de la puerta de vuestro espacio. Vosotros solo orientáis; cada persona lo hace a su ritmo.",
           "rows": [
@@ -190,8 +189,8 @@
               "Gratuito para las personas"
             ],
             [
-              "Para vosotros",
-              "Ningún acuerdo ni trámite para orientar"
+              "Para quién",
+              "Las personas usuarias, trabajadoras o miembros de vuestro espacio."
             ]
           ],
           "button": {
@@ -259,14 +258,6 @@
       "id": "preguntas-frecuentes",
       "title": "Preguntas frecuentes",
       "items": [
-        [
-          "¿Hay que pagar por orientar hacia Caminos?",
-          "No. Orientar no pide ningún acuerdo ni trámite, y los cursos y las rutas son gratuitos."
-        ],
-        [
-          "¿Qué es un centro colaborador?",
-          "Un espacio que orienta hacia Caminos y comparte los valores del proyecto. Tiene página propia en Caminos, cartel con QR y sello, y lo concretamos con un acuerdo por escrito."
-        ],
         [
           "¿Cuánto cuesta?",
           "Depende del número de personas, de las sesiones, del formato y del lugar. Os enviamos un presupuesto antes de que decidáis nada, y pedirlo no os compromete a nada."

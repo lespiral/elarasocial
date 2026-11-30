@@ -180,7 +180,6 @@
           "kicker": "Per a les persones que atengueu",
           "title": "Camins d'Esperança [Activa] per a les persones que atengueu",
           "summary": "Cursos en línia i caminades que surten del vostre espai. Només cal orientar.",
-          "meta": "Sense acord ni tràmit",
           "scene": "ruta",
           "text": "Camins d'Esperança són cursos en línia gratuïts, que s'estan preparant, i caminades que surten de la porta del vostre espai. Vosaltres només orienteu; cada persona ho fa al seu ritme.",
           "rows": [
@@ -189,8 +188,8 @@
               "Gratuït per a les persones"
             ],
             [
-              "Per a vosaltres",
-              "Cap acord ni tràmit per orientar"
+              "Per a qui",
+              "Les persones usuàries, treballadores o membres del vostre espai."
             ]
           ],
           "button": {
@@ -258,14 +257,6 @@
       "id": "preguntes-frequents",
       "title": "Preguntes freqüents",
       "items": [
-        [
-          "Cal pagar per orientar cap a Camins?",
-          "No. Orientar no demana cap acord ni cap tràmit, i els cursos i les rutes són gratuïts."
-        ],
-        [
-          "Què és un centre col·laborador?",
-          "Un espai que orienta cap a Camins i comparteix els valors del projecte. Té pàgina pròpia a Camins, cartell amb QR i segell, i ho concretem amb un acord per escrit."
-        ],
         [
           "Quant costa?",
           "Depèn del nombre de persones, de les sessions, del format i del lloc. Us enviem un pressupost abans que decidiu res, i demanar-lo no us compromet a res."
