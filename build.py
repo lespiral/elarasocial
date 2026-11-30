@@ -176,9 +176,11 @@ def check_prices(raw):
         for f, p in pgs:
             ca = p["slug"] if lang == "ca" else p.get("ca")
             txt = info_text(p.get("sections"))
+            # Si la pàgina ja no porta cap bloc de preus ("durades" o nota «dades»), els preus només viuen a "prices" (Persones) i no hi ha res a comparar
+            has_info = any(x.get("type") == "durades" or (x.get("type") == "note" and x.get("id") == "dades") for x in p.get("sections") or [])
             if "€" in txt and ca not in PRICES:
                 errors.append(f"{f.relative_to(ROOT)}: «dades» porta preus però la proposta no té \"prices\" a {ca}.json (la pàgina Persones no els podria agafar)")
-            for o in PRICES.get(ca, []) if "€" in txt or lang == "ca" else []:
+            for o in PRICES.get(ca, []) if "€" in txt or (lang == "ca" and has_info) else []:
                 for v in o["values"]:
                     if not re.search(r"(?<![\d,.])" + re.escape(fmt_price(v)) + r"(?![\d,])", txt):
                         errors.append(f"{f.relative_to(ROOT)}: el preu {fmt_price(v)} € ({o['label']}) de \"prices\" no surt al text de «dades»")

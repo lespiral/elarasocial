@@ -36,7 +36,7 @@
 
 {# Targetes: [{"photo" (src/img/…), "icon", "title", "subtitle", "meta": [...], "text", "paragraphs": [...], "list": [...], "foot", "href", "button", "links": [{"text", "href"}], "badge"}] #}
 {% macro cards(items, root, heading_level=3, align='center', tone='') -%}
-<ul class="cards cards--3{% if align == 'left' %} cards--left{% endif %}{% if tone == 'blue' %} cards--blue{% endif %}{% if tone == 'accent' %} cards--accent{% endif %}{% if tone == 'row' %} cards--row{% endif %}{% if tone == 'courses' %} cards--courses{% endif %}{% if tone == 'compact' %} cards--compact{% endif %}">
+<ul class="cards cards--3{% if align == 'left' %} cards--left{% endif %}{% if tone == 'blue' %} cards--blue{% endif %}{% if tone == 'accent' %} cards--accent{% endif %}{% if tone == 'row' %} cards--row{% endif %}{% if tone == 'courses' %} cards--courses{% endif %}{% if tone == 'compact' %} cards--compact{% endif %}{% if tone == 'strip' %} cards--strip{% endif %}{% if tone == 'grid3' %} cards--grid3{% endif %}">
   {% for c in items %}
   <li class="card card--course"{% if c.id %} id="{{ c.id }}"{% endif %}>
     {% if c.photo %}<span class="card__photo"><img src="{{ aroot }}assets/img/{{ c.photo }}" alt="" width="320" height="320" loading="lazy" decoding="async"></span>{% endif %}
@@ -284,6 +284,14 @@
     {% elif s.type == 'infografia' %}
       {% include "infografies/infografia-" ~ s.name ~ ".html" %}
     {% elif s.type == 'cta' %}
+      {# "columns": dues o més sortides una al costat de l'altra, cada una amb "title", "paragraphs", "buttons" i "after" (línies petites) #}
+      {% if s.columns %}<div class="cta-cols">{% for c in s.columns %}
+        <div class="cta-col">
+          {% if c.title %}<h3 class="cta-col__t">{{ c.title }}</h3>{% endif %}
+          {% for p in c.paragraphs or [] %}<p class="cta-col__p">{{ p }}</p>{% endfor %}
+          {% if c.buttons %}<p class="block__actions block__actions--center">{% for b in c.buttons %}{{ button(b, root, 'btn--light' if loop.first else 'btn--ghost-light') }}{% endfor %}</p>{% endif %}
+          {% if c.after %}<div class="cta-box__small">{% for p in c.after %}<p>{{ p }}</p>{% endfor %}</div>{% endif %}
+        </div>{% endfor %}</div>{% endif %}
       {% if s.paragraphs %}<div class="cta-box__text">{% for p in s.paragraphs %}<p>{{ p }}</p>{% endfor %}</div>{% endif %}
       {% if s.buttons %}<p class="block__actions block__actions--center">{% for b in s.buttons %}{{ button(b, root, 'btn--light' if loop.first else 'btn--ghost-light') }}{% endfor %}</p>{% endif %}
       {# "after": línies petites sota els botons (p. ex. l'adreça per copiar-la) #}

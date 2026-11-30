@@ -5,8 +5,8 @@
     "text": "Sota terra, les arrels es troben: formem part d’una xarxa viva."
   },
   "kicker": "Propostes",
-  "lead": "Un espai per reconnectar amb la vida, transformar el dolor personal i/o pel món en força activa i trobar formes concretes de compromís personal i comunitari.",
-  "description": "Un espai per reconnectar amb la vida, transformar el dolor personal i/o pel món en força activa i trobar formes concretes de compromís personal i comunitari.",
+  "lead": "Un espai en grup per reconnectar amb la vida, fer lloc al que ens dol i trobar petits passos per actuar plegats.",
+  "description": "Un espai en grup per reconnectar amb la vida, fer lloc al que ens dol i trobar petits passos per actuar plegats.",
   "prices": {
     "options": [
       {
@@ -37,178 +37,133 @@
   },
   "sections": [
     {
-      "type": "durades",
+      "type": "cards",
       "band": "white",
       "id": "durada",
-      "title": "Tria la durada",
-      "label": "Durada",
-      "default": "",
-      "tiers": [
-        "Reduït",
-        "Estàndard",
-        "Sostenidor"
+      "title": "Es pot viure de diferents maneres",
+      "before": [
+        "El Treball que Reconnecta s’adapta a cada grup. Aquests són els formats més habituals:"
       ],
+      "align": "left",
       "items": [
         {
-          "key": "taller",
-          "tab": "Taller",
-          "tab_sub": "2 h",
-          "phrase": "Una primera immersió a l'espiral, en una sola trobada.",
-          "value": "Taller (2 h)",
-          "title": "2 hores",
-          "paragraphs": [
-            "**Un taller segur** per treballar crisis personals (angoixa pel futur, estrès laboral, dificultats d’habitatge…) i també crisis globals (polarització social, discursos d’odi, canvi climàtic i altres amenaces compartides)."
-          ],
-          "dades": [
-            "16 / 23 / 30 €: preu reduït / estàndard / sostenidor.",
-            "**Si sou una entitat, cooperativa o col·lectiu** i voleu fer aquest taller, els preus són per a grups i a mida: escriviu-nos i us enviem un pressupost."
-          ],
-          "buttons": [
-            {
-              "text": "Inscripció",
-              "href": "#inscripcio"
-            },
-            {
-              "text": "Contacta amb nosaltres",
-              "href": "contacte"
-            }
-          ]
+          "icon": "campfire",
+          "title": "Taller",
+          "text": "Una primera immersió a l’espiral, en una sola trobada. De 2 a 4 hores."
         },
         {
-          "key": "cicle",
-          "tab": "Cicle",
-          "tab_sub": "4 × 2 h",
-          "phrase": "Temps entre sessions per integrar el que va sorgint.",
-          "value": "Cicle (4 × 2 h)",
-          "title": "4 sessions de 2 hores",
-          "paragraphs": [
-            "Aquest cicle ofereix **un lloc segur** per treballar crisis personals (angoixa pel futur, estrès laboral, dificultats amb l’habitatge…) i també crisis globals (polarització social, discursos d’odi, canvi climàtic i altres amenaces compartides)."
-          ],
-          "dades": [
-            "61 € preu reduït / 90 € preu estàndard / 119 € preu sostenidor.",
-            "**Si sou una entitat, cooperativa o col·lectiu** i voleu fer aquest taller, els preus són per a grups i a mida: escriviu-nos i us enviem un pressupost."
-          ],
-          "buttons": [
-            {
-              "text": "Inscripció",
-              "href": "#inscripcio"
-            },
-            {
-              "text": "Contacta amb nosaltres",
-              "href": "contacte"
-            }
-          ]
+          "icon": "arrows-clockwise",
+          "title": "Cicle de tallers",
+          "text": "Diverses trobades, setmanals, quinzenals o mensuals, amb temps entre elles per integrar el que va sorgint."
         },
         {
-          "key": "cap-de-setmana",
-          "tab": "Cap de setmana",
-          "tab_sub": "2 × 6 h",
-          "phrase": "Dos dies d'immersió, amb més espai per anar a fons.",
-          "value": "Cap de setmana (2 × 6 h)",
-          "title": "2 sessions de 6 hores (dissabte i diumenge)",
-          "paragraphs": [
-            "De vegades, per metabolitzar tot allò que ens travessa, necessitem una pausa més llarga.",
-            "Aquest taller de cap de setmana és **un espai d’immersió** per reconnectar amb la vida i transformar el dolor en força compartida.",
-            "Durant dos dies, teixirem un lloc segur per treballar amb calma tant les crisis personals (l’estrès, la incertesa vital) com l’esgotament que ens generen els grans reptes globals.",
-            "Temps de qualitat per trobar, en comunitat, **formes concretes d’acció i compromís**."
-          ],
-          "dades": [
-            "92 € preu reduït / 135 € preu estàndard / 179 € preu sostenidor.",
-            "**Si sou una entitat, cooperativa o col·lectiu** i voleu fer aquest taller, els preus són per a grups i a mida: escriviu-nos i us enviem un pressupost."
-          ],
-          "buttons": [
-            {
-              "text": "Inscripció",
-              "href": "#inscripcio"
-            },
-            {
-              "text": "Contacta amb nosaltres",
-              "href": "contacte"
-            }
-          ]
+          "icon": "mountains",
+          "title": "Intensiu",
+          "text": "Un espai més llarg per anar a fons, a convenir."
         }
-      ],
-      "hint": "Tria una durada per veure'n el detall, els preus i les properes dates."
+      ]
+    },
+    {
+      "type": "cards",
+      "band": "white",
+      "id": "durada-sortides",
+      "align": "left",
+      "items": [
+        {
+          "icon": "handshake",
+          "title": "Per a entitats, equips i col·lectius",
+          "text": "Ho adaptem a mida.",
+          "href": "entitats#demana-proposta",
+          "button": "Demana una proposta"
+        },
+        {
+          "icon": "calendar-dots",
+          "title": "Per a persones",
+          "text": "Quan obrim una convocatòria, l’anunciarem a les xarxes.",
+          "href": "#inscripcio",
+          "button": "Avisa’m"
+        }
+      ]
     },
     {
       "type": "text",
       "html": true,
-      "title": "Què t'emportaràs",
+      "title": "L’espiral: quatre moviments",
       "infografia": "espiral",
       "variant": "tqr",
       "id": "que-temportaras"
     },
     {
-      "type": "text",
-      "html": true,
-      "list": [
-        "Recorrerem de manera vivencial l’Espiral d’El Treball que Reconnecta (Arrelar, Honrar el dolor, Veure amb nous ulls i Passar a l’acció).",
-        "Treballarem autocura, resiliència i suport comunitari per transformar dolor i incertesa en claredat, esperança activa i acció significativa."
-      ],
-      "durada": "taller",
+      "type": "cards",
       "band": "white",
-      "id": "emportaras-taller"
-    },
-    {
-      "type": "text",
-      "html": true,
-      "paragraphs": [
-        "Recorrerem de manera vivencial l’espiral d’El Treball que Reconnecta de Joanna Macy: Arrelar, Honrar el dolor, Veure amb nous ulls i Passar a l’acció.",
-        "En 4 sessions, anirem fent **un camí compartit** que combina autocura, resiliència i suport comunitari.",
-        "Treballarem recursos per sostenir emocions difícils i recuperar claredat quan hi ha incertesa. L’objectiu és que puguis sortir amb més força interior, una mirada més ampla i **passos concrets** per sostenir en el temps allò que hagis descobert i viscut."
-      ],
-      "durada": "cicle",
-      "band": "white",
-      "id": "emportaras-cicle"
-    },
-    {
-      "type": "text",
-      "html": true,
-      "paragraphs": [
-        "En aquest espai tindrem el temps necessari per aturar-nos i connectar a fons amb allò que realment ens importa.",
-        "Treballarem des del marc d'El Treball que Reconnecta, recorrent la famosa espiral de Joanna Macy (Arrelar, Honrar el dolor, Veure amb nous ulls i Passar a l’acció).",
-        "Un camí compartit d’autocura i xarxa per aprendre a sostenir les emocions difícils davant la incertesa.",
-        "L’objectiu és que recuperis la claredat i surtis d’aquí amb **la força interior i els passos concrets** per sostenir-te en el temps."
-      ],
-      "durada": "cap-de-setmana",
-      "band": "white",
-      "id": "emportaras-cap-de-setmana"
-    },
-    {
-      "type": "text",
-      "html": true,
-      "band": "soft",
-      "title": "Explorarem…",
-      "list": [
-        "<strong>L’Espiral del TqR:</strong> Arrelar → Honrar el dolor → Veure amb nous ulls → Passar a l’acció.",
-        "<strong>La gratitud com a arrel:</strong> allò que ens sosté (persones, recursos interns, natura).",
-        "<strong>El sentit del dolor pel món:</strong> emocions difícils (tristesa, por, ràbia) com a expressió de vincle amb la vida.",
-        "<strong>Del \"jo separat\" al \"jo comunitari\":</strong> mirada sistèmica i pertinença al teixit de la vida.",
-        "<strong>Com tancar amb petits passos:</strong> propòsit vital, continuïtat i xarxes de suport."
-      ]
-    },
-    {
-      "type": "text",
-      "html": true,
       "title": "Practicarem…",
-      "list": [
-        "Pràctiques guiades i moments d’aterratge per connectar amb cos i present.",
-        "Dinàmiques d’introspecció per donar nom al que ens passa i ordenar-ho per dins.",
-        "Diàleg profund i escolta mútua, amb participació al teu ritme (sense obligació de compartir).",
-        "Recursos d’autocura i estabilitat interna per sostenir emocions difícils.",
-        "Pràctiques inspirades en la natura i la saviesa col·lectiva (mirada sistèmica).",
-        "Un tancament d’integració amb passos concrets (continuïtat i compromís compartit)."
+      "items": [
+        {
+          "icon": "footprints",
+          "title": "Aterrar",
+          "text": "Pràctiques guiades per connectar amb el cos i el present."
+        },
+        {
+          "icon": "lightbulb",
+          "title": "Donar nom",
+          "text": "Dinàmiques d’introspecció per ordenar el que ens passa per dins."
+        },
+        {
+          "icon": "chats-circle",
+          "title": "Parlar i escoltar",
+          "text": "Diàleg profund, al teu ritme i sense obligació de compartir."
+        },
+        {
+          "icon": "hand-heart",
+          "title": "Sostenir-nos",
+          "text": "Recursos d’autocura i estabilitat per acompanyar emocions difícils."
+        },
+        {
+          "icon": "tree",
+          "title": "Mirar la natura",
+          "text": "Pràctiques inspirades en la natura i en el que sabem fer plegats."
+        },
+        {
+          "icon": "path",
+          "title": "Tancar amb passos",
+          "text": "Un tancament amb passos concrets, per continuar plegats."
+        }
+      ],
+      "tone": "grid3"
+    },
+    {
+      "type": "cards",
+      "band": "soft",
+      "title": "Aquí marques tu el ritme",
+      "tone": "strip",
+      "items": [
+        {
+          "icon": "hourglass",
+          "title": "Pots parar"
+        },
+        {
+          "icon": "flower-lotus",
+          "title": "Pots respirar"
+        },
+        {
+          "icon": "heart",
+          "title": "Pots no compartir"
+        },
+        {
+          "icon": "person-simple-walk",
+          "title": "Pots sortir un moment si ho necessites"
+        }
       ]
     },
     {
       "type": "faq",
       "id": "preguntes",
-      "title": "FAQ",
+      "title": "Preguntes freqüents",
       "intro": "Si tens dubtes sobre si aquesta proposta és per a tu, aquí tens respostes ràpides. Si vols, escriu-nos i t’orientem.",
       "items": [
         [
-          "Aquesta proposta és per a mi si estic passant un moment difícil?",
-          "<p>Pot ser-ho. El Treball que Reconnecta està pensat com un lloc segur per explorar emocions difícils i enfortir resiliència i autocura.</p><p>Tu marques el ritme i esculls què compartir.</p><p>Si estàs en una crisi aguda, és millor valorar-ho abans per assegurar el suport adequat.</p><p>Consulta’ns. En el nostre equip hi ha professionals de la psicoteràpia i et podem ajudar a valorar-ho.</p>"
+          "I si estic passant un moment difícil o em preocupa desbordar-me?",
+          "<p>És una preocupació habitual. Treballem recursos d’autocura i estabilitat perquè les emocions difícils es puguin escoltar sense quedar-hi atrapades. Si estàs en un moment especialment delicat, consulta’ns abans: en el nostre equip hi ha professionals de la psicoteràpia i et podem ajudar a valorar-ho.</p>"
         ],
         [
           "Cal experiència prèvia en atenció plena o treball grupal?",
@@ -219,43 +174,53 @@
           "<p>De crisis personals (angoixa pel futur, estrès laboral, dificultats d’habitatge…) i també de crisis globals (polarització, discursos d’odi, canvi climàtic…).</p>"
         ],
         [
-          "Què passa després?",
-          "<p>Tanquem amb passos petits i concrets i amb la idea de continuïtat: xarxes de suport i compromís compartit.</p>"
-        ],
-        [
           "És teràpia?",
-          "<p>No. És un taller vivencial i comunitari.</p><p>Pot ser transformador, però no substitueix un procés terapèutic individual quan cal.</p>"
-        ],
-        [
-          "Hauré de parlar davant de tothom?",
-          "<p>No és obligatori.</p><p>Pots participar amb més o menys paraula segons el moment; l’entorn està pensat perquè sigui segur.</p>"
+          "<p>No. És una proposta vivencial i comunitària. No substitueix un procés terapèutic individual quan cal.</p>"
         ],
         [
           "Què vol dir \"esperança activa\"?",
-          "<p>És el resultat d’aquest recorregut: transformar dolor i incertesa en claredat, suport i acció significativa, sostinguda per la comunitat.</p>"
-        ],
-        [
-          "I si em preocupa \"desbordar-me\" emocionalment?",
-          "<p>És una preocupació habitual. El Treball que Reconnecta està plantejat com un espai segur i respectuós, on tu marques el ritme: pots parar, respirar, no compartir o sortir un moment si ho necessites.</p><p>Treballem recursos d’autocura i estabilització perquè les emocions difícils puguin ser escoltades sense quedar-hi atrapats. Si estàs en un moment especialment sensible, ens ho pots comentar abans i ho valorem plegats per assegurar que sigui l’entorn adequat per a tu.</p>"
-        ],
-        [
-          "Per què tres preus? (Reduït / Estàndard / Sostenidor)",
-          "<p>A Elara Social treballem amb un sistema de contribució conscient perquè l’accés al taller no depengui només de la situació econòmica de cada persona. El preu reduït facilita que hi pugui participar qui ara mateix té menys marge. El preu estàndard cobreix el cost real de l’activitat (temps de preparació, facilitació, materials i espai). I el preu sostenidor ajuda a mantenir el projecte viu i a compensar places reduïdes.</p><p>Quan el preu sostenidor genera excedents, els destinem a projectes i iniciatives alineades amb el nostre propòsit, missió i valors, reforçant el treball comunitari i l’impacte social del projecte.</p>"
+          "<p>És una manera de mirar de cara el que ens preocupa i triar un pas possible, amb altres.</p>"
         ]
       ]
     },
     {
-      "type": "form",
+      "type": "cta",
       "id": "inscripcio",
-      "title": "Inscripció",
-      "forms": [
+      "title": "Inscripció: escriu-nos i en parlem",
+      "columns": [
         {
-          "label": "El Treball que Reconnecta",
-          "form": "1FAIpQLSfKqEO_6g0B2jL59h_0nN983hoacescR_bPOTuv1lc7-RZyvA",
-          "height": 3000
+          "title": "Si ets una persona",
+          "paragraphs": [
+            "Quan obrim una convocatòria, l’anunciarem a les xarxes. Si t’hi vols apuntar o tens dubtes, escriu-nos."
+          ],
+          "buttons": [
+            {
+              "text": "Escriu-nos per WhatsApp",
+              "href": "https://wa.me/34672863202?text=Hola%2C%20m%E2%80%99interessa%20El%20Treball%20que%20Reconnecta.%20Voldria%20m%C3%A9s%20informaci%C3%B3."
+            },
+            {
+              "text": "Escriu-nos per correu",
+              "href": "mailto:esperanza@elarasocial.com?subject=El%20Treball%20que%20Reconnecta",
+              "aria": "Escriu-nos per correu (obre un correu)"
+            }
+          ],
+          "after": [
+            "WhatsApp: 672 86 32 02 · Correu: esperanza@elarasocial.com"
+          ]
+        },
+        {
+          "title": "Si sou una entitat, un equip o un col·lectiu",
+          "paragraphs": [
+            "Ho adaptem a mida."
+          ],
+          "buttons": [
+            {
+              "text": "Demana una proposta",
+              "href": "entitats#demana-proposta"
+            }
+          ]
         }
-      ],
-      "prefill": "entry.1055864060"
+      ]
     }
   ]
 }
