@@ -10,7 +10,7 @@
   "description": "Un espacio para reconectar con la vida, transformar el dolor personal y/o por el mundo en fuerza activa y encontrar formas concretas de compromiso personal y comunitario.",
   "prices": {
     "labels": [
-      "Taller · 4 h",
+      "Taller · 2 h",
       "Ciclo · 4 × 2 h",
       "Fin de semana · 2 × 6 h"
     ]
@@ -32,16 +32,15 @@
         {
           "key": "taller",
           "tab": "Taller",
-          "tab_sub": "4 h",
+          "tab_sub": "2 h",
           "phrase": "Una primera inmersión en la espiral, en un solo encuentro.",
-          "value": "Taller (4 h)",
-          "title": "4 horas",
+          "value": "Taller (2 h)",
+          "title": "2 horas",
           "paragraphs": [
             "**Un taller seguro** para trabajar crisis personales (angustia por el futuro, estrés laboral, dificultades de vivienda…) y también crisis globales (polarización social, discursos de odio, cambio climático y otras amenazas compartidas)."
           ],
           "dades": [
-            "Máx. 16 participantes.",
-            "31 / 45 / 59 €: precio reducido / estándar / sostenedor.",
+            "16 / 23 / 30 €: precio reducido / estándar / sostenedor.",
             "**Si sois una entidad, cooperativa o colectivo** y queréis hacer este taller, los precios son para grupos y a medida: escribidnos y os enviamos un presupuesto."
           ],
           "buttons": [
@@ -66,7 +65,6 @@
             "Este ciclo ofrece **un lugar seguro** para trabajar crisis personales (angustia por el futuro, estrés laboral, dificultades con la vivienda…) y también crisis globales (polarización social, discursos de odio, cambio climático y otras amenazas compartidas)."
           ],
           "dades": [
-            "Máx. 16 participantes.",
             "61 € precio reducido / 90 € precio estándar / 119 € precio sostenedor.",
             "**Si sois una entidad, cooperativa o colectivo** y queréis hacer este taller, los precios son para grupos y a medida: escribidnos y os enviamos un presupuesto."
           ],
@@ -95,7 +93,6 @@
             "Tiempo de calidad para encontrar, en comunidad, **formas concretas de acción y compromiso**."
           ],
           "dades": [
-            "Máx. 16 participantes.",
             "92 € precio reducido / 135 € precio estándar / 179 € precio sostenedor.",
             "**Si sois una entidad, cooperativa o colectivo** y queréis hacer este taller, los precios son para grupos y a medida: escribidnos y os enviamos un presupuesto."
           ],

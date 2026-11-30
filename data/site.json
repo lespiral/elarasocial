@@ -228,7 +228,7 @@
             }
           },
           {
-            "kicker": "En grup · fins a 16 persones",
+            "kicker": "En grup",
             "title": "Tallers i grups",
             "scene": "arrels",
             "text": "Pràctiques i dinàmiques d'El Treball que Reconnecta, treball amb el grup i un pas concret per passar a l'acció.",
@@ -248,7 +248,7 @@
             }
           },
           {
-            "kicker": "El vostre equip · fins a 20",
+            "kicker": "El vostre equip",
             "title": "Per a equips i entitats",
             "scene": "sostenir",
             "text": "Dinàmiques d'El Treball que Reconnecta per cuidar-vos com a equip i triar un pas concret. Feu pràctiques breus entre sessions i acabeu amb un pla propi per mantenir-ho.",
@@ -441,7 +441,7 @@
       "book": "Reserva la meva plaça",
       "sessions": "{n} sessions de {d}",
       "sessions_one": "{n} sessió de {d}",
-      "formats": {"taller": "Taller · 4 h", "cicle": "Cicle · 4 × 2 h", "cap-de-setmana": "Cap de setmana · 2 × 6 h"}
+      "formats": {"taller": "Taller · 2 h", "cicle": "Cicle · 4 × 2 h", "cap-de-setmana": "Cap de setmana · 2 × 6 h"}
     }
   }
 }

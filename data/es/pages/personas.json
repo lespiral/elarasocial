@@ -172,16 +172,10 @@
           "kicker": "Taller, ciclo o fin de semana",
           "title": "El Trabajo que Reconecta",
           "summary": "Un camino en grupo para recorrer la espiral.",
-          "meta": "De 4 h a 2 días",
+          "meta": "De 2 h a 2 días",
           "range": "el-treball-que-reconnecta",
           "scene": "arrels",
           "text": "Un camino en grupo para recorrer la espiral: arraigar, hacer sitio al dolor, mirar con ojos nuevos y pasar a la acción. Cuanta más duración, más espacio para dinámicas, reflexión y profundización.",
-          "rows": [
-            [
-              "Grupo",
-              "Máx. 16 personas"
-            ]
-          ],
           "prices": "el-treball-que-reconnecta",
           "durations": [
             {
@@ -215,7 +209,7 @@
           "rows": [
             [
               "Duración",
-              "Sesiones de 2 h · máx. 16"
+              "Sesiones de 2 h"
             ],
             [
               "Frecuencia",

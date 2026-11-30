@@ -131,7 +131,11 @@
       "items": [
         {
           "id": "prop-camins",
-          "group": {"id": "per-comencar", "title": "Per començar", "text": "Mini-rituals i recursos autoguiats per quan necessites parar, respirar i orientar-te sense exposar-te."},
+          "group": {
+            "id": "per-comencar",
+            "title": "Per començar",
+            "text": "Mini-rituals i recursos autoguiats per quan necessites parar, respirar i orientar-te sense exposar-te."
+          },
           "open": true,
           "kicker": "Al teu ritme · en línia i a peu",
           "title": "Camins d'Esperança [Activa]",
@@ -153,27 +157,25 @@
             ]
           ],
           "button": {
-          "text": "Conèixer Camins d'Esperança",
-          "href": "camins"
-        },
+            "text": "Conèixer Camins d'Esperança",
+            "href": "camins"
+          },
           "scene": "ruta"
         },
         {
           "id": "prop-treball-que-reconnecta",
-          "group": {"id": "per-aprofundir", "title": "Per aprofundir", "text": "Tallers, cicles i caps de setmana vivencials, per dedicar-hi cos i temps i aprendre a viure més d'acord amb el que és important per a tu."},
+          "group": {
+            "id": "per-aprofundir",
+            "title": "Per aprofundir",
+            "text": "Tallers, cicles i caps de setmana vivencials, per dedicar-hi cos i temps i aprendre a viure més d'acord amb el que és important per a tu."
+          },
           "kicker": "Taller, cicle o cap de setmana",
           "title": "El Treball que Reconnecta",
           "summary": "Un camí en grup per recórrer l'espiral.",
-          "meta": "De 4 h a 2 dies",
+          "meta": "De 2 h a 2 dies",
           "range": "el-treball-que-reconnecta",
           "scene": "arrels",
           "text": "Un camí en grup per recórrer l'espiral: arrelar, fer lloc al dolor, mirar amb ulls nous i passar a l'acció. Com més durada, més espai per a dinàmiques, reflexió i aprofundiment.",
-          "rows": [
-            [
-              "Grup",
-              "Màx. 16 persones"
-            ]
-          ],
           "prices": "el-treball-que-reconnecta",
           "durations": [
             {
@@ -192,7 +194,11 @@
         },
         {
           "id": "prop-grup-regular",
-          "group": {"id": "per-sostenir", "title": "Per sostenir", "text": "Trobades regulars per teixir xarxa, compartir el que ens preocupa i tirar endavant iniciatives en comunitat."},
+          "group": {
+            "id": "per-sostenir",
+            "title": "Per sostenir",
+            "text": "Trobades regulars per teixir xarxa, compartir el que ens preocupa i tirar endavant iniciatives en comunitat."
+          },
           "kicker": "Grup · continuïtat",
           "title": "El Treball que Reconnecta · grup regular",
           "summary": "Un espai estable per aturar-te i reconnectar.",
@@ -203,7 +209,7 @@
           "rows": [
             [
               "Durada",
-              "Sessions de 2 h · màx. 16"
+              "Sessions de 2 h"
             ],
             [
               "Freqüència",
@@ -220,7 +226,10 @@
         },
         {
           "id": "prop-individual",
-          "group": {"id": "de-tu-a-tu", "title": "De tu a tu"},
+          "group": {
+            "id": "de-tu-a-tu",
+            "title": "De tu a tu"
+          },
           "kicker": "Tu i una persona acompanyant",
           "title": "Acompanyament individual",
           "summary": "Parlem del que et preocupa i trobem, plegats, un pas possible.",

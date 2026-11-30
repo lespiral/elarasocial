@@ -10,11 +10,11 @@
   "prices": {
     "options": [
       {
-        "label": "Taller · 4 h",
+        "label": "Taller · 2 h",
         "values": [
-          31,
-          45,
-          59
+          16,
+          23,
+          30
         ]
       },
       {
@@ -52,16 +52,15 @@
         {
           "key": "taller",
           "tab": "Taller",
-          "tab_sub": "4 h",
+          "tab_sub": "2 h",
           "phrase": "Una primera immersió a l'espiral, en una sola trobada.",
-          "value": "Taller (4 h)",
-          "title": "4 hores",
+          "value": "Taller (2 h)",
+          "title": "2 hores",
           "paragraphs": [
             "**Un taller segur** per treballar crisis personals (angoixa pel futur, estrès laboral, dificultats d’habitatge…) i també crisis globals (polarització social, discursos d’odi, canvi climàtic i altres amenaces compartides)."
           ],
           "dades": [
-            "Màx. 16 participants.",
-            "31 / 45 / 59 €: preu reduït / estàndard / sostenidor.",
+            "16 / 23 / 30 €: preu reduït / estàndard / sostenidor.",
             "**Si sou una entitat, cooperativa o col·lectiu** i voleu fer aquest taller, els preus són per a grups i a mida: escriviu-nos i us enviem un pressupost."
           ],
           "buttons": [
@@ -86,7 +85,6 @@
             "Aquest cicle ofereix **un lloc segur** per treballar crisis personals (angoixa pel futur, estrès laboral, dificultats amb l’habitatge…) i també crisis globals (polarització social, discursos d’odi, canvi climàtic i altres amenaces compartides)."
           ],
           "dades": [
-            "Màx. 16 participants.",
             "61 € preu reduït / 90 € preu estàndard / 119 € preu sostenidor.",
             "**Si sou una entitat, cooperativa o col·lectiu** i voleu fer aquest taller, els preus són per a grups i a mida: escriviu-nos i us enviem un pressupost."
           ],
@@ -115,7 +113,6 @@
             "Temps de qualitat per trobar, en comunitat, **formes concretes d’acció i compromís**."
           ],
           "dades": [
-            "Màx. 16 participants.",
             "92 € preu reduït / 135 € preu estàndard / 179 € preu sostenidor.",
             "**Si sou una entitat, cooperativa o col·lectiu** i voleu fer aquest taller, els preus són per a grups i a mida: escriviu-nos i us enviem un pressupost."
           ],

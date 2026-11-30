@@ -186,7 +186,7 @@
             }
           },
           {
-            "kicker": "En grupo · hasta 16 personas",
+            "kicker": "En grupo",
             "title": "Talleres y grupos",
             "scene": "arrels",
             "text": "Prácticas y dinámicas de El Trabajo que Reconecta, trabajo con el grupo y un paso concreto para pasar a la acción.",
@@ -206,7 +206,7 @@
             }
           },
           {
-            "kicker": "Vuestro equipo · hasta 20",
+            "kicker": "Vuestro equipo",
             "title": "Para equipos y entidades",
             "scene": "sostenir",
             "text": "Dinámicas de El Trabajo que Reconecta para cuidaros como equipo y elegir un paso concreto. Haced prácticas breves entre sesiones y terminad con un plan propio para mantenerlo.",
@@ -363,7 +363,7 @@
       "book": "Reservar mi plaza",
       "sessions": "{n} sesiones de {d}",
       "sessions_one": "{n} sesión de {d}",
-      "formats": {"taller": "Taller · 4 h", "cicle": "Ciclo · 4 × 2 h", "cap-de-setmana": "Fin de semana · 2 × 6 h"}
+      "formats": {"taller": "Taller · 2 h", "cicle": "Ciclo · 4 × 2 h", "cap-de-setmana": "Fin de semana · 2 × 6 h"}
     }
   }
 }

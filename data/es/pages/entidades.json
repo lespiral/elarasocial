@@ -62,60 +62,34 @@
       "tone": "accent",
       "title": "Mirad por dónde podéis empezar",
       "id": "situaciones",
-      "groups": [
+      "items": [
         {
-          "title": "Para equipos y organizaciones",
-          "items": [
-            {
-              "icon": "nav",
-              "title": "¿Bloqueo o desorientación?",
-              "text": "La situación global o sectorial os pesa, y el equipo se queda atrapado apagando fuegos sin saber cómo avanzar.",
-              "href": "#equipo",
-              "button": "Ver propuestas para equipos"
-            },
-            {
-              "icon": "cloud-rain",
-              "title": "¿Vais con el piloto automático?",
-              "text": "Cumplís los objetivos, pero os habéis desconectado del propósito inicial, y necesitáis una pausa de verdad.",
-              "href": "#equipo",
-              "button": "Ver propuestas para equipos"
-            },
-            {
-              "icon": "check",
-              "title": "¿Buscáis coherencia interna?",
-              "paragraphs": [
-                "Os pesa la contradicción entre lo que hacéis y cómo lo hacéis. Os acompañamos a revisar el sentido y los valores de vuestra organización."
-              ],
-              "href": "#equipo",
-              "button": "Ver propuestas para equipos"
-            }
-          ]
+          "icon": "nav",
+          "title": "¿Os sentís bloqueados o desorientados?",
+          "text": "La situación global o del sector os pesa, y el grupo se queda atrapado en el apagafuegos y la preocupación, sin saber cómo avanzar.",
+          "href": "#propuestas",
+          "button": "Ver propuestas"
         },
         {
-          "title": "Para comunidades y territorio",
-          "items": [
-            {
-              "icon": "users-three",
-              "title": "¿Os faltan espacios de encuentro?",
-              "text": "Facilitamos espacios donde reencontrarse y tejer vínculos de confianza entre vecindario y colectivos.",
-              "href": "#territorio",
-              "button": "Ver propuestas para comunidades"
-            },
-            {
-              "icon": "cloud-rain",
-              "title": "¿Os bloquea la preocupación por el mundo?",
-              "text": "Cuando el miedo y la incertidumbre bloquean, el grupo ayuda a poner orden y a encontrar un primer paso.",
-              "href": "#territorio",
-              "button": "Ver propuestas para comunidades"
-            },
-            {
-              "icon": "house",
-              "title": "¿Tenéis ideas pero os faltan herramientas?",
-              "text": "Si hay ideas pero faltan herramientas o conocimientos, hacemos red en torno a necesidades comunes.",
-              "href": "#territorio",
-              "button": "Ver propuestas para comunidades"
-            }
-          ]
+          "icon": "cloud-rain",
+          "title": "¿Vais con el piloto automático?",
+          "text": "Cumplís con todo, pero habéis perdido el hilo de lo que os unió, y necesitáis una pausa de verdad.",
+          "href": "#propuestas",
+          "button": "Ver propuestas"
+        },
+        {
+          "icon": "check",
+          "title": "¿Buscáis coherencia?",
+          "text": "Os pesa la contradicción entre lo que hacéis y cómo lo hacéis. Os acompañamos a revisar el sentido y los valores de vuestro proyecto.",
+          "href": "#propuestas",
+          "button": "Ver propuestas"
+        },
+        {
+          "icon": "users-three",
+          "title": "¿Os faltan espacios de encuentro o herramientas compartidas?",
+          "text": "Facilitamos espacios donde reencontrarse, tejer vínculos de confianza y hacer red en torno a necesidades comunes.",
+          "href": "#propuestas",
+          "button": "Ver propuestas"
         }
       ]
     },
@@ -125,14 +99,14 @@
       "band": "white",
       "id": "propuestas",
       "title": "Cómo son las propuestas",
-      "intro": "Tres grupos de propuestas, del equipo al territorio. Una propuesta es gratuita para las personas que atendáis: Caminos de Esperanza [Activa].",
+      "intro": "Dos grupos de propuestas, del equipo a las personas que atendéis. Una es gratuita para ellas: Caminos de Esperanza [Activa].",
       "items": [
         {
           "id": "prop-burnout",
           "kicker": "Vuestro equipo",
           "title": "Programa Burnout",
           "summary": "Un espacio para hablar del agotamiento y construir límites sostenibles.",
-          "meta": "8 sesiones · hasta 20 personas",
+          "meta": "8 sesiones",
           "scene": "sostenir",
           "text": "Un recorrido de 8 sesiones para hablar del agotamiento, la sobrecarga y la culpa que arrastra el equipo, y construir juntos límites sostenibles y más claridad.",
           "rows": [
@@ -163,22 +137,22 @@
           "open": true,
           "group": {
             "id": "equipo",
-            "title": "Para vuestro equipo",
-            "text": "Dos propuestas pensadas para un equipo: hasta 20 personas, presenciales, en línea o híbridas, a convenir."
+            "title": "Para vuestro equipo, colectivo o comunidad",
+            "text": "Dos propuestas para equipos, colectivos y comunidades: presenciales, en línea o híbridas, a convenir."
           }
         },
         {
-          "id": "prop-tqr-equips",
-          "kicker": "Vuestro equipo",
-          "title": "El Trabajo que Reconecta para equipos y colectivos",
-          "summary": "Recorrer la espiral con vuestro equipo o colectivo.",
-          "meta": "4 × 2 h · hasta 20 personas",
+          "id": "territorio",
+          "kicker": "Taller, ciclo o intensivo",
+          "title": "El Trabajo que Reconecta para equipos, colectivos y comunidades",
+          "summary": "Un camino en grupo para recorrer la espiral, adaptado a vuestro grupo.",
+          "meta": "Desde 2 h · Precio a medida",
           "scene": "arrels",
-          "text": "Cuatro sesiones de dos horas para recorrer la espiral con vuestro equipo o colectivo: arraigar, hacer sitio al dolor, mirar con ojos nuevos y pasar a la acción. Cuida el clima relacional y facilita sostener los acuerdos.",
+          "text": "Un camino en grupo para recorrer la espiral: arraigar, hacer sitio al dolor, mirar con ojos nuevos y pasar a la acción. Cuida el clima relacional y facilita sostener los acuerdos. Cuanto más larga es la duración, más espacio hay para dinámicas, reflexión y profundización. Lo adaptamos a vuestro equipo, colectivo o comunidad.",
           "rows": [
             [
-              "Duración",
-              "4 sesiones de 2 h"
+              "Duraciones",
+              "Taller · de 2 a 4 h. Ciclo de talleres · semanales, quincenales o mensuales. Intensivo · duración y formato a convenir."
             ],
             [
               "Formato",
@@ -232,35 +206,6 @@
             "title": "Para las personas que atendéis",
             "text": "Un recurso gratuito que solo hace falta orientar."
           }
-        },
-        {
-          "id": "prop-pont",
-          "kicker": "Vuestro territorio",
-          "title": "Un puente de esperanza comunitaria",
-          "summary": "Una inmersión de dos días para tejer vínculo y acción compartida.",
-          "meta": "Fin de semana · 2 días",
-          "scene": "pont",
-          "text": "Una inmersión de dos días para tejer vínculo y acción compartida en el territorio.",
-          "rows": [
-            [
-              "Duración",
-              "Fin de semana, 2 sesiones de 6 h"
-            ],
-            [
-              "Precio",
-              "A medida"
-            ]
-          ],
-          "button": {
-            "text": "Ver la propuesta",
-            "href": "el-trabajo-que-reconecta?durada=cap-de-setmana",
-            "style": "btn--primary"
-          },
-          "group": {
-            "id": "territorio",
-            "title": "Para vuestro territorio",
-            "text": "Se pueden adaptar a la realidad de vuestra comunidad. El precio también es a medida."
-          }
         }
       ]
     },
@@ -271,24 +216,20 @@
       "title": "Cómo trabajamos con vosotros",
       "items": [
         {
-          "title": "Nos contáis la situación",
-          "text": "Por escrito o en una llamada, como prefiráis."
+          "title": "Nos contáis qué os pasa",
+          "text": "Por escrito, en una llamada o por WhatsApp, como os vaya mejor."
         },
         {
-          "title": "Os respondemos",
-          "text": "En 5 días laborables. Si tenéis prisa, escribidnos por WhatsApp."
+          "title": "Hablamos con calma",
+          "text": "Os respondemos en pocos días y hacemos una primera conversación para entender qué necesitáis."
         },
         {
-          "title": "Una primera conversación",
-          "text": "Entendemos qué os pasa y qué queréis conseguir. No os compromete a nada."
+          "title": "Os hacemos una propuesta a medida",
+          "text": "Con el presupuesto, para que podáis decidir sin prisa."
         },
         {
-          "title": "Propuesta y presupuesto a medida",
-          "text": "Os lo enviamos antes de que decidáis nada, y elegís dónde y cuándo os va bien."
-        },
-        {
-          "title": "Facilitamos y hacemos seguimiento",
-          "text": "Os dejamos un plan propio para mantenerlo."
+          "title": "Hacemos el camino con vosotros",
+          "text": "Facilitamos las sesiones y os dejamos herramientas para continuar por vuestra cuenta."
         }
       ]
     },

@@ -61,60 +61,34 @@
       "tone": "accent",
       "title": "Mireu per on podeu començar",
       "id": "situacions",
-      "groups": [
+      "items": [
         {
-          "title": "Per a equips i organitzacions",
-          "items": [
-            {
-              "icon": "nav",
-              "title": "Bloqueig o desorientació?",
-              "text": "La situació global o sectorial us pesa, i l'equip es queda atrapat en l'apaga-focs sense saber com avançar.",
-              "href": "#equip",
-              "button": "Veure propostes per a equips"
-            },
-            {
-              "icon": "cloud-rain",
-              "title": "Aneu amb el pilot automàtic?",
-              "text": "Compliu els objectius, però us heu desconnectat del propòsit inicial, i necessiteu una pausa de debò.",
-              "href": "#equip",
-              "button": "Veure propostes per a equips"
-            },
-            {
-              "icon": "check",
-              "title": "Buscant coherència interna?",
-              "paragraphs": [
-                "Us pesa la contradicció entre allò que feu i com ho feu. Us acompanyem a revisar el sentit i els valors de la vostra organització."
-              ],
-              "href": "#equip",
-              "button": "Veure propostes per a equips"
-            }
-          ]
+          "icon": "nav",
+          "title": "Us sentiu bloquejats o desorientats?",
+          "text": "La situació global o del sector us pesa, i el grup es queda atrapat en l'apaga-focs i la preocupació, sense saber com avançar.",
+          "href": "#propostes",
+          "button": "Veure propostes"
         },
         {
-          "title": "Per a comunitats i territori",
-          "items": [
-            {
-              "icon": "users-three",
-              "title": "Us falten espais de trobada?",
-              "text": "Facilitem espais on retrobar-se i teixir vincles de confiança entre veïnat i col·lectius.",
-              "href": "#territori",
-              "button": "Veure propostes per a comunitats"
-            },
-            {
-              "icon": "cloud-rain",
-              "title": "Us bloqueja la preocupació pel món?",
-              "text": "Quan la por i la incertesa bloquegen, el grup ajuda a posar ordre i a trobar un primer pas.",
-              "href": "#territori",
-              "button": "Veure propostes per a comunitats"
-            },
-            {
-              "icon": "house",
-              "title": "Teniu idees però us falten eines?",
-              "text": "Si hi ha idees però falten eines o coneixements, fem xarxa al voltant de necessitats comunes.",
-              "href": "#territori",
-              "button": "Veure propostes per a comunitats"
-            }
-          ]
+          "icon": "cloud-rain",
+          "title": "Aneu amb el pilot automàtic?",
+          "text": "Compliu amb tot, però heu perdut el fil del que us va unir, i necessiteu una pausa de debò.",
+          "href": "#propostes",
+          "button": "Veure propostes"
+        },
+        {
+          "icon": "check",
+          "title": "Busqueu coherència?",
+          "text": "Us pesa la contradicció entre allò que feu i com ho feu. Us acompanyem a revisar el sentit i els valors del vostre projecte.",
+          "href": "#propostes",
+          "button": "Veure propostes"
+        },
+        {
+          "icon": "users-three",
+          "title": "Us falten espais de trobada o eines compartides?",
+          "text": "Facilitem espais on retrobar-se, teixir vincles de confiança i fer xarxa al voltant de necessitats comunes.",
+          "href": "#propostes",
+          "button": "Veure propostes"
         }
       ]
     },
@@ -124,14 +98,14 @@
       "band": "white",
       "id": "propostes",
       "title": "Com són les propostes",
-      "intro": "Tres grups de propostes, de l'equip al territori. Una proposta és gratuïta per a les persones que atengueu: Camins d'Esperança [Activa].",
+      "intro": "Dos grups de propostes, de l'equip a les persones que atengueu. Una és gratuïta per a elles: Camins d'Esperança [Activa].",
       "items": [
         {
           "id": "prop-burnout",
           "kicker": "El vostre equip",
           "title": "Programa Burnout",
           "summary": "Un espai per parlar de l'esgotament i construir límits sostenibles.",
-          "meta": "8 sessions · fins a 20 persones",
+          "meta": "8 sessions",
           "scene": "sostenir",
           "text": "Un recorregut de 8 sessions per parlar de l'esgotament, la sobrecàrrega i la culpa que arrossega l'equip, i construir junts límits sostenibles i més claredat.",
           "rows": [
@@ -162,22 +136,22 @@
           "open": true,
           "group": {
             "id": "equip",
-            "title": "Per al vostre equip",
-            "text": "Dues propostes pensades per a un equip: fins a 20 persones, presencials, en línia o híbrides, a convenir."
+            "title": "Per al vostre equip, col·lectiu o comunitat",
+            "text": "Dues propostes per a equips, col·lectius i comunitats: presencials, en línia o híbrides, a convenir."
           }
         },
         {
-          "id": "prop-tqr-equips",
-          "kicker": "El vostre equip",
-          "title": "El Treball que Reconnecta per a equips i col·lectius",
-          "summary": "Recórrer l'espiral amb el vostre equip o col·lectiu.",
-          "meta": "4 × 2 h · fins a 20 persones",
+          "id": "territori",
+          "kicker": "Taller, cicle o intensiu",
+          "title": "El Treball que Reconnecta per a equips, col·lectius i comunitats",
+          "summary": "Un camí en grup per recórrer l'espiral, adaptat al vostre grup.",
+          "meta": "Des de 2 h · Preu a mida",
           "scene": "arrels",
-          "text": "Quatre sessions de dues hores per recórrer l'espiral amb el vostre equip o col·lectiu: arrelar, fer lloc al dolor, mirar amb ulls nous i passar a l'acció. Cuida el clima relacional i facilita sostenir els acords.",
+          "text": "Un camí en grup per recórrer l'espiral: arrelar, fer lloc al dolor, mirar amb ulls nous i passar a l'acció. Cuida el clima relacional i facilita sostenir els acords. Com més durada, més espai per a dinàmiques, reflexió i aprofundiment. Ho adaptem al vostre equip, col·lectiu o comunitat.",
           "rows": [
             [
-              "Durada",
-              "4 sessions de 2 h"
+              "Durades",
+              "Taller · de 2 a 4 h. Cicle de tallers · setmanals, quinzenals o mensuals. Intensiu · durada i format a convenir."
             ],
             [
               "Format",
@@ -231,35 +205,6 @@
             "title": "Per a les persones que atengueu",
             "text": "Un recurs gratuït que només cal orientar."
           }
-        },
-        {
-          "id": "prop-pont",
-          "kicker": "El vostre territori",
-          "title": "Un pont d'esperança comunitària",
-          "summary": "Una immersió de dos dies per teixir vincle i acció compartida.",
-          "meta": "Cap de setmana · 2 dies",
-          "scene": "pont",
-          "text": "Una immersió de dos dies per teixir vincle i acció compartida al territori.",
-          "rows": [
-            [
-              "Durada",
-              "Cap de setmana, 2 sessions de 6 h"
-            ],
-            [
-              "Preu",
-              "A mida"
-            ]
-          ],
-          "button": {
-            "text": "Veure la proposta",
-            "href": "el-treball-que-reconnecta?durada=cap-de-setmana",
-            "style": "btn--primary"
-          },
-          "group": {
-            "id": "territori",
-            "title": "Per al vostre territori",
-            "text": "Es poden adaptar a la realitat de la vostra comunitat. El preu també és a mida."
-          }
         }
       ]
     },
@@ -270,24 +215,20 @@
       "title": "Com treballem amb vosaltres",
       "items": [
         {
-          "title": "Ens expliqueu la situació",
-          "text": "Per escrit o en una trucada, com preferiu."
+          "title": "Ens expliqueu què us passa",
+          "text": "Per escrit, en una trucada o per WhatsApp, com us vagi millor."
         },
         {
-          "title": "Us responem",
-          "text": "En 5 dies laborables. Si teniu pressa, escriviu-nos per WhatsApp."
+          "title": "Parlem amb calma",
+          "text": "Us responem en pocs dies i fem una primera conversa per entendre què necessiteu."
         },
         {
-          "title": "Una primera conversa",
-          "text": "Entenem què us passa i què voleu aconseguir. No us compromet a res."
+          "title": "Us fem una proposta a mida",
+          "text": "Amb el pressupost, perquè pugueu decidir sense pressa."
         },
         {
-          "title": "Proposta i pressupost a mida",
-          "text": "Us l'enviem abans que decidiu res, i escolliu a on i quan us va bé."
-        },
-        {
-          "title": "Facilitem i fem seguiment",
-          "text": "Us deixem un pla propi per mantenir-ho."
+          "title": "Fem el camí amb vosaltres",
+          "text": "Facilitem les sessions i us deixem eines per continuar pel vostre compte."
         }
       ]
     },
