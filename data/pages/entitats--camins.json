@@ -135,7 +135,7 @@
         "title": "Què us demanem",
         "items": [
           "Parlar amb vosaltres i que ens ajudeu a visibilitzar i donar a conèixer aquest projecte a les persones que atengueu i a la vostra comunitat, per empoderar-les i ajudar-les a passar del malestar individual a l'acció col·lectiva.",
-          "Per ser centre col·laborador, un acord per escrit que concretem plegats."
+          "Per ser centre col·laborador, ho concretem plegats."
         ]
       }
     },
@@ -226,7 +226,7 @@
         {
           "icon": "seal-check",
           "title": "1. Centre col·laborador",
-          "text": "Pàgina pròpia a Camins, cartell amb QR i segell. El cost el concretem en la primera conversa.",
+          "text": "Pàgina pròpia a Camins. El cost el concretem en la primera conversa.",
           "href": "entitats-centre-colaborador",
           "button": "Veure com funciona",
           "id": "centre-colaborador"
@@ -253,7 +253,7 @@
       "id": "parlem",
       "title": "Parlem de com ho faríem al vostre espai",
       "paragraphs": [
-        "Us responem en 5 dies laborables. La primera conversa és sense compromís."
+        "Us responem. La primera conversa és sense compromís."
       ],
       "buttons": [
         {

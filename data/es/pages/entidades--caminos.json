@@ -135,7 +135,7 @@
         "title": "Qué os pedimos",
         "items": [
           "Hablar con vosotros y que nos ayudéis a visibilizar y dar a conocer este proyecto a las personas que atendéis y a vuestra comunidad, para empoderarlas y ayudarlas a pasar del malestar individual a la acción colectiva.",
-          "Para ser centro colaborador, un acuerdo por escrito que concretamos juntos."
+          "Para ser centro colaborador, lo concretamos juntos."
         ]
       }
     },
@@ -226,7 +226,7 @@
         {
           "icon": "seal-check",
           "title": "1. Centro colaborador",
-          "text": "Página propia en Caminos, cartel con QR y sello. El coste lo concretamos en la primera conversación.",
+          "text": "Página propia en Caminos. El coste lo concretamos en la primera conversación.",
           "href": "entidades-centro-colaborador",
           "button": "Ver cómo funciona",
           "id": "centro-colaborador"
@@ -253,7 +253,7 @@
       "id": "hablemos",
       "title": "Hablemos de cómo lo haríamos en vuestro espacio",
       "paragraphs": [
-        "Os respondemos en 5 días laborables. La primera conversación es sin compromiso."
+        "Os respondemos. La primera conversación es sin compromiso."
       ],
       "buttons": [
         {

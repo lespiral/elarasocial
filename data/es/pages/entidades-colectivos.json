@@ -102,7 +102,7 @@
         "title": "Qué os pedimos",
         "items": [
           "Hablar con vosotros y que nos ayudéis a visibilizar y dar a conocer este proyecto a las personas que atendéis y a vuestra comunidad, para empoderarlas y ayudarlas a pasar del malestar individual a la acción colectiva.",
-          "Para ser centro colaborador, un acuerdo por escrito que concretamos juntos."
+          "Para ser centro colaborador, lo concretamos juntos."
         ]
       }
     },
@@ -190,7 +190,7 @@
       "list_icon": "signpost",
       "items": [
         "Orientar sin ningún acuerdo.",
-        "Haceros centro colaborador: página propia en Caminos, cartel con QR y sello (para espacios afines).",
+        "Haceros centro colaborador: página propia en Caminos (para espacios afines).",
         "Acompañamiento al equipo: Burnout y El Trabajo que Reconecta (4 × 2 h), con precio a medida.",
         "Un curso a medida, si tenéis recursos propios."
       ]
@@ -227,7 +227,7 @@
       "id": "parlem",
       "kicker": "Hablemos de cómo lo haríamos en vuestro espacio",
       "paragraphs": [
-        "Os respondemos en 5 días laborables. La primera conversación es sin compromiso."
+        "Os respondemos. La primera conversación es sin compromiso."
       ],
       "buttons": [
         {
