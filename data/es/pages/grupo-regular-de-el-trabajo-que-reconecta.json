@@ -6,8 +6,8 @@
     "text": "Encuentro tras encuentro, como las fases de la luna: un ritmo que vuelve y nos sostiene."
   },
   "kicker": "Propuestas",
-  "lead": "Grupos regulares con encuentros (quincenales / mensuales) donde detenernos, reconectar con la vida y transformar el malestar en fuerza colectiva a nuestro propio ritmo.",
-  "description": "Grupos regulares con encuentros (quincenales / mensuales) donde detenernos, reconectar con la vida y transformar el malestar en fuerza colectiva a nuestro propio ritmo.",
+  "lead": "Un grupo que se reúne cada mes o cada quince días para detenernos, reconectar con la vida y sostenernos juntos, a nuestro ritmo.",
+  "description": "Un grupo que se reúne cada mes o cada quince días para detenernos, reconectar con la vida y sostenernos juntos, a nuestro ritmo.",
   "prices": {
     "labels": [
       "Mensual (1 sesión al mes)",
@@ -20,10 +20,8 @@
       "band": "white",
       "id": "presentacion",
       "paragraphs": [
-        "La transformación y el cuidado piden tiempo y constancia.",
-        "Por eso, hemos creado **un grupo regular** con encuentros (quincenales / mensuales) donde detenernos, reconectar con la vida y transformar el malestar en fuerza colectiva a nuestro propio ritmo.",
-        "Este espacio de encuentro continuo es un lugar seguro para ir trabajando, paso a paso, tanto el peso cotidiano (el estrés laboral, la presión de la vivienda o la angustia por tu futuro) como el agotamiento que nos generan las crisis globales (la polarización, la ecoansiedad o los discursos de odio).",
-        "Hacerlo de manera regular nos permite **tejer vínculos profundos** y encontrar formas de acción que podamos mantener a largo plazo."
+        "El cuidado y el cambio requieren tiempo y constancia. Por eso hemos creado un grupo que se reúne con regularidad: un lugar seguro para ir trabajando, paso a paso, el peso del día a día y el agotamiento que nos generan las crisis globales.",
+        "Hacerlo de forma regular nos permite tejer vínculos y encontrar formas de acción que podamos mantener a largo plazo."
       ],
       "buttons": [
         {
@@ -49,51 +47,84 @@
     {
       "type": "text",
       "html": true,
-      "title": "Qué te llevarás del ciclo",
+      "title": "La espiral: cuatro movimientos",
       "infografia": "espiral",
       "variant": "grup",
       "paragraphs": [
-        "En lugar de seguir un temario rígido, utilizaremos El Trabajo que Reconecta **como brújula**.",
-        "A partir de las necesidades que laten en el grupo o de propuestas guiadas, dedicaremos cada encuentro a acoger los malestares del día a día, o bien a profundizar en etapas concretas de la Espiral (Arraigar, Honrar el dolor, Ver con nuevos ojos y Pasar a la acción).",
-        "Sesión a sesión, iremos tejiendo un camino compartido de autocuidado, resiliencia y red.",
-        "Trabajaremos recursos vivos para sostener las emociones difíciles y recuperar la claridad ante la incertidumbre. El objetivo no es \"llegar al final\", sino que encuentro tras encuentro **cultives la fuerza interior** y la mirada amplia necesarias para sostener tu día a día."
+        "En lugar de seguir un temario rígido, usamos El Trabajo que Reconecta como brújula. Cada encuentro parte de lo que late en el grupo, o de una propuesta guiada, y va acogiendo el malestar del día a día o profundizando en una etapa de la espiral. Sesión a sesión, vamos tejiendo un camino compartido. El objetivo no es llegar al final, sino que, encuentro tras encuentro, puedas recuperar fuerza y una mirada amplia para sostener tu día a día."
       ]
     },
     {
-      "type": "text",
-      "html": true,
-      "band": "soft",
-      "title": "Exploraremos…",
-      "list": [
-        "<strong>El método del TqR:</strong> las cuatro estaciones para transformar la incertidumbre (Arraigar, Dolor, Nuevas Miradas y Acción).",
-        "<strong>La raíz de la Gratitud:</strong> cómo utilizarla como herramienta de resiliencia cuando todo se tambalea.",
-        "<strong>El sentido del malestar:</strong> aprender a mirar de frente las emociones difíciles para transformarlas en fuerza.",
-        "<strong>El salto al \"nosotros\":</strong> herramientas para entender nuestro lugar en el mundo desde la pertenencia y no desde la soledad.",
-        "<strong>El cierre activo:</strong> cómo definir pequeños pasos y propósitos que puedas sostener en tu día a día."
-      ]
-    },
-    {
-      "type": "text",
-      "html": true,
+      "type": "cards",
+      "band": "white",
       "title": "Practicaremos…",
-      "list": [
-        "<strong>Volver al presente:</strong> prácticas y pausas de arraigo para conectar con el cuerpo y bajar revoluciones.",
-        "<strong>Clarificación interna:</strong> dinámicas suaves para descifrar, poner nombre y ordenar aquello que nos remueve por dentro.",
-        "<strong>Escucha horizontal:</strong> círculos de diálogo 100 % respetuosos con tu ritmo (tú decides si quieres compartir o solo escuchar).",
-        "<strong>El arte de sostenerse:</strong> recursos prácticos de autocuidado para no rompernos ante la intensidad de las emociones.",
-        "<strong>Conexión sistémica:</strong> ejercicios vivenciales inspirados en los ciclos de la naturaleza y la sabiduría colectiva.",
-        "<strong>La hoja de ruta:</strong> dinámicas de cierre para integrar el proceso y marcharse con pasos concretos para el día siguiente."
+      "items": [
+        {
+          "icon": "footprints",
+          "title": "Aterrizar",
+          "text": "Prácticas guiadas para conectar con el cuerpo y el presente."
+        },
+        {
+          "icon": "lightbulb",
+          "title": "Poner nombre",
+          "text": "Dinámicas de introspección para ordenar lo que nos pasa por dentro."
+        },
+        {
+          "icon": "chats-circle",
+          "title": "Hablar y escuchar",
+          "text": "Diálogo profundo, a tu ritmo y sin obligación de compartir."
+        },
+        {
+          "icon": "hand-heart",
+          "title": "Sostenernos",
+          "text": "Recursos de autocuidado y estabilidad para acompañar emociones difíciles."
+        },
+        {
+          "icon": "users-three",
+          "title": "Sentirnos parte",
+          "text": "Prácticas para mirarlo en conjunto y recordar que formamos parte de algo más grande."
+        },
+        {
+          "icon": "path",
+          "title": "Cerrar con pasos",
+          "text": "Un cierre con pasos concretos, para continuar juntos."
+        }
+      ],
+      "tone": "grid3"
+    },
+    {
+      "type": "cards",
+      "band": "soft",
+      "title": "Aquí marcas tú el ritmo",
+      "tone": "strip",
+      "items": [
+        {
+          "icon": "hourglass",
+          "title": "Puedes parar"
+        },
+        {
+          "icon": "arrow",
+          "title": "Puedes saltarte una práctica"
+        },
+        {
+          "icon": "heart",
+          "title": "Puedes no compartir"
+        },
+        {
+          "icon": "person-simple-walk",
+          "title": "Puedes salir un momento si lo necesitas"
+        }
       ]
     },
     {
       "type": "faq",
       "id": "preguntas",
       "title": "Preguntas frecuentes",
-      "intro": "Si tienes dudas sobre si este espacio es para ti, aquí tienes respuestas rápidas. Si quieres, escríbenos y te orientamos.",
+      "intro": "Si tienes dudas sobre si esta propuesta es para ti, aquí tienes respuestas rápidas. Si quieres, escríbenos y te orientamos.",
       "items": [
         [
-          "¿Este espacio es para mí si estoy pasando un momento difícil?",
-          "<p>Puede serlo. El espacio está pensado como un lugar seguro para explorar emociones difíciles y fortalecer la resiliencia y el autocuidado.</p><p>Tú marcas el ritmo y escoges qué compartir.</p><p>Si estás en una crisis aguda, es mejor valorarlo antes para asegurar el apoyo adecuado.</p><p>Consúltanos. En nuestro equipo hay profesionales de la psicoterapia y te podemos ayudar a valorarlo.</p>"
+          "¿Y si estoy pasando un momento difícil o me preocupa desbordarme?",
+          "<p>Es una preocupación habitual. Trabajamos recursos de autocuidado y estabilidad para que las emociones difíciles se puedan escuchar sin quedar atrapadas en ellas. Si estás en un momento especialmente delicado, consúltanos antes: en nuestro equipo hay profesionales de la psicoterapia y podemos ayudarte a valorarlo.</p>"
         ],
         [
           "¿Hace falta experiencia previa en atención plena o trabajo grupal?",
@@ -104,24 +135,12 @@
           "<p>De crisis personales (angustia por el futuro, estrés laboral, dificultades de vivienda…) y también de crisis globales (polarización, discursos de odio, cambio climático…).</p>"
         ],
         [
-          "¿Qué pasa después de cada encuentro?",
-          "<p>Cerramos con pasos pequeños y concretos y con la idea de continuidad: redes de apoyo y compromiso compartido.</p>"
-        ],
-        [
           "¿Es terapia?",
-          "<p>No. Es un espacio para compartir y tejer red.</p><p>Puede ser un espacio transformador, pero no sustituye un proceso terapéutico individual cuando hace falta.</p>"
-        ],
-        [
-          "¿Tendré que hablar delante de todo el mundo?",
-          "<p>No es obligatorio.</p><p>Puedes participar con más o menos palabra según el momento; el entorno está pensado para que sea seguro.</p>"
+          "<p>No. Es una propuesta vivencial y comunitaria. No sustituye un proceso terapéutico individual cuando hace falta.</p>"
         ],
         [
           "¿Qué quiere decir \"esperanza activa\"?",
-          "<p>Es el resultado de este recorrido: transformar dolor e incertidumbre en claridad, apoyo y acción significativa, sostenida por la comunidad.</p>"
-        ],
-        [
-          "¿Y si me preocupa \"desbordarme\" emocionalmente durante los encuentros?",
-          "<p>Es una preocupación habitual. Los encuentros están planteados como un espacio seguro y respetuoso, donde tú marcas el ritmo: puedes parar, respirar, no compartir o salir un momento si lo necesitas.</p><p>Trabajamos recursos de autocuidado y estabilización para que las emociones difíciles puedan ser escuchadas sin quedarnos atrapados en ellas. Si estás en un momento especialmente sensible, nos lo puedes comentar antes y lo valoramos juntos para asegurar que sea el entorno adecuado para ti.</p>"
+          "<p>Es una manera de mirar de frente lo que nos preocupa y elegir un paso posible, con otras personas.</p>"
         ],
         [
           "¿Por qué tres precios? (Reducido / Estándar / Sostenedor)",
@@ -130,15 +149,25 @@
       ]
     },
     {
-      "type": "form",
+      "type": "cta",
       "id": "inscripcion",
-      "title": "Inscripción",
-      "forms": [
+      "title": "Inscripción: escríbenos y hablamos",
+      "paragraphs": [
+        "Para apuntarte, escríbenos y hablamos. Cuéntanos si te interesa el grupo mensual o el quincenal."
+      ],
+      "buttons": [
         {
-          "label": "El Trabajo que Reconecta (grupo regular)",
-          "form": "1FAIpQLScQD4PfdFAwCxfZn5qs7vs48hAuSoMuzzZsJpZalPCpQQdC_A",
-          "height": 3000
+          "text": "Escríbenos por WhatsApp",
+          "href": "https://wa.me/34672863202?text=Hola%2C%20me%20interesa%20el%20grupo%20regular%20de%20El%20Trabajo%20que%20Reconecta.%20Me%20gustar%C3%ADa%20recibir%20m%C3%A1s%20informaci%C3%B3n."
+        },
+        {
+          "text": "Escríbenos por correo",
+          "href": "mailto:esperanza@elarasocial.com?subject=Grupo%20regular%20de%20El%20Trabajo%20que%20Reconecta",
+          "aria": "Escríbenos por correo (abre un correo)"
         }
+      ],
+      "after": [
+        "WhatsApp: 672 86 32 02 · Correo: esperanza@elarasocial.com"
       ]
     }
   ]

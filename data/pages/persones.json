@@ -121,7 +121,7 @@
       "layout": "list",
       "band": "soft",
       "id": "propostes",
-      "title": "Propostes i preus",
+      "title": "Propostes",
       "intro": "Les propostes de pagament tenen tres preus: un de reduït, un d’estàndard i un de sostenidor. L’estàndard cobreix preparació, facilitació, materials i espai; el sostenidor ajuda a finançar les places reduïdes.",
       "tiers": [
         "Reduït",
@@ -191,8 +191,6 @@
           "title": "El Treball que Reconnecta · grup regular",
           "summary": "Un espai estable per aturar-te i reconnectar.",
           "meta": "2 h · cada mes o cada 15 dies",
-          "range": "grup-regular-de-el-treball-que-reconnecta",
-          "range_suffix": "al mes",
           "text": "Cada sessió es modela segons el que necessita el grup.",
           "rows": [
             [
@@ -204,10 +202,8 @@
               "Cada mes o cada 15 dies"
             ]
           ],
-          "prices": "grup-regular-de-el-treball-que-reconnecta",
-          "price_note": "Preus per mes.",
           "button": {
-            "text": "Veure el grup regular",
+            "text": "Veure el grup regular i els preus",
             "href": "grup-regular-de-el-treball-que-reconnecta"
           },
           "scene": "llunes"

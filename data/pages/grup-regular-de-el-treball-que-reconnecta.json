@@ -5,8 +5,8 @@
     "text": "Trobada rere trobada, com les fases de la lluna: un ritme que torna i ens sosté."
   },
   "kicker": "Propostes",
-  "lead": "Grups regulars amb trobades (quinzenals / mensuals) on aturar-nos, reconnectar amb la vida i transformar el malestar en força col·lectiva al nostre propi ritme.",
-  "description": "Grups regulars amb trobades (quinzenals / mensuals) on aturar-nos, reconnectar amb la vida i transformar el malestar en força col·lectiva al nostre propi ritme.",
+  "lead": "Un grup que es troba cada mes o cada quinze dies per aturar-nos, reconnectar amb la vida i sostenir-nos plegats, al nostre ritme.",
+  "description": "Un grup que es troba cada mes o cada quinze dies per aturar-nos, reconnectar amb la vida i sostenir-nos plegats, al nostre ritme.",
   "prices": {
     "options": [
       {
@@ -33,10 +33,8 @@
       "band": "white",
       "id": "presentacio",
       "paragraphs": [
-        "La transformació i la cura demanen temps i constància.",
-        "Per això, hem creat **un grup regular** amb trobades (quinzenals / mensuals) on aturar-nos, reconnectar amb la vida i transformar el malestar en força col·lectiva al nostre propi ritme.",
-        "Aquest espai de trobada contínua és un lloc segur per anar treballant, pas a pas, tant el pes quotidià (l’estrès laboral, la pressió de l’habitatge o l’angoixa pel teu futur) com l’esgotament que ens generen les crisis globals (la polarització, l’ecoansietat o els discursos d’odi).",
-        "Fer-ho de manera regular ens permet **teixir vincles profunds** i trobar formes d’acció que puguem mantenir a llarg termini."
+        "La cura i el canvi demanen temps i constància. Per això hem creat un grup que es troba amb regularitat: un lloc segur per anar treballant, pas a pas, el pes del dia a dia i l’esgotament que ens generen les crisis globals.",
+        "Fer-ho de manera regular ens permet teixir vincles i trobar formes d’acció que puguem mantenir a llarg termini."
       ],
       "buttons": [
         {
@@ -62,51 +60,84 @@
     {
       "type": "text",
       "html": true,
-      "title": "Què t’emportaràs del cicle",
+      "title": "L’espiral: quatre moviments",
       "infografia": "espiral",
       "variant": "grup",
       "paragraphs": [
-        "En lloc de seguir un temari rígid, farem servir El Treball que Reconnecta **com a brúixola**.",
-        "A partir de les necessitats que bateguin al grup o de propostes guiades, dedicarem cada trobada a acollir els malestars del dia a dia, o bé a aprofundir en etapes concretes de l’Espiral (Arrelar, Honrar el dolor, Veure amb nous ulls i Passar a l’acció).",
-        "Sessió a sessió, anirem teixint un camí compartit d’autocura, resiliència i xarxa.",
-        "Treballarem recursos vius per sostenir les emocions difícils i recuperar la claredat davant la incertesa. L’objectiu no és \"arribar al final\", sinó que trobada rere trobada **cultivis la força interior** i la mirada àmplia necessàries per sostenir el teu quotidià."
+        "En lloc de seguir un temari rígid, fem servir El Treball que Reconnecta com a brúixola. Cada trobada parteix del que batega al grup, o d’una proposta guiada, i va acollint el malestar del dia a dia o aprofundint en una etapa de l’espiral. Sessió a sessió, anem teixint un camí compartit. L’objectiu no és arribar al final, sinó que, trobada rere trobada, puguis recuperar força i una mirada àmplia per sostenir el teu dia a dia."
       ]
     },
     {
-      "type": "text",
-      "html": true,
-      "band": "soft",
-      "title": "Explorarem…",
-      "list": [
-        "<strong>El mètode del TqR:</strong> les quatre estacions per transformar la incertesa (Arrelar, Dolor, Noves Mirades i Acció).",
-        "<strong>L'arrel de la Gratitud:</strong> com utilitzar-la com a eina de resiliència quan tot trontolla.",
-        "<strong>El sentit del malestar:</strong> aprendre a mirar les emocions difícils de cara per transformar-les en força.",
-        "<strong>El salt al \"nosaltres\":</strong> eines per entendre el nostre lloc al món des de la pertinença i no des de la soledat.",
-        "<strong>El tancament actiu:</strong> com definir petits passos i propòsits que puguis sostenir en el teu dia a dia."
-      ]
-    },
-    {
-      "type": "text",
-      "html": true,
+      "type": "cards",
+      "band": "white",
       "title": "Practicarem…",
-      "list": [
-        "<strong>Tornar al present:</strong> pràctiques i pauses d'arrelament per connectar amb el cos i baixar revolucions.",
-        "<strong>Clarificació interna:</strong> dinàmiques suaus per desxifrar, posar nom i endreçar allò que ens remou per dins.",
-        "<strong>Escolta horitzontal:</strong> cercles de diàleg 100% respectuosos amb el teu ritme (tu decideixes si vols compartir o només escoltar).",
-        "<strong>L'art de sostenir-se:</strong> recursos pràctics d'autocura per no trencar-nos davant la intensitat de les emocions.",
-        "<strong>Connexió sistèmica:</strong> exercicis vivencials inspirats en els cicles de la natura i la saviesa col·lectiva.",
-        "<strong>El full de ruta:</strong> dinàmiques de tancament per integrar el procés i marxar amb passos concrets per a l'endemà."
+      "items": [
+        {
+          "icon": "footprints",
+          "title": "Aterrar",
+          "text": "Pràctiques guiades per connectar amb el cos i el present."
+        },
+        {
+          "icon": "lightbulb",
+          "title": "Donar nom",
+          "text": "Dinàmiques d’introspecció per ordenar el que ens passa per dins."
+        },
+        {
+          "icon": "chats-circle",
+          "title": "Parlar i escoltar",
+          "text": "Diàleg profund, al teu ritme i sense obligació de compartir."
+        },
+        {
+          "icon": "hand-heart",
+          "title": "Sostenir-nos",
+          "text": "Recursos d’autocura i estabilitat per acompanyar emocions difícils."
+        },
+        {
+          "icon": "users-three",
+          "title": "Sentir-nos part",
+          "text": "Pràctiques per mirar-ho en conjunt i recordar que formem part d’alguna cosa més gran."
+        },
+        {
+          "icon": "path",
+          "title": "Tancar amb passos",
+          "text": "Un tancament amb passos concrets, per continuar plegats."
+        }
+      ],
+      "tone": "grid3"
+    },
+    {
+      "type": "cards",
+      "band": "soft",
+      "title": "Aquí marques tu el ritme",
+      "tone": "strip",
+      "items": [
+        {
+          "icon": "hourglass",
+          "title": "Pots parar"
+        },
+        {
+          "icon": "arrow",
+          "title": "Pots saltar-te una pràctica"
+        },
+        {
+          "icon": "heart",
+          "title": "Pots no compartir"
+        },
+        {
+          "icon": "person-simple-walk",
+          "title": "Pots sortir un moment si ho necessites"
+        }
       ]
     },
     {
       "type": "faq",
       "id": "preguntes",
-      "title": "FAQ",
-      "intro": "Si tens dubtes sobre si aquest taller és per a tu, aquí tens respostes ràpides. Si vols, escriu-nos i t’orientem.",
+      "title": "Preguntes freqüents",
+      "intro": "Si tens dubtes sobre si aquesta proposta és per a tu, aquí tens respostes ràpides. Si vols, escriu-nos i t’orientem.",
       "items": [
         [
-          "Aquest espai és per a mi si estic passant un moment difícil?",
-          "<p>Pot ser-ho. L’espai està pensat com un lloc segur per explorar emocions difícils i enfortir resiliència i autocura.</p><p>Tu marques el ritme i esculls què compartir.</p><p>Si estàs en una crisi aguda, és millor valorar-ho abans per assegurar el suport adequat.</p><p>Consulta’ns. En el nostre equip hi ha professionals de la psicoteràpia i et podem ajudar a valorar-ho.</p>"
+          "I si estic passant un moment difícil o em preocupa desbordar-me?",
+          "<p>És una preocupació habitual. Treballem recursos d’autocura i estabilitat perquè les emocions difícils es puguin escoltar sense quedar-hi atrapades. Si estàs en un moment especialment delicat, consulta’ns abans: en el nostre equip hi ha professionals de la psicoteràpia i et podem ajudar a valorar-ho.</p>"
         ],
         [
           "Cal experiència prèvia en atenció plena o treball grupal?",
@@ -117,41 +148,39 @@
           "<p>De crisis personals (angoixa pel futur, estrès laboral, dificultats d’habitatge…) i també de crisis globals (polarització, discursos d’odi, canvi climàtic…).</p>"
         ],
         [
-          "Què passa després de cada trobada?",
-          "<p>Tanquem amb passos petits i concrets i amb la idea de continuïtat: xarxes de suport i compromís compartit.</p>"
-        ],
-        [
           "És teràpia?",
-          "<p>No. És un espai per compartir i teixir xarxa.</p><p>Pot ser un espai transformador, però no substitueix un procés terapèutic individual quan cal.</p>"
-        ],
-        [
-          "Hauré de parlar davant de tothom?",
-          "<p>No és obligatori.</p><p>Pots participar amb més o menys paraula segons el moment; l’entorn està pensat perquè sigui segur.</p>"
+          "<p>No. És una proposta vivencial i comunitària. No substitueix un procés terapèutic individual quan cal.</p>"
         ],
         [
           "Què vol dir \"esperança activa\"?",
-          "<p>És el resultat d’aquest recorregut: transformar dolor i incertesa en claredat, suport i acció significativa, sostinguda per la comunitat.</p>"
-        ],
-        [
-          "I si em preocupa \"desbordar-me\" emocionalment durant les trobades?",
-          "<p>És una preocupació habitual. Les trobades estan plantejades com un espai segur i respectuós, on tu marques el ritme: pots parar, respirar, no compartir o sortir un moment si ho necessites.</p><p>Treballem recursos d’autocura i estabilització perquè les emocions difícils puguin ser escoltades sense quedar-hi atrapats. Si estàs en un moment especialment sensible, ens ho pots comentar abans i ho valorem plegats per assegurar que sigui l’entorn adequat per a tu.</p>"
+          "<p>És una manera de mirar de cara el que ens preocupa i triar un pas possible, amb altres.</p>"
         ],
         [
           "Per què tres preus? (Reduït / Estàndard / Sostenidor)",
-          "<p>A Elara Social treballem amb un sistema de contribució conscient perquè l’accés al taller no depengui només de la situació econòmica de cada persona. El preu reduït facilita que hi pugui participar qui ara mateix té menys marge. El preu estàndard cobreix el cost real de l’activitat (temps de preparació, facilitació, materials i espai). I el preu sostenidor ajuda a mantenir el projecte viu i a compensar places reduïdes.</p><p>Quan el preu sostenidor genera excedents, els destinem a projectes i iniciatives alineades amb el nostre propòsit, missió i valors, reforçant el treball comunitari i l’impacte social del projecte.</p>"
+          "<p>A Elara Social treballem amb un sistema de contribució conscient perquè l’accés al grup no depengui només de la situació econòmica de cada persona. El preu reduït facilita que hi pugui participar qui ara mateix té menys marge. El preu estàndard cobreix el cost real de l’activitat (temps de preparació, facilitació, materials i espai). I el preu sostenidor ajuda a mantenir el projecte viu i a compensar places reduïdes.</p><p>Quan el preu sostenidor genera excedents, els destinem a projectes i iniciatives alineades amb el nostre propòsit, missió i valors, reforçant el treball comunitari i l’impacte social del projecte.</p>"
         ]
       ]
     },
     {
-      "type": "form",
+      "type": "cta",
       "id": "inscripcio",
-      "title": "Inscripció",
-      "forms": [
+      "title": "Inscripció: escriu-nos i en parlem",
+      "paragraphs": [
+        "Per apuntar-t’hi, escriu-nos i en parlem. Digue’ns si t’interessa el grup mensual o el quinzenal."
+      ],
+      "buttons": [
         {
-          "label": "El Treball que Reconnecta (grup regular)",
-          "form": "1FAIpQLSehnsP2-oZVxWyLneSin6uDj-qH0PQqBfqCIxD_y2i_Aw9yyA",
-          "height": 3000
+          "text": "Escriu-nos per WhatsApp",
+          "href": "https://wa.me/34672863202?text=Hola%2C%20m%E2%80%99interessa%20el%20grup%20regular%20d%E2%80%99El%20Treball%20que%20Reconnecta.%20Voldria%20m%C3%A9s%20informaci%C3%B3."
+        },
+        {
+          "text": "Escriu-nos per correu",
+          "href": "mailto:esperanza@elarasocial.com?subject=Grup%20regular%20d%E2%80%99El%20Treball%20que%20Reconnecta",
+          "aria": "Escriu-nos per correu (obre un correu)"
         }
+      ],
+      "after": [
+        "WhatsApp: 672 86 32 02 · Correu: esperanza@elarasocial.com"
       ]
     }
   ]

@@ -122,7 +122,7 @@
       "layout": "list",
       "band": "soft",
       "id": "propuestas",
-      "title": "Propuestas y precios",
+      "title": "Propuestas",
       "intro": "Las propuestas de pago tienen tres precios: uno reducido, uno estándar y uno sostenedor. El estándar cubre preparación, facilitación, materiales y espacio; el sostenedor ayuda a financiar las plazas reducidas.",
       "tiers": [
         "Reducido",
@@ -191,8 +191,6 @@
           "title": "El Trabajo que Reconecta · grupo regular",
           "summary": "Un espacio estable para detenerte y reconectar.",
           "meta": "2 h · cada mes o cada 15 días",
-          "range": "grup-regular-de-el-treball-que-reconnecta",
-          "range_suffix": "al mes",
           "text": "Cada sesión se modela según lo que necesita el grupo.",
           "rows": [
             [
@@ -204,10 +202,8 @@
               "Cada mes o cada 15 días"
             ]
           ],
-          "prices": "grup-regular-de-el-treball-que-reconnecta",
-          "price_note": "Precios por mes.",
           "button": {
-            "text": "Ver el grupo regular",
+            "text": "Ver el grupo regular y los precios",
             "href": "grupo-regular-de-el-trabajo-que-reconecta"
           }
         },
