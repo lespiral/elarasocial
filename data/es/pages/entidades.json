@@ -1,16 +1,16 @@
 {
   "ca": "entitats",
-  "title": "Cuando el contexto os supera, dejaos acompañar.",
-  "kicker": "Entidades y comunidades",
-  "lead": "Transformamos el desgaste del equipo y el aislamiento del territorio en claridad, vínculo y un paso colectivo posible.",
+  "title": "Cuidar al equipo y tejer comunidad también es trabajo.",
+  "kicker": "Para entidades y comunidades",
+  "lead": "Acompañamos a equipos, organizaciones y comunidades a cuidar la salud relacional y a dar, juntos, un paso posible. Propuestas a medida de cada entidad.",
   "escena": "dia",
   "actions": [
     {
-      "text": "Ver propuestas",
+      "text": "Ver qué ofrecemos",
       "href": "#propuestas"
     },
     {
-      "text": "Pide una propuesta",
+      "text": "Pide una propuesta a medida",
       "href": "#pide-propuesta"
     }
   ],
@@ -20,210 +20,104 @@
       "id": "caminos",
       "items": [
         {
-          "kicker": "Equipos y entidades",
-          "title": "Un equipo, cooperativa o colectivo",
+          "kicker": "Equipos y organizaciones",
+          "title": "Un equipo, una cooperativa o un colectivo",
           "ask": "¿Os reconocéis?",
           "style": "dark",
           "list": [
-            "El equipo va agotado",
+            "El equipo está agotado",
             "Queremos poner el cuidado en el centro"
           ],
           "href": "#equipo",
-          "button": "Propuestas para equipos"
+          "button": "Ver propuestas para equipos y organizaciones"
         },
         {
-          "kicker": "Territorio y comunidades",
+          "kicker": "Comunidades y territorio",
           "title": "Una comunidad, un barrio, una red",
           "ask": "¿Os reconocéis?",
           "style": "light",
           "list": [
             "Nos faltan espacios de encuentro",
-            "La preocupación nos paraliza",
+            "La preocupación nos bloquea",
             "Queremos actuar juntos en el territorio"
           ],
           "href": "#territorio",
-          "button": "Propuestas para el territorio"
+          "button": "Ver propuestas para comunidades y territorio"
         }
       ]
     },
     {
       "type": "text",
       "band": "white",
-      "kicker": "sabemos que sostener un proyecto a veces se hace una montaña.",
-      "title": "Por mucho que os esforcéis, ¿el día a día y las inercias os pasan por encima?",
+      "title": "Por mucho que os esforcéis, ¿el día a día y los retos actuales os pasan por encima?",
       "paragraphs": [
-        "En Elara Social, ayudamos a organizaciones y cooperativas a **transformar el estancamiento en fuerza de equipo**. Transformaremos este desgaste en impulso para dar el siguiente paso colectivo.",
-        "Sostener la vida está en el centro de nuestra actividad. Por eso no ofrecemos “soluciones rápidas” que no cambian el día a día: trabajamos para que vuestro equipo recupere ritmo, coherencia y capacidad de decisión.",
-        "En Elara Social utilizamos metodologías estructuradas y prácticas vivenciales para pasar **de apagar fuegos a acuerdos claros**, y del desgaste crónico a una cultura de cuidado y responsabilidad compartida.",
-        "Un enfoque pensado para el bienestar de las personas y la sostenibilidad del proyecto."
+        "En Elara Social acompañamos a equipos, organizaciones y comunidades para que el desgaste y la preocupación se puedan convertir en vínculo y en pasos pequeños, compartidos y arraigados al territorio.",
+        "Sostener la vida está en el centro de nuestra actividad. Trabajamos con metodologías estructuradas y prácticas vivenciales, para pasar de apagar fuegos a acuerdos claros y a una cultura de cuidado y responsabilidad compartida.",
+        "Un enfoque pensado para el bienestar de las personas y la fuerza colectiva."
       ],
-      "id": "equipos-intro"
+      "id": "intro"
     },
     {
       "type": "cards",
       "tone": "accent",
-      "title": "Empecemos a transformarlo",
-      "items": [
+      "title": "Mirad por dónde podéis empezar",
+      "id": "situaciones",
+      "groups": [
         {
-          "icon": "nav",
-          "title": "¿Bloqueo estratégico o desorientación?",
-          "text": "La situación global o sectorial os pesa, y el equipo se queda atrapado apagando fuegos sin saber cómo avanzar.",
-          "href": "#equipo",
-          "button": "Ver opciones"
+          "title": "Para equipos y organizaciones",
+          "items": [
+            {
+              "icon": "nav",
+              "title": "¿Bloqueo o desorientación?",
+              "text": "La situación global o sectorial os pesa, y el equipo se queda atrapado apagando fuegos sin saber cómo avanzar.",
+              "href": "#equipo",
+              "button": "Ver propuestas para equipos"
+            },
+            {
+              "icon": "cloud-rain",
+              "title": "¿Vais con el piloto automático?",
+              "text": "Cumplís los objetivos, pero os habéis desconectado del propósito inicial, y necesitáis una pausa de verdad.",
+              "href": "#equipo",
+              "button": "Ver propuestas para equipos"
+            },
+            {
+              "icon": "check",
+              "title": "¿Buscáis coherencia interna?",
+              "paragraphs": [
+                "Os pesa la contradicción entre lo que hacéis y cómo lo hacéis. Os acompañamos a revisar el sentido y los valores de vuestra organización."
+              ],
+              "href": "#equipo",
+              "button": "Ver propuestas para equipos"
+            }
+          ]
         },
         {
-          "icon": "cloud-rain",
-          "title": "¿Burnout y desgaste en el equipo?",
-          "text": "Vais con el piloto automático, cumpliendo los objetivos pero desconectados del propósito inicial, y necesitáis un respiro.",
-          "href": "#equipo",
-          "button": "Ver opciones"
-        },
-        {
-          "icon": "check",
-          "title": "¿Buscáis coherencia interna?",
-          "paragraphs": [
-            "Os pesa la contradicción entre lo que hacéis y cómo lo hacéis.",
-            "Ayudamos a reencontrar el sentido y los valores de vuestra organización."
-          ],
-          "href": "#equipo",
-          "button": "Ver opciones"
+          "title": "Para comunidades y territorio",
+          "items": [
+            {
+              "icon": "users-three",
+              "title": "¿Os faltan espacios de encuentro?",
+              "text": "Facilitamos espacios donde reencontrarse y tejer vínculos de confianza entre vecindario y colectivos.",
+              "href": "#territorio",
+              "button": "Ver propuestas para comunidades"
+            },
+            {
+              "icon": "cloud-rain",
+              "title": "¿Os bloquea la preocupación por el mundo?",
+              "text": "Cuando el miedo y la incertidumbre bloquean, el grupo ayuda a poner orden y a encontrar un primer paso.",
+              "href": "#territorio",
+              "button": "Ver propuestas para comunidades"
+            },
+            {
+              "icon": "house",
+              "title": "¿Tenéis ideas pero os faltan herramientas?",
+              "text": "Si hay ideas pero faltan herramientas o conocimientos, hacemos red en torno a necesidades comunes.",
+              "href": "#territorio",
+              "button": "Ver propuestas para comunidades"
+            }
+          ]
         }
-      ],
-      "id": "equipos-situaciones"
-    },
-    {
-      "type": "text",
-      "band": "soft",
-      "id": "precio",
-      "title": "Cómo se calcula el precio",
-      "paragraphs": [
-        "Las propuestas para equipos y entidades no tienen precio fijo: lo calculamos a medida, según el número de personas, las sesiones y el lugar.",
-        "Cuando nos contéis qué necesitáis, os enviamos un presupuesto antes de decidir nada. Sin compromiso."
       ]
-    },
-    {
-      "type": "text",
-      "band": "white",
-      "kicker": "la acción tiene que ser colectiva.",
-      "title": "¿Sentís que los retos actuales son demasiado grandes para asumirlos en solitario?",
-      "paragraphs": [
-        "En Elara Social facilitamos lugares de encuentro donde **la preocupación se transforma en vínculo, y el vínculo en capacidad de acción colectiva**.",
-        "Sostener la vida está en el centro de nuestra actividad. Por eso no buscamos soluciones rápidas: construimos vínculos, ritmos y estructura para que la esperanza pueda sostenerse.",
-        "En Elara Social diseñamos y facilitamos espacios seguros donde la vulnerabilidad se transforma en apoyo mutuo, y las ganas de actuar se concretan en **pasos pequeños, compartidos y arraigados en el territorio**.",
-        "Una propuesta pensada para el bienestar individual y la fuerza colectiva."
-      ],
-      "id": "territorio-intro"
-    },
-    {
-      "type": "cards",
-      "tone": "accent",
-      "title": "Transformamos la preocupación en comunidad, y la comunidad en pasos posibles.",
-      "items": [
-        {
-          "icon": "users-three",
-          "title": "¿Aislamiento en un mundo fragmentado?",
-          "text": "Recuperamos espacios auténticos de encuentro, vínculo y colaboración real.",
-          "href": "#territorio",
-          "button": "Ver opciones"
-        },
-        {
-          "icon": "cloud-rain",
-          "title": "¿Sobrecarga ecosocial?",
-          "text": "Cuando el miedo y la incertidumbre paralizan, el grupo ayuda a sostener y ordenar.",
-          "href": "#territorio",
-          "button": "Ver opciones"
-        },
-        {
-          "icon": "house",
-          "title": "¿Faltan recursos compartidos?",
-          "text": "Si hay ideas pero faltan herramientas, saberes o tribu, hacemos red alrededor de necesidades comunes.",
-          "href": "#territorio",
-          "button": "Ver opciones"
-        }
-      ],
-      "id": "territorio-situaciones"
-    },
-    {
-      "type": "cards",
-      "band": "soft",
-      "title": "¿Cómo nos organizamos?",
-      "infografia": "itinerari",
-      "itinerari": {
-        "aria": "Un camino en tres paradas: encuentros comunitarios, espacios de recursos y grupos de acción",
-        "inici": [
-          "El aislamiento",
-          "¿Sentís que los retos actuales son demasiado grandes para asumirlos en solitario?"
-        ],
-        "final": [
-          "La acción colectiva",
-          "En Elara Social facilitamos lugares de encuentro donde la preocupación se transforma en vínculo, y el vínculo en capacidad de acción colectiva."
-        ],
-        "icones": [
-          "people",
-          "box",
-          "flag"
-        ]
-      },
-      "before": [
-        "Ofrecemos diferentes formatos de participación adaptados a la energía y la disponibilidad de cada cual, poniendo siempre la comunidad en el centro."
-      ],
-      "items": [
-        {
-          "title": "Encuentros comunitarios",
-          "text": "Espacios de diálogo y conexión para tejer vínculos de confianza entre vecinas y colectivos.",
-          "propostes": [
-            [
-              "El Trabajo que Reconecta (taller de 4 h)",
-              "el-trabajo-que-reconecta?durada=taller"
-            ],
-            [
-              "Un puente de esperanza comunitaria",
-              "el-trabajo-que-reconecta?durada=cap-de-setmana"
-            ],
-            [
-              "El Trabajo que Reconecta (grupo regular)",
-              "grupo-regular-de-el-trabajo-que-reconecta"
-            ]
-          ]
-        },
-        {
-          "title": "Espacios de recursos",
-          "text": "Una plataforma donde compartir herramientas, estrategias y conocimientos prácticos ecosociales.",
-          "propostes": [
-            [
-              "7 pasos hacia la Esperanza Activa",
-              "7-pasos-hacia-la-esperanza-activa-comunidades"
-            ],
-            [
-              "Caminos de Esperanza [Activa] (en castellano)",
-              "https://esperanzaactiva.org/"
-            ],
-            [
-              "Camins d'Esperança [Activa] (en catalán)",
-              "https://xn--esperanaactiva-mjb.cat/"
-            ]
-          ]
-        },
-        {
-          "title": "Grupos de acción",
-          "text": "Acompañamiento a grupos de trabajo enfocados a resolver retos concretos del territorio.",
-          "propostes": [
-            [
-              "El Trabajo que Reconecta",
-              "el-trabajo-que-reconecta"
-            ],
-            [
-              "Burnout",
-              "burnout"
-            ],
-            [
-              "Hablemos",
-              "contacto"
-            ]
-          ]
-        }
-      ],
-      "id": "territorio-formatos"
     },
     {
       "type": "formats",
@@ -231,16 +125,16 @@
       "band": "white",
       "id": "propuestas",
       "title": "Cómo son las propuestas",
-      "intro": "Tres grupos de propuestas, del equipo al territorio. Una es gratuita para las personas: Caminos de Esperanza [Activa].",
+      "intro": "Tres grupos de propuestas, del equipo al territorio. Una propuesta es gratuita para las personas que atendáis: Caminos de Esperanza [Activa].",
       "items": [
         {
           "id": "prop-burnout",
           "kicker": "Vuestro equipo",
           "title": "Programa Burnout",
-          "summary": "Transformar el agotamiento en regulación, claridad y límites sostenibles.",
+          "summary": "Un espacio para hablar del agotamiento y construir límites sostenibles.",
           "meta": "8 sesiones · hasta 20 personas",
           "scene": "sostenir",
-          "text": "Reconectar con la fuerza sin quemarse: transformar agotamiento, sobrecarga y culpa en regulación, claridad y límites sostenibles.",
+          "text": "Un recorrido de 8 sesiones para hablar del agotamiento, la sobrecarga y la culpa que arrastra el equipo, y construir juntos límites sostenibles y más claridad.",
           "rows": [
             [
               "Duración",
@@ -280,7 +174,7 @@
           "summary": "Recorrer la espiral con vuestro equipo o colectivo.",
           "meta": "4 × 2 h · hasta 20 personas",
           "scene": "arrels",
-          "text": "Cuatro sesiones de dos horas para recorrer la espiral con vuestro equipo o colectivo: arraigar, hacer sitio al dolor, mirar con ojos nuevos y pasar a la acción. Cuida el clima relacional y os ayuda a sostener los acuerdos.",
+          "text": "Cuatro sesiones de dos horas para recorrer la espiral con vuestro equipo o colectivo: arraigar, hacer sitio al dolor, mirar con ojos nuevos y pasar a la acción. Cuida el clima relacional y facilita sostener los acuerdos.",
           "rows": [
             [
               "Duración",
@@ -315,7 +209,7 @@
           "summary": "Cursos en línea y caminatas que salen de vuestro espacio. Solo hace falta orientar.",
           "meta": "Sin acuerdo ni trámite",
           "scene": "ruta",
-          "text": "Esperanza Activa son cursos en línea gratuitos y caminatas que salen de la puerta de vuestro espacio. Vosotros solo orientáis; cada persona lo hace a su ritmo.",
+          "text": "Caminos de Esperanza son cursos en línea gratuitos, que se están preparando, y caminatas que salen de la puerta de vuestro espacio. Vosotros solo orientáis; cada persona lo hace a su ritmo.",
           "rows": [
             [
               "Precio",
@@ -332,40 +226,11 @@
             "style": "btn--primary"
           },
           "free": true,
-          "tag": "Gratuito para las personas",
+          "tag": "Gratuito para las personas · Próximamente",
           "group": {
             "id": "atienden",
             "title": "Para las personas que atendéis",
             "text": "Un recurso gratuito que solo hace falta orientar."
-          }
-        },
-        {
-          "id": "prop-7-passes-comunitats",
-          "kicker": "Vuestro territorio",
-          "title": "7 pasos hacia la Esperanza Activa, adaptados",
-          "summary": "Un recorrido breve para iniciar El Trabajo que Reconecta.",
-          "meta": "4 minicursos en línea",
-          "scene": "passes-comunitat",
-          "text": "Un recorrido breve para iniciar El Trabajo que Reconecta, que podemos adaptar a la realidad de vuestra comunidad.",
-          "rows": [
-            [
-              "Formato",
-              "4 minicursos en línea"
-            ],
-            [
-              "Precio",
-              "A medida"
-            ]
-          ],
-          "button": {
-            "text": "Ver la propuesta",
-            "href": "7-pasos-hacia-la-esperanza-activa-comunidades",
-            "style": "btn--primary"
-          },
-          "group": {
-            "id": "territorio",
-            "title": "Para vuestro territorio",
-            "text": "Se pueden adaptar a la realidad de vuestra comunidad. El precio también es a medida."
           }
         },
         {
@@ -390,6 +255,11 @@
             "text": "Ver la propuesta",
             "href": "el-trabajo-que-reconecta?durada=cap-de-setmana",
             "style": "btn--primary"
+          },
+          "group": {
+            "id": "territorio",
+            "title": "Para vuestro territorio",
+            "text": "Se pueden adaptar a la realidad de vuestra comunidad. El precio también es a medida."
           }
         }
       ]
@@ -405,12 +275,16 @@
           "text": "Por escrito o en una llamada, como prefiráis."
         },
         {
+          "title": "Os respondemos",
+          "text": "En 5 días laborables. Si tenéis prisa, escribidnos por WhatsApp."
+        },
+        {
           "title": "Una primera conversación",
-          "text": "Entendemos qué os pasa y qué queréis conseguir."
+          "text": "Entendemos qué os pasa y qué queréis conseguir. No os compromete a nada."
         },
         {
           "title": "Propuesta y presupuesto a medida",
-          "text": "Os lo enviamos antes de que decidáis nada."
+          "text": "Os lo enviamos antes de que decidáis nada, y elegís dónde y cuándo os va bien."
         },
         {
           "title": "Facilitamos y hacemos seguimiento",
@@ -440,26 +314,6 @@
       ]
     },
     {
-      "type": "steps",
-      "band": "soft",
-      "id": "despues",
-      "title": "¿Qué pasa después?",
-      "items": [
-        {
-          "title": "Os respondemos",
-          "text": "En 5 días laborables. Si tenéis prisa, escribidnos por WhatsApp."
-        },
-        {
-          "title": "Hablamos",
-          "text": "Una primera conversación, sin compromiso."
-        },
-        {
-          "title": "Decidís",
-          "text": "Con el presupuesto en la mano, donde y cuando os vaya bien."
-        }
-      ]
-    },
-    {
       "type": "faq",
       "id": "preguntas-frecuentes",
       "title": "Preguntas frecuentes",
@@ -474,7 +328,7 @@
         ],
         [
           "¿Cuánto cuesta?",
-          "Depende de las sesiones, del número de personas y del lugar. Os enviamos un presupuesto a medida, sin compromiso."
+          "Depende del número de personas, de las sesiones, del formato y del lugar. Os enviamos un presupuesto antes de que decidáis nada, y pedirlo no os compromete a nada."
         ],
         [
           "¿Trabajáis en línea o presencialmente?",

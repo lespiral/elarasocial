@@ -470,28 +470,6 @@
       "\"Adaptamos nuestra metodología a tu realidad.\""
     ]
   ],
-  "infografies/infografia-itinerari.html": [
-    [
-      "'Un camí amb tres parades'",
-      "'Un camino con tres paradas'"
-    ],
-    [
-      "Toca una parada per veure'n les propostes.",
-      "Toca una parada para ver sus propuestas."
-    ],
-    [
-      "<span>Torna a caminar</span>",
-      "<span>Volver a caminar</span>"
-    ],
-    [
-      "kick: \"On comences\"",
-      "kick: \"Dónde empiezas\""
-    ],
-    [
-      "kick: \"On porta el camí\"",
-      "kick: \"Adónde lleva el camino\""
-    ]
-  ],
   "infografies/infografia-cursos.html": [
     [
       "aria-label=\"Els quatre cursos: portes d'entrada diferents a un mateix camí cap a l'Esperança Activa\"",
