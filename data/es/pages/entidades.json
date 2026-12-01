@@ -2,18 +2,8 @@
   "ca": "entitats",
   "title": "Cuidar al equipo y tejer comunidad también es trabajo.",
   "kicker": "Para entidades y comunidades",
-  "lead": "Acompañamos a equipos, organizaciones y comunidades a cuidar la salud relacional y a dar, juntos, un paso posible. Propuestas a medida de cada entidad.",
+  "lead": "Acompañamos a equipos, organizaciones y comunidades a cuidar la salud relacional y a dar, juntos, un paso posible. Cada propuesta se adapta a vuestra entidad.",
   "escena": "dia",
-  "actions": [
-    {
-      "text": "Ver qué ofrecemos",
-      "href": "#propuestas"
-    },
-    {
-      "text": "Pide una propuesta a medida",
-      "href": "#pide-propuesta"
-    }
-  ],
   "sections": [
     {
       "type": "doors",
@@ -123,11 +113,6 @@
               "A medida"
             ]
           ],
-          "button": {
-            "text": "Pide presupuesto",
-            "href": "#pide-propuesta",
-            "style": "btn--primary"
-          },
           "links": [
             {
               "text": "Ver la propuesta",
@@ -163,11 +148,6 @@
               "A medida"
             ]
           ],
-          "button": {
-            "text": "Pide presupuesto",
-            "href": "#pide-propuesta",
-            "style": "btn--primary"
-          },
           "links": [
             {
               "text": "Ver la propuesta",

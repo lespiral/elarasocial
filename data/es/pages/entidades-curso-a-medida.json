@@ -5,8 +5,12 @@
   "section": "entidades",
   "actions": [
     {
-      "text": "Pide presupuesto",
-      "href": "entidades#formulario-entidades"
+      "text": "Hablemos de vuestro curso",
+      "href": "#pressupost"
+    },
+    {
+      "text": "Qué incluye",
+      "href": "#que-inclou"
     }
   ],
   "sections": [
@@ -16,7 +20,7 @@
       "id": "per-a-qui",
       "title": "Para quién",
       "paragraphs": [
-        "Ayuntamientos, servicios públicos, instituciones y grandes entidades."
+        "Pensado para ayuntamientos, servicios públicos, instituciones y grandes entidades. Si queréis ofrecer a las personas que atendéis un curso propio, con vuestra voz, vuestros textos y vuestros materiales, este es el camino. Las personas lo hacen en línea, a su ritmo."
       ]
     },
     {
@@ -38,9 +42,9 @@
       "style": "care",
       "band": "white",
       "id": "que-no-es",
-      "title": "Qué no es",
+      "title": "En qué se diferencia del curso gratuito",
       "paragraphs": [
-        "No es el curso gratuito con vuestro logo ni una copia editada."
+        "No es el curso gratuito de Camins con vuestro logotipo. Es un curso nuevo y separado, con vídeos nuevos y textos propios."
       ]
     },
     {
@@ -72,8 +76,7 @@
       "id": "preu",
       "title": "Precio",
       "paragraphs": [
-        "Se presupuesta como encargo.",
-        "Si hace falta contratarlo, vemos juntos qué procedimiento encaja. No es asesoramiento jurídico."
+        "Se presupuesta como encargo. El precio lo concretamos en la primera conversación, después de escuchar lo que necesitáis."
       ]
     },
     {
@@ -95,13 +98,20 @@
       ],
       "buttons": [
         {
-          "text": "Pide presupuesto",
-          "href": "entidades#formulario-entidades"
+          "text": "Escribir por WhatsApp",
+          "href": "https://wa.me/34672863202?text=Hola%2C%20soy%20de%20una%20instituci%C3%B3n%20y%20me%20interesa%20un%20curso%20a%20medida%20de%20Camins%20d%27Esperan%C3%A7a."
+        },
+        {
+          "text": "Escribir un correo",
+          "href": "mailto:esperanza@elarasocial.com?subject=Curso%20a%20medida"
         },
         {
           "text": "Centro colaborador",
           "href": "entidades-centro-colaborador"
         }
+      ],
+      "after": [
+        "672 86 32 02 · esperanza@elarasocial.com"
       ]
     }
   ],

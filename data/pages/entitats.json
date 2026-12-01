@@ -1,18 +1,8 @@
 {
   "title": "Cuidar l'equip i teixir comunitat també és feina.",
   "kicker": "Per a entitats i comunitats",
-  "lead": "Acompanyem equips, organitzacions i comunitats a cuidar la salut relacional i a fer, plegats, un pas possible. Propostes a mida de cada entitat.",
+  "lead": "Acompanyem equips, organitzacions i comunitats a cuidar la salut relacional i a fer, plegats, un pas possible. Cada proposta s'adapta a la vostra entitat.",
   "escena": "dia",
-  "actions": [
-    {
-      "text": "Veure què oferim",
-      "href": "#propostes"
-    },
-    {
-      "text": "Demana una proposta a mida",
-      "href": "#demana-proposta"
-    }
-  ],
   "sections": [
     {
       "type": "doors",
@@ -122,11 +112,6 @@
               "A mida"
             ]
           ],
-          "button": {
-            "text": "Demana pressupost",
-            "href": "#demana-proposta",
-            "style": "btn--primary"
-          },
           "links": [
             {
               "text": "Veure la proposta",
@@ -162,11 +147,6 @@
               "A mida"
             ]
           ],
-          "button": {
-            "text": "Demana pressupost",
-            "href": "#demana-proposta",
-            "style": "btn--primary"
-          },
           "links": [
             {
               "text": "Veure la proposta",

@@ -392,6 +392,7 @@
           </form>{% endif %}
           {% if s.chips %}<ul class="chips chips--dark">{% for c in s.chips %}<li>{{ c }}</li>{% endfor %}</ul>{% endif %}
           {% if s.buttons %}<p class="feature__actions">{% for b in s.buttons %}{{ button(b, root, ('btn--light' if s.variant != 'sun' else 'btn--primary') if loop.first else 'btn--outline') }}{% endfor %}</p>{% endif %}
+          {% if s.after %}<div class="feature__small">{% for p in s.after %}<p>{{ p }}</p>{% endfor %}</div>{% endif %}
         </div>
         {% if s.side %}
         <div class="feature__side">

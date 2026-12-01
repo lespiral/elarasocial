@@ -1,16 +1,16 @@
 {
-  "title": "Haceos centro colaborador de Camins d'Esperança",
+  "title": "Una página propia en Camins d'Esperança para vuestro espacio",
   "kicker": "Centro colaborador",
-  "lead": "Los mismos cursos gratuitos para todo el mundo, con una puerta de entrada a vuestro espacio.",
+  "lead": "Cursos en línea gratuitos y rutas a pie que salen de vuestra puerta, con una página y un cartel con QR para que las personas de vuestro espacio los encuentren. Vosotros solo orientáis.",
   "section": "entidades",
   "actions": [
     {
-      "text": "Quiero ser centro colaborador",
-      "href": "entidades#formulario-entidades"
+      "text": "Hablemos de ser centro colaborador",
+      "href": "#comencem"
     },
     {
-      "text": "Ver el ejemplo de una página de centro",
-      "href": "entidades-como-se-hace#pagina-de-centre"
+      "text": "Qué ganáis",
+      "href": "#ganais-pedimos"
     }
   ],
   "sections": [
@@ -82,9 +82,16 @@
       ],
       "buttons": [
         {
-          "text": "Quiero ser centro colaborador",
-          "href": "entidades#formulario-entidades"
+          "text": "Escribir por WhatsApp",
+          "href": "https://wa.me/34672863202?text=Hola%2C%20soy%20de%20un%20espacio%20y%20me%20interesa%20ser%20centro%20colaborador%20de%20Camins%20d%27Esperan%C3%A7a."
+        },
+        {
+          "text": "Escribir un correo",
+          "href": "mailto:esperanza@elarasocial.com?subject=Centro%20colaborador"
         }
+      ],
+      "after": [
+        "672 86 32 02 · esperanza@elarasocial.com"
       ]
     },
     {
@@ -108,6 +115,6 @@
       ]
     }
   ],
-  "description": "Los mismos cursos gratuitos para todo el mundo, con una puerta de entrada a vuestro espacio.",
+  "description": "Cursos en línea gratuitos y rutas a pie que salen de vuestra puerta, con una página y un cartel con QR para que las personas de vuestro espacio los encuentren. Vosotros solo orientáis.",
   "ca": "entitats-centre-colaborador"
 }

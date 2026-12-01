@@ -5,8 +5,12 @@
   "section": "entitats",
   "actions": [
     {
-      "text": "Demana pressupost",
-      "href": "entitats#formulari-entitats"
+      "text": "Parlem del vostre curs",
+      "href": "#pressupost"
+    },
+    {
+      "text": "Què inclou",
+      "href": "#que-inclou"
     }
   ],
   "sections": [
@@ -16,7 +20,7 @@
       "id": "per-a-qui",
       "title": "Per a qui",
       "paragraphs": [
-        "Ajuntaments, serveis públics, institucions i grans entitats."
+        "Pensat per a ajuntaments, serveis públics, institucions i grans entitats. Si voleu oferir a les persones que ateneu un curs propi, amb la vostra veu, els vostres textos i els vostres materials, aquest és el camí. Les persones el fan en línia, al seu ritme."
       ]
     },
     {
@@ -38,9 +42,9 @@
       "style": "care",
       "band": "white",
       "id": "que-no-es",
-      "title": "Què no és",
+      "title": "En què es diferencia del curs gratuït",
       "paragraphs": [
-        "No és el curs gratuït amb el vostre logo ni una còpia editada."
+        "No és el curs gratuït de Camins amb el vostre logotip. És un curs nou i separat, amb vídeos nous i textos propis."
       ]
     },
     {
@@ -72,8 +76,7 @@
       "id": "preu",
       "title": "Preu",
       "paragraphs": [
-        "Es pressuposta com a encàrrec.",
-        "Si cal contractar-ho, mirem plegats quin procediment encaixa. No és assessorament jurídic."
+        "Es pressuposta com a encàrrec. El preu el concretem a la primera conversa, després d'escoltar què necessiteu."
       ]
     },
     {
@@ -95,13 +98,20 @@
       ],
       "buttons": [
         {
-          "text": "Demana pressupost",
-          "href": "entitats#formulari-entitats"
+          "text": "Escriure per WhatsApp",
+          "href": "https://wa.me/34672863202?text=Hola%2C%20s%C3%B3c%20d%27una%20instituci%C3%B3%20i%20m%27interessa%20un%20curs%20a%20mida%20de%20Camins%20d%27Esperan%C3%A7a."
+        },
+        {
+          "text": "Escriure un correu",
+          "href": "mailto:esperanza@elarasocial.com?subject=Curs%20a%20mida"
         },
         {
           "text": "Centre col·laborador",
           "href": "entitats-centre-colaborador"
         }
+      ],
+      "after": [
+        "672 86 32 02 · esperanza@elarasocial.com"
       ]
     }
   ],
