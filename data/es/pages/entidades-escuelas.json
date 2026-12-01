@@ -1,8 +1,8 @@
 {
   "title": "Un recurso gratuito para maestros, educadores y familias",
   "kicker": "Para escuelas y proyectos educativos",
-  "lead": "Rutas a pie que salen de la puerta del centro y cursos en línea que estamos preparando, todo gratuito. Para maestros, educadores y familias.",
-  "description": "Rutas a pie que salen de la puerta del centro y cursos en línea que estamos preparando, todo gratuito. Para maestros, educadores y familias.",
+  "lead": "Rutas a pie que salen de la puerta del centro y cursos en línea, todo gratuito. Para maestros, educadores y familias.",
+  "description": "Rutas a pie que salen de la puerta del centro y cursos en línea, todo gratuito. Para maestros, educadores y familias.",
   "section": "entidades",
   "actions": [
     {
@@ -73,7 +73,7 @@
       "band": "soft",
       "id": "cursos",
       "title": "Qué curso orientar",
-      "intro": "Gratuitos y en línea, para hacer a su ritmo. Los cursos se están preparando; las rutas ya se pueden hacer.",
+      "intro": "Gratuitos y en línea, para hacer a su ritmo.",
       "items": [
         {
           "icon": "lifebuoy",

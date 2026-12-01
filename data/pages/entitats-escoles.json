@@ -1,8 +1,8 @@
 {
   "title": "Un recurs gratuït per a mestres, educadors i famílies",
   "kicker": "Per a escoles i projectes educatius",
-  "lead": "Rutes a peu que surten de la porta del centre i cursos en línia que estem preparant, tot gratuït. Per a mestres, educadors i famílies.",
-  "description": "Rutes a peu que surten de la porta del centre i cursos en línia que estem preparant, tot gratuït. Per a mestres, educadors i famílies.",
+  "lead": "Rutes a peu que surten de la porta del centre i cursos en línia, tot gratuït. Per a mestres, educadors i famílies.",
+  "description": "Rutes a peu que surten de la porta del centre i cursos en línia, tot gratuït. Per a mestres, educadors i famílies.",
   "section": "entitats",
   "actions": [
     {
@@ -73,7 +73,7 @@
       "band": "soft",
       "id": "cursos",
       "title": "Quin curs orientar",
-      "intro": "Gratuïts i en línia, a fer al seu ritme. Els cursos s'estan preparant; les rutes ja es poden fer.",
+      "intro": "Gratuïts i en línia, a fer al seu ritme.",
       "items": [
         {
           "icon": "lifebuoy",
