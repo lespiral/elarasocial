@@ -165,7 +165,7 @@
         {
           "label": "Acompanyament individual",
           "form": "1FAIpQLScmfRMOdzIL2oKJIX7zlVIVgy0KnYNj1b8Nc0J2iUIn9EaTcg",
-          "height": 8076
+          "heights": [3111, 2672, 2520]
         }
       ],
       "band": "cream"

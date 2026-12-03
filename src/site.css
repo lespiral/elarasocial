@@ -433,6 +433,10 @@ details[open] > summary .faq__caret { transform: rotate(180deg); }
 .forms { display: grid; gap: 12px; }
 .form-box--single { background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius); padding: 8px; }
 .form-frame { display: block; width: 100%; border: 0; background: var(--paper); }
+/* Alçada del marc del formulari de Google segons l'ample (mesurada al formulari carregat sencer, fins al botó d'enviar, més 40 px de marge): --h1/--h2/--h3 = alçada amb marc de 325, 534 i 689 px; entremig, es va interpolant */
+.form-frame { height: max(var(--h2, 2400px), calc(var(--h1, 2400px) - (100vw - 375px) * var(--k1, 0))); }
+@media (min-width: 600px) { .form-frame { height: max(var(--h3, 2400px), calc(var(--h2, 2400px) - (100vw - 600px) * var(--k2, 0))); } }
+@media (min-width: 768px) { .form-frame { height: var(--h3, 2400px); } }
 .form-alt { margin: 10px 4px 4px; font-size: .95rem; }
 .form-alt a { display: inline-flex; align-items: center; gap: 6px; font-weight: 700; }
 /* Botons a sota d'una secció */

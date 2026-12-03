@@ -152,7 +152,7 @@
         {
           "label": "Acompañamiento individual",
           "form": "1FAIpQLSc1T4EkW3Jt6dXAM-3XdGsBFy1JJvJuIjw0Gpz7JiG9XjBMSg",
-          "height": 8076
+          "heights": [2915, 2432, 2280]
         }
       ],
       "band": "cream"

@@ -239,11 +239,14 @@
       "type": "form",
       "id": "formulario-entidades",
       "title": "Formulario de solicitud",
+      "paragraphs": [
+        "Contadnos qué necesitáis y os respondemos en pocos días con una propuesta o una primera conversación. Si tenéis prisa, escribidnos por WhatsApp al 672 86 32 02."
+      ],
       "forms": [
         {
           "label": "Pide una propuesta",
           "form": "1FAIpQLSfiKArvyh91JIE2lJROdN1V9H0tmNvnozcRqQUWmPd_8DDpTA",
-          "height": 3000
+          "heights": [3217, 2560, 2448]
         }
       ],
       "band": "cream"

@@ -176,7 +176,8 @@
   {% if s.forms|length > 1 %}<details class="faq form-box"{% if loop.first %} open{% endif %}>
     <summary><span>{{ f.label }}</span>{{ icon('caret', 'faq__caret') }}</summary>
     <div class="faq__body">{% else %}<div class="form-box form-box--single">{% endif %}
-      <iframe class="form-frame" src="{{ f.url }}?embedded=true" title="Formulari: {{ f.label }}" height="{{ f.height or 2400 }}" loading="lazy">S'està carregant el formulari…</iframe>
+      {% set hs = f.heights if f.heights else [f.height or 2400, f.height or 2400, f.height or 2400] %}
+      <iframe class="form-frame" src="{{ f.url }}?embedded=true" title="Formulari: {{ f.label }}" height="{{ hs[2] }}" style="--h1:{{ hs[0] }}px;--h2:{{ hs[1] }}px;--h3:{{ hs[2] }}px;--k1:{{ ((hs[0]-hs[1])/225)|round(3) }};--k2:{{ ((hs[1]-hs[2])/168)|round(3) }}" loading="lazy">S'està carregant el formulari…</iframe>
       <p class="form-alt"><a href="{{ f.url }}" target="_blank" rel="noopener">{{ icon('external') }}Obre el formulari en una pestanya nova</a></p>
     {% if s.forms|length > 1 %}</div>
   </details>{% else %}</div>{% endif %}

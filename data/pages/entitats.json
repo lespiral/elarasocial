@@ -238,11 +238,14 @@
       "type": "form",
       "id": "formulari-entitats",
       "title": "Formulari de sol·licitud",
+      "paragraphs": [
+        "Expliqueu-nos què necessiteu i us responem en pocs dies amb una proposta o una primera conversa. Si teniu pressa, escriviu-nos per WhatsApp al 672 86 32 02."
+      ],
       "forms": [
         {
           "label": "Demana una proposta",
           "form": "1FAIpQLSejHP-fDmCZ45zeOBVjpRFbqFLmIhIXJ2uoo9kCHsZLw4F5Bw",
-          "height": 3000
+          "heights": [3205, 2640, 2528]
         }
       ],
       "band": "cream"
