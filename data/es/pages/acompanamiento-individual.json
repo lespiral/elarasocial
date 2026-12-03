@@ -48,55 +48,64 @@
       "band": "cream"
     },
     {
-      "type": "text",
-      "html": true,
-      "title": "Qué te llevarás",
-      "list": [
-        "<strong>Claridad y dirección:</strong> poner nombre a lo que estás viviendo y entender qué te pide el momento actual.",
-        "<strong>Herramientas reales para el día a día:</strong> prácticas sencillas para regularte, reconectar y recuperar el centro cuando hay desbordamiento.",
-        "<strong>Capacidad de sostener emociones difíciles:</strong> miedo, rabia, tristeza, impotencia o bloqueo… sin quedarte atrapada/o.",
-        "<strong>Transformación del malestar en acción con sentido:</strong> pasos concretos alineados con tus valores, sin autoexigencia destructiva.",
-        "<strong>Un plan de compromiso y autocuidado sostenible:</strong> implicarte con el mundo (o con tu vida) sin quemarte.",
-        "<strong>Un espacio seguro y confidencial:</strong> escucha profunda, ritmo respetuoso y acompañamiento honesto."
+      "type": "cards",
+      "tone": "accent",
+      "id": "que-te-llevaras",
+      "title": "Lo que te llevarás",
+      "items": [
+        {
+          "band": "acomp-cami",
+          "title": "Claridad y dirección",
+          "text": "Poner nombre a lo que estás viviendo y ver qué te pide este momento."
+        },
+        {
+          "band": "acomp-centre",
+          "title": "Herramientas para el día a día",
+          "text": "Prácticas sencillas para regularte y recuperar el centro cuando todo pesa."
+        },
+        {
+          "band": "acomp-pas",
+          "title": "Un paso posible",
+          "text": "Acciones concretas, alineadas con tus valores y sin autoexigencia."
+        }
       ],
       "band": "salvia"
     },
     {
-      "type": "text",
-      "html": true,
-      "band": "sol",
-      "title": "En qué trabajaremos (adaptado a ti)",
-      "list": [
-        "<strong>Integrar las prácticas de El Trabajo que Reconecta en la vida cotidiana:</strong> llevarlas más allá de la reflexión teórica para que se conviertan en herramientas vivas que fortalecen tu resiliencia y tu sentido de propósito.",
-        "<strong>Sostener emociones difíciles y transformarlas en acción significativa:</strong> aprender a mirarlas con compasión, escucharlas como mensajes y convertirlas en energía útil para tu camino personal y colectivo.",
-        "<strong>Diseñar tu propio plan de compromiso y autocuidado para el cambio:</strong> alinear lo que haces con lo que valoras, de una manera sostenible y respetuosa contigo, para que puedas implicarte sin perder el equilibrio interior."
-      ]
-    },
-    {
-      "type": "text",
-      "html": true,
-      "title": "Practicaremos…",
-      "list": [
-        "<strong>Mapa de tu momento vital:</strong> qué está pasando, qué pesa, qué pide atención.",
-        "<strong>Prácticas breves de regulación y presencia:</strong> volver al cuerpo, al centro y a la capacidad de elegir.",
-        "<strong>Gratitud como recurso de arraigo:</strong> no como positivismo, sino como base de seguridad interna.",
-        "<strong>Honrar el dolor por el mundo (y el propio):</strong> darle lugar sin quedarte atrapada/o.",
-        "<strong>Ver con nuevos ojos:</strong> identidad, interdependencia, mirada sistémica y ampliación de perspectiva.",
-        "<strong>Pasar a la acción:</strong> decidir un paso posible y realista, y sostenerlo en el tiempo.",
-        "<strong>Integración entre sesiones:</strong> microprácticas, preguntas guía y una línea de acción concreta por semana/quincena."
-      ],
-      "band": "white"
-    },
-    {
-      "type": "text",
+      "type": "steps",
       "band": "cream",
+      "id": "como-son-las-sesiones",
+      "title": "Cómo son las sesiones",
+      "items": [
+        {
+          "title": "Miramos cómo estás",
+          "text": "Qué pasa, qué pesa, qué pide atención."
+        },
+        {
+          "title": "Practicamos una herramienta",
+          "text": "Una práctica breve para volver al cuerpo y al centro."
+        },
+        {
+          "title": "Elegimos un paso",
+          "text": "Un paso posible y realista para estos días."
+        },
+        {
+          "title": "Entre sesiones",
+          "text": "Una micropráctica y una pregunta que te hacen compañía."
+        }
+      ],
+      "after": [
+        "Nos guiamos por El Trabajo que Reconecta: arraigar, honrar el dolor, ver con nuevos ojos y pasar a la acción."
+      ],
+      "mod": "dotline"
+    },
+    {
+      "type": "text",
+      "band": "white",
       "id": "por-que",
-      "kicker": "para recuperar la capacidad de sostener la realidad sin romperse",
+      "title": "No buscamos arreglarte",
       "paragraphs": [
-        "Hay momentos en los que la información no es el problema.",
-        "Lo que pesa es la carga emocional, la sensación de ir sola/o, la fatiga de aguantarlo todo, o el vacío de no saber cómo continuar.",
-        "Las mentorías individuales son un espacio para **recuperar tu capacidad de sostener la realidad sin romperte**, y transformar la reacción (bloqueo, prisa, autoexigencia, desesperanza) en un proceso que te dé estructura, sentido y dirección.",
-        "**No buscamos \"arreglarte\".** Buscamos que puedas volver a ti, escuchar qué es esencial y avanzar con pasos que respeten tu vida: tu cuerpo, tus relaciones y tus límites."
+        "Buscamos que puedas volver a ti, escuchar qué es esencial y avanzar con pasos que respeten tu cuerpo, tus relaciones y tus límites."
       ]
     },
     {
@@ -119,23 +128,15 @@
         ],
         [
           "¿Qué frecuencia recomendáis?",
-          "<p>Habitualmente quincenal (si es sostenible) o semanal (cuando hay mucha intensidad o un momento clave). Lo decidimos juntas.</p>"
+          "<p>Habitualmente quincenal (si es sostenible) o semanal (cuando hay mucha intensidad o un momento clave). Lo decidimos juntas. Entre sesiones te propondré microprácticas y un paso de integración realista, para que el proceso tenga impacto y no se quede solo en conversación.</p>"
         ],
         [
-          "¿Qué pasa entre sesiones?",
-          "<p>Te propondré microprácticas y un paso de integración realista.</p><p>La idea es que el proceso tenga impacto, no que se quede solo en conversación.</p>"
-        ],
-        [
-          "¿Puedo hacer mentorías si estoy muy desbordada/o?",
-          "<p>Sí, pero empezaremos por regular, estabilizar y dar estructura.</p><p>Si detectamos que hace falta un apoyo clínico específico, te lo diré con claridad.</p>"
+          "¿Puedo hacer mentorías si estoy muy desbordada/o o me preocupa desbordarme?",
+          "<p>Sí. Es una preocupación habitual, y las mentorías están planteadas como un espacio seguro y respetuoso donde tú marcas el ritmo. Empezaremos por regular, estabilizar y dar estructura, con recursos de autocuidado para que las emociones difíciles puedan ser escuchadas sin quedarnos atrapados en ellas. Si estás en un momento especialmente sensible, nos lo puedes comentar antes y lo valoramos juntos. Si detectamos que hace falta un apoyo clínico específico, te lo diré con claridad.</p>"
         ],
         [
           "¿Es confidencial?",
           "<p>Sí. Todo el proceso es confidencial.</p>"
-        ],
-        [
-          "¿Y si me preocupa \"desbordarme\" emocionalmente durante la sesión?",
-          "<p>Es una preocupación habitual. Las mentorías están planteadas como un espacio seguro y respetuoso, donde tú marcas el ritmo.</p><p>Trabajamos recursos de autocuidado y estabilización para que las emociones difíciles puedan ser escuchadas sin quedarnos atrapados en ellas.</p><p>Si estás en un momento especialmente sensible, nos lo puedes comentar antes y lo valoramos juntos para asegurar que sea el entorno adecuado para ti.</p>"
         ]
       ],
       "band": "salvia"
@@ -148,7 +149,11 @@
         {
           "label": "Acompañamiento individual",
           "form": "1FAIpQLSc1T4EkW3Jt6dXAM-3XdGsBFy1JJvJuIjw0Gpz7JiG9XjBMSg",
-          "heights": [2915, 2432, 2280]
+          "heights": [
+            2915,
+            2432,
+            2280
+          ]
         }
       ],
       "band": "cream"

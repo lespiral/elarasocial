@@ -1427,5 +1427,35 @@
       "Un centre de salut, una escola i una cooperativa units per un fil de punts, amb el sol al fons i una persona al camí.",
       "Un centro de salud, una escuela y una cooperativa unidos por un hilo de puntos, con el sol al fondo y una persona en el camino."
     ]
+  ],
+  "escenes/band-acomp-cami.html": [
+    [
+      "Un camí que s'aclareix",
+      "Un camino que se despeja"
+    ],
+    [
+      "Dues persones al començament d'un camí que s'aclareix, amb un núvol petit que s'allunya i el sol al fons.",
+      "Dos personas al comienzo de un camino que se despeja, con una nube pequeña que se aleja y el sol al fondo."
+    ]
+  ],
+  "escenes/band-acomp-centre.html": [
+    [
+      "Una persona al seu centre",
+      "Una persona en su centro"
+    ],
+    [
+      "Una persona al centre d'un cercle de punts, al costat d'un arbre jove, sota el sol.",
+      "Una persona en el centro de un círculo de puntos, junto a un árbol joven, bajo el sol."
+    ]
+  ],
+  "escenes/band-acomp-pas.html": [
+    [
+      "Un pas possible",
+      "Un paso posible"
+    ],
+    [
+      "Una persona al primer d'uns graons suaus sobre el turó, amb un fil de punts que puja cap al sol.",
+      "Una persona en el primero de unos escalones suaves sobre la colina, con un hilo de puntos que sube hacia el sol."
+    ]
   ]
 }
