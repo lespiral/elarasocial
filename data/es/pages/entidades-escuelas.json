@@ -7,7 +7,7 @@
   "sections": [
     {
       "type": "flow",
-      "band": "cream",
+      "band": "salvia",
       "id": "com-ho-viuria",
       "title": "Cómo lo viviría una persona de vuestro centro",
       "animated": true,
@@ -60,7 +60,7 @@
     {
       "type": "cards",
       "tone": "courses",
-      "band": "salvia",
+      "band": "cream",
       "id": "cursos",
       "title": "Qué curso orientar",
       "intro": "Gratuitos y en línea, para hacer a su ritmo.",

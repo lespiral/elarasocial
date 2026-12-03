@@ -1112,10 +1112,7 @@ a.feature__opt:hover { background: #245786; color: #fff; }
 .band--warm .mt svg rect[width="1000"][height="320"] { fill: none; }
 
 /* ---------- Segona tanda del pla visual (doc 53): pàgines d'entitats ---------- */
-/* C2: arc blau de 200 x 236 (alçada d'uns 146 px al mòbil) */
-.pagehead__art--e { width: 200px; }
-@media (max-width: 760px) { .pagehead__art--e { width: 124px; } }
-.arc--e { overflow: visible; }
+/* C2: l'arc de les pàgines d'entitats i propostes és el mateix arc salvia de 200 px (146 px al mòbil) que les demés pàgines */
 
 /* C3 de les portes de /entitats/camins/: il·lustració de 290 x 84 a dalt de la targeta */
 .door--art { --dp: clamp(24px, 4vw, 36px); padding-top: 0; overflow: hidden; }
