@@ -116,7 +116,8 @@
           "icon": "person-simple-walk",
           "title": "Puedes salir un momento si lo necesitas"
         }
-      ]
+      ],
+      "infografia": "grup-ritme"
     },
     {
       "type": "faq",
