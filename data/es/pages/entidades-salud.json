@@ -4,16 +4,6 @@
   "lead": "Rutas a pie que salen de la puerta de vuestro centro y cursos en línea que estamos preparando, todo gratuito para las personas. Una opción más para orientar a quien llega con malestar emocional; no sustituye la atención clínica.",
   "description": "Rutas a pie que salen de la puerta de vuestro centro y cursos en línea que estamos preparando, todo gratuito para las personas. Una opción más para orientar a quien llega con malestar emocional; no sustituye la atención clínica.",
   "section": "entidades",
-  "actions": [
-    {
-      "text": "Hablamos de cómo lo haríamos en vuestro centro",
-      "href": "#parlem"
-    },
-    {
-      "text": "Ver Camins d'Esperança",
-      "href": "https://esperanzaactiva.org/"
-    }
-  ],
   "sections": [
     {
       "type": "flow",

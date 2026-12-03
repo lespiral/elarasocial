@@ -4,16 +4,6 @@
   "lead": "Un recurso público y gratuito para orientar a personas con malestar, soledad o incertidumbre, sin crear ningún circuito nuevo ni lista de espera.",
   "description": "Un recurso público y gratuito para orientar a personas con malestar, soledad o incertidumbre, sin crear ningún circuito nuevo ni lista de espera.",
   "section": "entidades",
-  "actions": [
-    {
-      "text": "Hablamos de cómo lo haríamos en vuestro servicio",
-      "href": "#parlem"
-    },
-    {
-      "text": "Ver Camins d'Esperança",
-      "href": "https://esperanzaactiva.org/"
-    }
-  ],
   "sections": [
     {
       "type": "flow",

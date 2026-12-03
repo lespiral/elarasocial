@@ -4,16 +4,6 @@
   "lead": "Rutes a peu que surten de la porta del vostre centre i cursos en línia que estem preparant, tot gratuït per a les persones. Una opció més per orientar qui arriba amb malestar emocional; no substitueix l'atenció clínica.",
   "description": "Rutes a peu que surten de la porta del vostre centre i cursos en línia que estem preparant, tot gratuït per a les persones. Una opció més per orientar qui arriba amb malestar emocional; no substitueix l'atenció clínica.",
   "section": "entitats",
-  "actions": [
-    {
-      "text": "Parlem de com ho faríem al vostre centre",
-      "href": "#parlem"
-    },
-    {
-      "text": "Veure Camins d'Esperança",
-      "href": "https://xn--esperanaactiva-mjb.cat/"
-    }
-  ],
   "sections": [
     {
       "type": "flow",

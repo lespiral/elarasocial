@@ -4,16 +4,6 @@
   "lead": "Si vuestro espacio trabaja por el bien común, la economía social y solidaria o el cuidado del clima, podéis ofrecer un camino gratuito a quien pasa por él.",
   "description": "Si vuestro espacio trabaja por el bien común, la economía social y solidaria o el cuidado del clima, podéis ofrecer un camino gratuito a quien pasa por él.",
   "section": "entidades",
-  "actions": [
-    {
-      "text": "Hablamos de cómo lo haríamos en vuestro espacio",
-      "href": "#parlem"
-    },
-    {
-      "text": "Ver Camins d'Esperança",
-      "href": "https://esperanzaactiva.org/"
-    }
-  ],
   "sections": [
     {
       "type": "flow",

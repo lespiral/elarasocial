@@ -4,16 +4,6 @@
   "lead": "Cursos en línea gratuitos y caminatas que salen de la puerta de vuestro espacio. Vosotros solo orientáis; cada persona lo hace a su ritmo.",
   "description": "Cursos en línea gratuitos y caminatas que salen de la puerta de vuestro espacio. Vosotros solo orientáis; cada persona lo hace a su ritmo.",
   "section": "entidades",
-  "actions": [
-    {
-      "text": "Ver el recurso para vuestro espacio",
-      "href": "#puertas"
-    },
-    {
-      "text": "Hablemos de vuestra entidad",
-      "href": "entidades#pide-propuesta"
-    }
-  ],
   "sections": [
     {
       "type": "doors",
@@ -94,12 +84,6 @@
       "title": "Hablemos de cómo lo haríamos en vuestro espacio",
       "paragraphs": [
         "Os respondemos. La primera conversación es sin compromiso."
-      ],
-      "buttons": [
-        {
-          "text": "Hablemos de vuestra entidad",
-          "href": "entidades#pide-propuesta"
-        }
       ]
     }
   ],

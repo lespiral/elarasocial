@@ -4,16 +4,6 @@
   "lead": "Un recurs públic i gratuït per orientar persones amb malestar, soledat o incertesa, sense crear cap circuit nou ni llista d'espera.",
   "description": "Un recurs públic i gratuït per orientar persones amb malestar, soledat o incertesa, sense crear cap circuit nou ni llista d'espera.",
   "section": "entitats",
-  "actions": [
-    {
-      "text": "Parlem de com ho faríem al vostre servei",
-      "href": "#parlem"
-    },
-    {
-      "text": "Veure Camins d'Esperança",
-      "href": "https://xn--esperanaactiva-mjb.cat/"
-    }
-  ],
   "sections": [
     {
       "type": "flow",

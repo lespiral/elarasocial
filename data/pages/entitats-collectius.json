@@ -4,16 +4,6 @@
   "lead": "Si el vostre espai treballa pel bé comú, l'economia social i solidària o la cura del clima, podeu oferir un camí gratuït a qui hi passa.",
   "description": "Si el vostre espai treballa pel bé comú, l'economia social i solidària o la cura del clima, podeu oferir un camí gratuït a qui hi passa.",
   "section": "entitats",
-  "actions": [
-    {
-      "text": "Parlem de com ho faríem al vostre espai",
-      "href": "#parlem"
-    },
-    {
-      "text": "Veure Camins d'Esperança",
-      "href": "https://xn--esperanaactiva-mjb.cat/"
-    }
-  ],
   "sections": [
     {
       "type": "flow",

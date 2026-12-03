@@ -4,16 +4,6 @@
   "lead": "Rutes a peu que surten de la porta del centre i cursos en línia, tot gratuït. Per a mestres, educadors i famílies.",
   "description": "Rutes a peu que surten de la porta del centre i cursos en línia, tot gratuït. Per a mestres, educadors i famílies.",
   "section": "entitats",
-  "actions": [
-    {
-      "text": "Parlem de com ho faríem al vostre centre",
-      "href": "#parlem"
-    },
-    {
-      "text": "Veure Camins d'Esperança",
-      "href": "https://xn--esperanaactiva-mjb.cat/"
-    }
-  ],
   "sections": [
     {
       "type": "flow",

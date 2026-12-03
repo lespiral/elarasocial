@@ -4,16 +4,6 @@
   "lead": "Cursos en línia gratuïts i caminades que surten de la porta del vostre espai. Vosaltres només orienteu; cada persona ho fa al seu ritme.",
   "description": "Cursos en línia gratuïts i caminades que surten de la porta del vostre espai. Vosaltres només orienteu; cada persona ho fa al seu ritme.",
   "section": "entitats",
-  "actions": [
-    {
-      "text": "Veure el recurs per al vostre espai",
-      "href": "#portes"
-    },
-    {
-      "text": "Parlem de la vostra entitat",
-      "href": "entitats#demana-proposta"
-    }
-  ],
   "sections": [
     {
       "type": "doors",
@@ -94,12 +84,6 @@
       "title": "Parlem de com ho faríem al vostre espai",
       "paragraphs": [
         "Us responem. La primera conversa és sense compromís."
-      ],
-      "buttons": [
-        {
-          "text": "Parlem de la vostra entitat",
-          "href": "entitats#demana-proposta"
-        }
       ]
     }
   ]
