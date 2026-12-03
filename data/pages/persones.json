@@ -226,9 +226,16 @@
             ]
           ],
           "button": {
-            "text": "Reserva una sessió",
-            "href": "acompanyament-individual#inscripcio"
-          }
+            "text": "Conèixer l’acompanyament individual",
+            "href": "acompanyament-individual"
+          },
+          "links": [
+            {
+              "text": "Reserva una sessió",
+              "href": "acompanyament-individual#inscripcio",
+              "style": "btn--soft"
+            }
+          ]
         }
       ],
       "mod": "cardscream"
