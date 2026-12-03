@@ -95,11 +95,12 @@
           "href": "https://espiral-elara-social.thinkific.com/products/courses/Quan-la-vida-et-desborda-ansietat-malestar-emocional-7-passes-cap-esperanca-activa",
           "button": "Accedeix a \"Quan la vida et desborda\""
         }
-      ]
+      ],
+      "band": "cream"
     },
     {
       "type": "text",
-      "band": "white",
+      "band": "salvia",
       "html": true,
       "title": "Què t’emportaràs en cada curs?",
       "list": [
@@ -114,7 +115,7 @@
     },
     {
       "type": "text",
-      "band": "soft",
+      "band": "sol",
       "html": true,
       "title": "El recorregut en 7 passes",
       "infografia": "7-passes",
@@ -140,11 +141,12 @@
         "Inspiració com a pont entre el dolor reconegut i el moviment d’esperança.",
         "<strong>Escolta profunda d’allò essencial:</strong> l’anhel i el paper que vols encarnar.",
         "<strong>Acció possible:</strong> definir un pas concret que sembri direcció, no exigència."
-      ]
+      ],
+      "band": "white"
     },
     {
       "type": "text",
-      "band": "white",
+      "band": "cream",
       "id": "esperanca-activa",
       "title": "L’Esperança Activa és una esperança que toca de peus a terra",
       "paragraphs": [
@@ -190,7 +192,8 @@
           "I si em preocupa \"desbordar-me\" emocionalment durant el curs?",
           "<p>És una preocupació habitual. El cicle està plantejat com un espai segur i respectuós, on tu marques el ritme: pots parar, respirar o deixar-ho si ho necessites.</p><p>Si estàs en un moment especialment sensible, ens ho pots comentar abans i ho valorem plegats per assegurar que sigui l’entorn adequat per a tu.</p>"
         ]
-      ]
+      ],
+      "band": "white"
     }
   ]
 }

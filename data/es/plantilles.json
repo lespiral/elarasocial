@@ -1357,5 +1357,35 @@
       "Una casa blava amb teulada verda, envoltada d'una el·lipse de punts verds i amb dues persones blaves als costats, sota el sol.",
       "Una casa azul con tejado verde, rodeada de una elipse de puntos verdes y con dos personas azules a los lados, bajo el sol."
     ]
+  ],
+  "escenes/arc-e-cami.html": [
+    [
+      "Un camí amb cartell indicador",
+      "Un camino con cartel indicador"
+    ],
+    [
+      "Dibuix sense cares d'un camí de punts grocs que puja cap al sol, amb un pal i dos cartells en forma de fletxa i una persona que hi camina.",
+      "Dibujo sin caras de un camino de puntos amarillos que sube hacia el sol, con un poste y dos carteles en forma de flecha y una persona que camina por él."
+    ]
+  ],
+  "escenes/arc-e-contacte.html": [
+    [
+      "Dos globus de conversa",
+      "Dos globos de conversación"
+    ],
+    [
+      "Dibuix de dos globus de conversa amb tres punts cadascun, un de blau i un de verd, sota el sol.",
+      "Dibujo de dos globos de conversación con tres puntos cada uno, uno azul y uno verde, bajo el sol."
+    ]
+  ],
+  "escenes/arc-e-articles.html": [
+    [
+      "Un llibre obert amb una planta",
+      "Un libro abierto con una planta"
+    ],
+    [
+      "Dibuix d'un llibre obert amb quatre línies de text a les pàgines i una planta petita que en creix, sota el sol.",
+      "Dibujo de un libro abierto con cuatro líneas de texto en las páginas y una planta pequeña que crece de él, bajo el sol."
+    ]
   ]
 }

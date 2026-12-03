@@ -48,12 +48,13 @@
       ],
       "after": [
         "Lo pensamos para que sume: más bienestar y mejor clima humano, y también una manera de trabajar más sostenible (priorizar, decidir, mantener el ritmo)."
-      ]
+      ],
+      "band": "cream"
     },
     {
       "type": "text",
       "html": true,
-      "band": "soft",
+      "band": "salvia",
       "title": "Exploraremos…",
       "list": [
         "<strong>Qué es el burnout:</strong> agotamiento, desconexión y sensación de no llegar, y por qué descansar un fin de semana ya no es suficiente.",
@@ -78,7 +79,8 @@
         "Descanso de autocompasión tierna, la práctica central del programa",
         "<strong>Ensayo de límites:</strong> frases cortas, claras y respetuosas, en juego de rol",
         "Tu plan mínimo para después del programa: 2 minutos al día y una revisión semanal"
-      ]
+      ],
+      "band": "sol"
     },
     {
       "type": "text",
@@ -129,7 +131,8 @@
           "¿Qué nos llevamos al final?",
           "<p>Un kit personal: protocolos breves para momentos de presión, frases creíbles de autocompasión y un plan de mantenimiento.</p><p>Y, si es para equipos, un lenguaje compartido y prácticas comunes que ayudan a prevenir el desgaste colectivo (ritmos, límites y cuidado sostenible).</p>"
         ]
-      ]
+      ],
+      "band": "cream"
     },
     {
       "type": "cta",
@@ -152,7 +155,9 @@
       "after": [
         "WhatsApp: 672 86 32 02 · Correo: esperanza@elarasocial.com",
         "Si nos cuentas quién eres, de dónde eres y qué buscas, podremos responderte antes. Te respondemos en pocos días."
-      ]
+      ],
+      "band": "final",
+      "mod": "titolblanc"
     }
   ]
 }

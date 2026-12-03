@@ -47,12 +47,13 @@
       ],
       "after": [
         "Ho pensem perquè sumi: més benestar i millor clima humà, i també una manera de treballar més sostenible (prioritzar, decidir, mantenir el ritme)."
-      ]
+      ],
+      "band": "cream"
     },
     {
       "type": "text",
       "html": true,
-      "band": "soft",
+      "band": "salvia",
       "title": "Explorarem…",
       "list": [
         "<strong>Què és el burnout:</strong> esgotament, desconnexió i sensació de no arribar, i per què descansar un cap de setmana ja no n’hi ha prou.",
@@ -77,7 +78,8 @@
         "Descans d’autocompassió tendra, la pràctica central del programa",
         "<strong>Assaig de límits:</strong> frases curtes, clares i respectuoses, en joc de rol",
         "El teu pla mínim per a després del programa: 2 minuts al dia i una revisió setmanal"
-      ]
+      ],
+      "band": "sol"
     },
     {
       "type": "text",
@@ -128,7 +130,8 @@
           "Què ens emportem al final?",
           "<p>Un kit personal: protocols breus per moments de pressió, frases creïbles d’autocompassió, i un pla de manteniment.</p><p>I, si és per equips, un llenguatge compartit i pràctiques comunes que ajuden a prevenir desgast col·lectiu (ritmes, límits, i cura sostenible).</p>"
         ]
-      ]
+      ],
+      "band": "cream"
     },
     {
       "type": "cta",
@@ -151,7 +154,9 @@
       "after": [
         "WhatsApp: 672 86 32 02 · Correu: esperanza@elarasocial.com",
         "Si ens expliques qui ets, d’on ets i què busques, et podem respondre abans. Et responem en pocs dies."
-      ]
+      ],
+      "band": "final",
+      "mod": "titolblanc"
     }
   ]
 }

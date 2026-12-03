@@ -79,11 +79,12 @@
           "href": "https://espiral-elara-social.thinkific.com/products/courses/Quan-la-vida-et-desborda-ansietat-malestar-emocional-7-passes-cap-esperanca-activa",
           "button": "Ver el recorrido base"
         }
-      ]
+      ],
+      "band": "cream"
     },
     {
       "type": "text",
-      "band": "white",
+      "band": "salvia",
       "title": "El mismo recorrido, pero vinculado a vuestra realidad",
       "paragraphs": [
         "No se trata simplemente de poner vuestro logotipo en un curso ya creado.",
@@ -106,7 +107,7 @@
     },
     {
       "type": "text",
-      "band": "soft",
+      "band": "sol",
       "html": true,
       "title": "Cómo sería la experiencia",
       "infografia": "7-passes",
@@ -177,11 +178,12 @@
           "title": "Personas potencialmente interesadas en vuestros servicios o actividades",
           "text": "Ofreciendo primero una experiencia útil por sí misma y, después, posibilidades concretas para seguir vinculadas."
         }
-      ]
+      ],
+      "band": "cream"
     },
     {
       "type": "text",
-      "band": "white",
+      "band": "salvia",
       "id": "esperanza-activa",
       "title": "La Esperanza Activa es una esperanza con los pies en la tierra",
       "paragraphs": [
@@ -223,18 +225,20 @@
           "¿Y si me preocupa \"desbordarme\" emocionalmente durante el curso?",
           "<p>Es una preocupación habitual. El ciclo está planteado como un espacio seguro y respetuoso, donde tú marcas el ritmo: puedes parar, respirar o dejarlo si lo necesitas.</p><p>Si estás en un momento especialmente sensible, nos lo puedes comentar antes y lo valoramos juntos para asegurar que sea el entorno adecuado para ti.</p>"
         ]
-      ]
+      ],
+      "band": "white"
     },
     {
       "type": "cta",
-      "band": "soft",
+      "band": "final",
       "kicker": "Una experiencia que podemos adaptar a la realidad de tu organización",
       "buttons": [
         {
           "text": "Contacto",
           "href": "contacto"
         }
-      ]
+      ],
+      "mod": "titolblanc"
     }
   ]
 }

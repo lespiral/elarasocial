@@ -65,7 +65,7 @@
     },
     {
       "type": "cards",
-      "band": "white",
+      "band": "cream",
       "id": "durada-sortides",
       "align": "left",
       "items": [
@@ -91,11 +91,12 @@
       "title": "L’espiral: quatre moviments",
       "infografia": "espiral",
       "variant": "tqr",
-      "id": "que-temportaras"
+      "id": "que-temportaras",
+      "band": "salvia"
     },
     {
       "type": "cards",
-      "band": "white",
+      "band": "sol",
       "title": "Practicarem…",
       "items": [
         {
@@ -133,7 +134,7 @@
     },
     {
       "type": "cards",
-      "band": "soft",
+      "band": "white",
       "title": "Aquí marques tu el ritme",
       "tone": "strip",
       "items": [
@@ -181,7 +182,8 @@
           "Què vol dir \"esperança activa\"?",
           "<p>És una manera de mirar de cara el que ens preocupa i triar un pas possible, amb altres.</p>"
         ]
-      ]
+      ],
+      "band": "cream"
     },
     {
       "type": "cta",
@@ -220,7 +222,9 @@
             }
           ]
         }
-      ]
+      ],
+      "band": "final",
+      "mod": "titolblanc"
     }
   ]
 }

@@ -55,7 +55,8 @@
       "paragraphs": [
         "Mensual (1 sessió al mes): 15 € preu reduït / 22,50 € preu estàndard / 30 € preu sostenidor, cada mes.",
         "Quinzenal (2 sessions al mes): 30 € preu reduït / 45 € preu estàndard / 60 € preu sostenidor, cada mes."
-      ]
+      ],
+      "band": "cream"
     },
     {
       "type": "text",
@@ -65,11 +66,12 @@
       "variant": "grup",
       "paragraphs": [
         "En lloc de seguir un temari rígid, fem servir El Treball que Reconnecta com a brúixola. Cada trobada parteix del que batega al grup, o d’una proposta guiada, i va acollint el malestar del dia a dia o aprofundint en una etapa de l’espiral. Sessió a sessió, anem teixint un camí compartit. L’objectiu no és arribar al final, sinó que, trobada rere trobada, puguis recuperar força i una mirada àmplia per sostenir el teu dia a dia."
-      ]
+      ],
+      "band": "salvia"
     },
     {
       "type": "cards",
-      "band": "white",
+      "band": "sol",
       "title": "Practicarem…",
       "items": [
         {
@@ -107,7 +109,7 @@
     },
     {
       "type": "cards",
-      "band": "soft",
+      "band": "white",
       "title": "Aquí marques tu el ritme",
       "tone": "strip",
       "items": [
@@ -159,7 +161,8 @@
           "Per què tres preus? (Reduït / Estàndard / Sostenidor)",
           "<p>A Elara Social treballem amb un sistema de contribució conscient perquè l’accés al grup no depengui només de la situació econòmica de cada persona. El preu reduït facilita que hi pugui participar qui ara mateix té menys marge. El preu estàndard cobreix el cost real de l’activitat (temps de preparació, facilitació, materials i espai). I el preu sostenidor ajuda a mantenir el projecte viu i a compensar places reduïdes.</p><p>Quan el preu sostenidor genera excedents, els destinem a projectes i iniciatives alineades amb el nostre propòsit, missió i valors, reforçant el treball comunitari i l’impacte social del projecte.</p>"
         ]
-      ]
+      ],
+      "band": "cream"
     },
     {
       "type": "cta",
@@ -181,7 +184,9 @@
       ],
       "after": [
         "WhatsApp: 672 86 32 02 · Correu: esperanza@elarasocial.com"
-      ]
+      ],
+      "band": "final",
+      "mod": "titolblanc"
     }
   ]
 }

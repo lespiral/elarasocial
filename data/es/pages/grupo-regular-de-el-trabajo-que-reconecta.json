@@ -42,7 +42,8 @@
       "paragraphs": [
         "Mensual (1 sesión al mes): 15 € precio reducido / 22,50 € precio estándar / 30 € precio sostenedor, cada mes.",
         "Quincenal (2 sesiones al mes): 30 € precio reducido / 45 € precio estándar / 60 € precio sostenedor, cada mes."
-      ]
+      ],
+      "band": "cream"
     },
     {
       "type": "text",
@@ -52,11 +53,12 @@
       "variant": "grup",
       "paragraphs": [
         "En lugar de seguir un temario rígido, usamos El Trabajo que Reconecta como brújula. Cada encuentro parte de lo que late en el grupo, o de una propuesta guiada, y va acogiendo el malestar del día a día o profundizando en una etapa de la espiral. Sesión a sesión, vamos tejiendo un camino compartido. El objetivo no es llegar al final, sino que, encuentro tras encuentro, puedas recuperar fuerza y una mirada amplia para sostener tu día a día."
-      ]
+      ],
+      "band": "salvia"
     },
     {
       "type": "cards",
-      "band": "white",
+      "band": "sol",
       "title": "Practicaremos…",
       "items": [
         {
@@ -94,7 +96,7 @@
     },
     {
       "type": "cards",
-      "band": "soft",
+      "band": "white",
       "title": "Aquí marcas tú el ritmo",
       "tone": "strip",
       "items": [
@@ -146,7 +148,8 @@
           "¿Por qué tres precios? (Reducido / Estándar / Sostenedor)",
           "<p>En Elara Social trabajamos con un sistema de contribución consciente para que el acceso no dependa solo de la situación económica de cada persona. El precio reducido facilita que pueda participar quien ahora mismo tiene menos margen. El precio estándar cubre el coste real de la actividad (tiempo de preparación, facilitación, materiales y espacio). Y el precio sostenedor ayuda a mantener vivo el proyecto y a compensar las plazas reducidas.</p><p>Cuando el precio sostenedor genera excedentes, los destinamos a proyectos e iniciativas alineadas con nuestro propósito, misión y valores, reforzando el trabajo comunitario y el impacto social del proyecto.</p>"
         ]
-      ]
+      ],
+      "band": "cream"
     },
     {
       "type": "cta",
@@ -168,7 +171,9 @@
       ],
       "after": [
         "WhatsApp: 672 86 32 02 · Correo: esperanza@elarasocial.com"
-      ]
+      ],
+      "band": "final",
+      "mod": "titolblanc"
     }
   ]
 }

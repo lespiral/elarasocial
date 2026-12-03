@@ -45,7 +45,7 @@
     },
     {
       "type": "cards",
-      "band": "white",
+      "band": "cream",
       "id": "durada-sortides",
       "align": "left",
       "items": [
@@ -71,11 +71,12 @@
       "title": "La espiral: cuatro movimientos",
       "infografia": "espiral",
       "variant": "tqr",
-      "id": "que-te-llevaras"
+      "id": "que-te-llevaras",
+      "band": "salvia"
     },
     {
       "type": "cards",
-      "band": "white",
+      "band": "sol",
       "title": "Practicaremos…",
       "items": [
         {
@@ -113,7 +114,7 @@
     },
     {
       "type": "cards",
-      "band": "soft",
+      "band": "white",
       "title": "Aquí marcas tú el ritmo",
       "tone": "strip",
       "items": [
@@ -161,7 +162,8 @@
           "¿Qué quiere decir \"esperanza activa\"?",
           "<p>Es una manera de mirar de frente lo que nos preocupa y elegir un paso posible, con otras personas.</p>"
         ]
-      ]
+      ],
+      "band": "cream"
     },
     {
       "type": "cta",
@@ -200,7 +202,9 @@
             }
           ]
         }
-      ]
+      ],
+      "band": "final",
+      "mod": "titolblanc"
     }
   ]
 }

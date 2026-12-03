@@ -5,8 +5,9 @@
   "sections": [
     {
       "type": "articles",
-      "band": "white",
+      "band": "cream",
       "id": "llista"
     }
-  ]
+  ],
+  "arc": "e-articles"
 }

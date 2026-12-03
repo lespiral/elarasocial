@@ -57,7 +57,8 @@
         "Hores convingudes.",
         "Sessions d’1 hora: 60 € preu reduït / 70 € preu estàndard / 80 € preu sostenidor.",
         "Sessions d’1,5 hores: 90 € preu reduït / 110 € preu estàndard / 120 € preu sostenidor."
-      ]
+      ],
+      "band": "cream"
     },
     {
       "type": "text",
@@ -70,12 +71,13 @@
         "<strong>Transformació del malestar en acció amb sentit:</strong> passos concrets alineats amb els teus valors, sense autoexigència destructiva.",
         "<strong>Un pla de compromís i autocura sostenible:</strong> implicar-te amb el món (o amb la teva vida) sense cremar-te.",
         "<strong>Un espai segur i confidencial:</strong> escolta profunda, ritme respectuós i acompanyament honest."
-      ]
+      ],
+      "band": "salvia"
     },
     {
       "type": "text",
       "html": true,
-      "band": "soft",
+      "band": "sol",
       "title": "En què treballarem (adaptat a tu)",
       "list": [
         "<strong>Integrar les pràctiques d’El Treball que Reconnecta a la vida quotidiana:</strong> portar-les més enllà de la reflexió teòrica perquè es converteixin en eines vives que enforteixen la teva resiliència i el teu sentit de propòsit.",
@@ -95,11 +97,12 @@
         "<strong>Veure amb nous ulls:</strong> identitat, interdependència, mirada sistèmica i ampliació de perspectiva.",
         "<strong>Passar a l’acció:</strong> decidir un pas possible i realista, i sostenir-lo en el temps.",
         "<strong>Integració entre sessions:</strong> micropràctiques, preguntes guia, i una línia d’acció concreta per setmana/quinzena."
-      ]
+      ],
+      "band": "white"
     },
     {
       "type": "text",
-      "band": "white",
+      "band": "cream",
       "id": "per-que",
       "kicker": "per recuperar la capacitat de sostenir la realitat sense trencar-se",
       "paragraphs": [
@@ -151,7 +154,8 @@
           "Per què tres preus? (Reduït / Estàndard / Sostenidor)",
           "<p>A Elara Social treballem amb un sistema de contribució conscient perquè l’accés als nostres serveis no depengui només de la situació econòmica de cada persona. El preu reduït facilita que hi pugui participar qui ara mateix té menys marge. El preu estàndard cobreix el cost real de l’activitat (temps de preparació, facilitació, materials i espai). I el preu sostenidor ajuda a mantenir el projecte viu i a compensar places reduïdes.</p><p>Quan el preu sostenidor genera excedents, els destinem a projectes i iniciatives alineades amb el nostre propòsit, missió i valors, reforçant el treball comunitari i l’impacte social del projecte.</p>"
         ]
-      ]
+      ],
+      "band": "salvia"
     },
     {
       "type": "form",
@@ -163,7 +167,8 @@
           "form": "1FAIpQLScmfRMOdzIL2oKJIX7zlVIVgy0KnYNj1b8Nc0J2iUIn9EaTcg",
           "height": 8076
         }
-      ]
+      ],
+      "band": "cream"
     }
   ]
 }

@@ -34,16 +34,28 @@
     {
       "type": "infografia",
       "name": "camins-com-funciona",
-      "band": "soft",
+      "band": "salvia",
       "id": "com-funciona",
       "title": "Com funciona",
       "intro": "Del que et preocupa, a un pas en comunitat. Toca cada etapa per saber-ne més.",
       "camins": {
         "aria": "Una persona seu en un banc davant d'un edifici comunitari, mira el mòbil i es posa uns auriculars. S'aixeca, fa una ruta circular pel parc i torna al banc, on cinc persones han sortit de l'edifici i la reben amb un gest suau d'acollida.",
         "steps": [
-          {"label": "Gratuït · En línia · Pràctica guiada", "title": "Comences on ets", "text": "Tries el curs que s'ajusta al moment que vius (n'hi ha quatre). A cada pas fas una pràctica guiada i completes una frase. És gratuït i en línia."},
-          {"label": "Reflexió · Al teu ritme", "title": "Camines i hi dones voltes", "text": "Si et ve de gust, fas una ruta a peu a prop de casa i reflexiones sobre el que has sentit. És opcional, cadascú al seu ritme."},
-          {"label": "Esperança Activa · Acció col·lectiva", "title": "Un pas concret", "text": "L'Esperança Activa és mirar de cara el que ens preocupa i triar, en companyia, un pas possible."}
+          {
+            "label": "Gratuït · En línia · Pràctica guiada",
+            "title": "Comences on ets",
+            "text": "Tries el curs que s'ajusta al moment que vius (n'hi ha quatre). A cada pas fas una pràctica guiada i completes una frase. És gratuït i en línia."
+          },
+          {
+            "label": "Reflexió · Al teu ritme",
+            "title": "Camines i hi dones voltes",
+            "text": "Si et ve de gust, fas una ruta a peu a prop de casa i reflexiones sobre el que has sentit. És opcional, cadascú al seu ritme."
+          },
+          {
+            "label": "Esperança Activa · Acció col·lectiva",
+            "title": "Un pas concret",
+            "text": "L'Esperança Activa és mirar de cara el que ens preocupa i triar, en companyia, un pas possible."
+          }
         ],
         "note": "Camins comença amb tu, a l'espai on siguis, i es va obrint a la comunitat. Aquest és el recorregut dels cursos, no una promesa de resultat.",
         "replay": "Torna a veure-ho"
@@ -52,13 +64,16 @@
     {
       "type": "cards",
       "tone": "compact",
-      "band": "white",
+      "band": "cream",
       "id": "cursos",
       "title": "Quatre cursos, segons el moment que vius",
       "notice": {
         "title": "Els cursos s'obriran aviat.",
         "text": "Escriu-nos i t'avisarem quan s'obrin.",
-        "button": {"text": "Avisa'm quan s'obrin", "href": "mailto:esperanza@elarasocial.com?subject=Avisa'm%20quan%20s'obrin%20els%20cursos%20de%20Camins"}
+        "button": {
+          "text": "Avisa'm quan s'obrin",
+          "href": "mailto:esperanza@elarasocial.com?subject=Avisa'm%20quan%20s'obrin%20els%20cursos%20de%20Camins"
+        }
       },
       "items": [
         {
@@ -86,7 +101,7 @@
     {
       "type": "cards",
       "tone": "accent",
-      "band": "soft",
+      "band": "sol",
       "id": "altra-web",
       "title": "Els cursos i les rutes són a la web de Camins d'Esperança",
       "before": [
@@ -134,11 +149,12 @@
           "És teràpia?",
           "No. És un curs vivencial de pràctiques i reflexió, i no substitueix la psicoteràpia ni un tractament mèdic o psicològic. Elara Social és la branca comunitària de L'Espiral: si en algun moment ho necessites, els psicòlegs i terapeutes de L'Espiral et poden acompanyar. Escriu-nos a <a href=\"mailto:lespiral@lespiral.cat\">lespiral@lespiral.cat</a>."
         ]
-      ]
+      ],
+      "band": "white"
     },
     {
       "type": "feature",
-      "band": "slim",
+      "band": "final",
       "id": "entitats",
       "variant": "sun",
       "title": "Ets una entitat, un centre o un ajuntament?",
@@ -150,7 +166,9 @@
           "text": "Per a entitats",
           "href": "entitats/camins"
         }
-      ]
+      ],
+      "mod": "titolblanc band--filera"
     }
-  ]
+  ],
+  "arc": "e-cami"
 }

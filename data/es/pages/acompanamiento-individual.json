@@ -44,7 +44,8 @@
         "Horas convenidas.",
         "Sesiones de 1 hora: 60 € precio reducido / 70 € precio estándar / 80 € precio sostenedor.",
         "Sesiones de 1,5 horas: 90 € precio reducido / 110 € precio estándar / 120 € precio sostenedor."
-      ]
+      ],
+      "band": "cream"
     },
     {
       "type": "text",
@@ -57,12 +58,13 @@
         "<strong>Transformación del malestar en acción con sentido:</strong> pasos concretos alineados con tus valores, sin autoexigencia destructiva.",
         "<strong>Un plan de compromiso y autocuidado sostenible:</strong> implicarte con el mundo (o con tu vida) sin quemarte.",
         "<strong>Un espacio seguro y confidencial:</strong> escucha profunda, ritmo respetuoso y acompañamiento honesto."
-      ]
+      ],
+      "band": "salvia"
     },
     {
       "type": "text",
       "html": true,
-      "band": "soft",
+      "band": "sol",
       "title": "En qué trabajaremos (adaptado a ti)",
       "list": [
         "<strong>Integrar las prácticas de El Trabajo que Reconecta en la vida cotidiana:</strong> llevarlas más allá de la reflexión teórica para que se conviertan en herramientas vivas que fortalecen tu resiliencia y tu sentido de propósito.",
@@ -82,11 +84,12 @@
         "<strong>Ver con nuevos ojos:</strong> identidad, interdependencia, mirada sistémica y ampliación de perspectiva.",
         "<strong>Pasar a la acción:</strong> decidir un paso posible y realista, y sostenerlo en el tiempo.",
         "<strong>Integración entre sesiones:</strong> microprácticas, preguntas guía y una línea de acción concreta por semana/quincena."
-      ]
+      ],
+      "band": "white"
     },
     {
       "type": "text",
-      "band": "white",
+      "band": "cream",
       "id": "por-que",
       "kicker": "para recuperar la capacidad de sostener la realidad sin romperse",
       "paragraphs": [
@@ -138,7 +141,8 @@
           "¿Por qué tres precios? (Reducido / Estándar / Sostenedor)",
           "<p>En Elara Social trabajamos con un sistema de contribución consciente para que el acceso a nuestros servicios no dependa solo de la situación económica de cada persona. El precio reducido facilita que pueda participar quien ahora mismo tiene menos margen. El precio estándar cubre el coste real de la actividad (tiempo de preparación, facilitación, materiales y espacio). Y el precio sostenedor ayuda a mantener vivo el proyecto y a compensar las plazas reducidas.</p><p>Cuando el precio sostenedor genera excedentes, los destinamos a proyectos e iniciativas alineadas con nuestro propósito, misión y valores, reforzando el trabajo comunitario y el impacto social del proyecto.</p>"
         ]
-      ]
+      ],
+      "band": "salvia"
     },
     {
       "type": "form",
@@ -150,7 +154,8 @@
           "form": "1FAIpQLSc1T4EkW3Jt6dXAM-3XdGsBFy1JJvJuIjw0Gpz7JiG9XjBMSg",
           "height": 8076
         }
-      ]
+      ],
+      "band": "cream"
     }
   ]
 }
