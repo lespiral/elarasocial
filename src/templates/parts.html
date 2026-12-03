@@ -396,10 +396,10 @@
             {% if f.rows %}<dl class="fmt__rows">{% for k, v in f.rows %}<div><dt>{{ k }}</dt><dd>{{ v }}</dd></div>{% endfor %}</dl>{% endif %}
             {% if f.price_rows %}<div class="fmt__prices">
               {% if f.durations %}{% for o in f.price_rows %}{% set d = f.durations[loop.index0] %}<div class="dur"><a class="dur__l" href="{{ link_href(d.href, root) }}">{{ o.label }}</a>{{ tiers([{'values': o['values']}], s.tiers) }}</div>{% endfor %}
-              {% else %}{{ tiers(f.price_rows, s.tiers) }}{% endif %}
+              {% elif f.price_rows is defined and f.price_rows %}{{ tiers(f.price_rows, s.tiers) }}{% endif %}
               {% if f.price_note %}<p class="pcard__pnote">{{ f.price_note }}</p>{% endif %}
             </div>{% endif %}
-            {% if f.editions %}{{ edition_block(edicions, root, f.editions_page, f.editions_value, s.tiers) }}{% endif %}
+            {% if f.editions %}{{ edition_block(edicions, root, f.editions_page, f.editions_value, s.get("tiers")) }}{% endif %}
             {% if f.button %}<p class="fmt__go">{{ button(f.button, root, 'btn--primary') }}</p>{% endif %}
             {% for l in f.links or [] %}<p class="fmt__go">{{ button(l, root, 'btn--outline') }}</p>{% endfor %}
           </div>
@@ -424,7 +424,7 @@
             {% if pars|length > 1 %}<div class="prose__box">{% for p in pars[1:] %}<p>{{ p }}</p>{% endfor %}</div>{% endif %}
           </div>
           {{ note({'style': 'info', 'id': 'dades-' ~ it.key, 'title': it.title, 'rows': it.rows}) }}
-          {{ edition_block(edicions|selectattr('format', 'equalto', it.key)|list, root, none, it.value, s.tiers) }}
+          {{ edition_block(edicions|selectattr('format', 'equalto', it.key)|list, root, none, it.value, s.get("tiers")) }}
           {% if it.buttons %}<p class="block__actions">{% for b in it.buttons %}{{ button(b, root, 'btn--primary' if loop.first else 'btn--outline') }}{% endfor %}</p>{% endif %}
         </div>
         {% endfor %}

@@ -40,8 +40,8 @@
       "id": "datos",
       "title": "1 sesión de 2 horas al mes o 2 sesiones de 2 horas al mes (mensual o quincenal)",
       "paragraphs": [
-        "Mensual (1 sesión al mes): 15 € precio reducido / 22,50 € precio estándar / 30 € precio sostenedor, cada mes.",
-        "Quincenal (2 sesiones al mes): 30 € precio reducido / 45 € precio estándar / 60 € precio sostenedor, cada mes."
+        "Mensual (1 sesión al mes): 22,50 € al mes.",
+        "Quincenal (2 sesiones al mes): 45 € al mes."
       ],
       "band": "cream"
     },
@@ -143,10 +143,6 @@
         [
           "¿Qué quiere decir \"esperanza activa\"?",
           "<p>Es una manera de mirar de frente lo que nos preocupa y elegir un paso posible, con otras personas.</p>"
-        ],
-        [
-          "¿Por qué tres precios? (Reducido / Estándar / Sostenedor)",
-          "<p>En Elara Social trabajamos con un sistema de contribución consciente para que el acceso no dependa solo de la situación económica de cada persona. El precio reducido facilita que pueda participar quien ahora mismo tiene menos margen. El precio estándar cubre el coste real de la actividad (tiempo de preparación, facilitación, materiales y espacio). Y el precio sostenedor ayuda a mantener vivo el proyecto y a compensar las plazas reducidas.</p><p>Cuando el precio sostenedor genera excedentes, los destinamos a proyectos e iniciativas alineadas con nuestro propósito, misión y valores, reforzando el trabajo comunitario y el impacto social del proyecto.</p>"
         ]
       ],
       "band": "cream"

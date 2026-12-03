@@ -12,17 +12,13 @@
       {
         "label": "Mensual (1 sessió al mes)",
         "values": [
-          15,
-          22.5,
-          30
+          22.5
         ]
       },
       {
         "label": "Quinzenal (2 sessions al mes)",
         "values": [
-          30,
-          45,
-          60
+          45
         ]
       }
     ]
@@ -53,8 +49,8 @@
       "id": "dades",
       "title": "1 sessió de 2 hores al mes o 2 sessions de 2 hores al mes (mensual o quinzenal)",
       "paragraphs": [
-        "Mensual (1 sessió al mes): 15 € preu reduït / 22,50 € preu estàndard / 30 € preu sostenidor, cada mes.",
-        "Quinzenal (2 sessions al mes): 30 € preu reduït / 45 € preu estàndard / 60 € preu sostenidor, cada mes."
+        "Mensual (1 sessió al mes): 22,50 € al mes.",
+        "Quinzenal (2 sessions al mes): 45 € al mes."
       ],
       "band": "cream"
     },
@@ -156,10 +152,6 @@
         [
           "Què vol dir \"esperança activa\"?",
           "<p>És una manera de mirar de cara el que ens preocupa i triar un pas possible, amb altres.</p>"
-        ],
-        [
-          "Per què tres preus? (Reduït / Estàndard / Sostenidor)",
-          "<p>A Elara Social treballem amb un sistema de contribució conscient perquè l’accés al grup no depengui només de la situació econòmica de cada persona. El preu reduït facilita que hi pugui participar qui ara mateix té menys marge. El preu estàndard cobreix el cost real de l’activitat (temps de preparació, facilitació, materials i espai). I el preu sostenidor ajuda a mantenir el projecte viu i a compensar places reduïdes.</p><p>Quan el preu sostenidor genera excedents, els destinem a projectes i iniciatives alineades amb el nostre propòsit, missió i valors, reforçant el treball comunitari i l’impacte social del projecte.</p>"
         ]
       ],
       "band": "cream"

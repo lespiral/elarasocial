@@ -124,12 +124,6 @@
       "band": "white",
       "id": "propuestas",
       "title": "Propuestas",
-      "intro": "Las propuestas de pago tienen tres precios: uno reducido, uno estándar y uno sostenedor. El estándar cubre preparación, facilitación, materiales y espacio; el sostenedor ayuda a financiar las plazas reducidas.",
-      "tiers": [
-        "Reducido",
-        "Estándar",
-        "Sostenedor"
-      ],
       "items": [
         {
           "id": "propuesta-camins",
@@ -204,7 +198,7 @@
             ]
           ],
           "button": {
-            "text": "Ver el grupo regular y los precios",
+            "text": "Ver el grupo regular",
             "href": "grupo-regular-de-el-trabajo-que-reconecta"
           }
         },
@@ -218,7 +212,6 @@
           "title": "Acompañamiento individual",
           "summary": "Hablamos de lo que te preocupa y encontramos, juntos, un paso posible.",
           "meta": "1 h o 1,5 h",
-          "range": "acompanyament-individual",
           "scene": "costat",
           "text": "Hablamos de lo que te preocupa, practicamos herramientas para cuidarte y encontramos juntos un paso posible.",
           "rows": [
@@ -231,7 +224,6 @@
               "En línea o presencial"
             ]
           ],
-          "prices": "acompanyament-individual",
           "button": {
             "text": "Reserva una sesión",
             "href": "acompanamiento-individual#inscripcion"
@@ -248,11 +240,11 @@
       "items": [
         {
           "title": "Elige la propuesta",
-          "text": "Mira la duración, el grupo y el precio. Si dudas, escríbenos."
+          "text": "Mira la duración y el grupo. Si dudas, escríbenos."
         },
         {
           "title": "Rellena el formulario",
-          "text": "Tres datos y el precio que elijas. No te comprometes a nada hasta que confirmemos."
+          "text": "Tres datos. No te comprometes a nada hasta que confirmemos."
         },
         {
           "title": "Te confirmamos",
@@ -268,10 +260,6 @@
         [
           "¿Es terapia?",
           "No. Son espacios vivenciales de práctica y reflexión, y no sustituyen la psicoterapia ni un tratamiento médico o psicológico. Elara Social es la rama comunitaria de L’Espiral: si en algún momento lo necesitas, los psicólogos y terapeutas de L’Espiral te pueden acompañar. Si ahora estás pasando un momento difícil, cuéntanoslo antes y lo valoramos juntos."
-        ],
-        [
-          "¿Qué precio debo elegir?",
-          "El que te resulte justo. El estándar cubre el coste de la propuesta y el sostenedor ayuda a financiar plazas reducidas."
         ],
         [
           "¿Hace falta experiencia previa?",

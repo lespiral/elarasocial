@@ -123,12 +123,6 @@
       "band": "white",
       "id": "propostes",
       "title": "Propostes",
-      "intro": "Les propostes de pagament tenen tres preus: un de reduït, un d’estàndard i un de sostenidor. L’estàndard cobreix preparació, facilitació, materials i espai; el sostenidor ajuda a finançar les places reduïdes.",
-      "tiers": [
-        "Reduït",
-        "Estàndard",
-        "Sostenidor"
-      ],
       "items": [
         {
           "id": "prop-camins",
@@ -204,7 +198,7 @@
             ]
           ],
           "button": {
-            "text": "Veure el grup regular i els preus",
+            "text": "Veure el grup regular",
             "href": "grup-regular-de-el-treball-que-reconnecta"
           },
           "scene": "llunes"
@@ -219,7 +213,6 @@
           "title": "Acompanyament individual",
           "summary": "Parlem del que et preocupa i trobem, plegats, un pas possible.",
           "meta": "1 h o 1,5 h",
-          "range": "acompanyament-individual",
           "scene": "costat",
           "text": "Parlem del que et preocupa, practiquem eines per cuidar-te i trobem plegats un pas possible.",
           "rows": [
@@ -232,7 +225,6 @@
               "En línia o presencial"
             ]
           ],
-          "prices": "acompanyament-individual",
           "button": {
             "text": "Reserva una sessió",
             "href": "acompanyament-individual#inscripcio"
@@ -249,11 +241,11 @@
       "items": [
         {
           "title": "Tria la proposta",
-          "text": "Mira la durada, el grup i el preu. Si dubtes, escriu-nos."
+          "text": "Mira la durada i el grup. Si dubtes, escriu-nos."
         },
         {
           "title": "Omple el formulari",
-          "text": "Tres dades i el preu que triïs. No et compromets a res fins que confirmem."
+          "text": "Tres dades. No et compromets a res fins que confirmem."
         },
         {
           "title": "Et confirmem",
@@ -269,10 +261,6 @@
         [
           "És teràpia?",
           "No. Són espais vivencials de pràctica i reflexió, i no substitueixen la psicoteràpia ni un tractament mèdic o psicològic. Elara Social és la branca comunitària de L'Espiral: si en algun moment ho necessites, els psicòlegs i terapeutes de L'Espiral et poden acompanyar. Si ara passes un moment difícil, explica-ho'ns abans i ho valorem junts."
-        ],
-        [
-          "Quin preu he de triar?",
-          "El que et sigui just. L'estàndard cobreix el cost de la proposta i el sostenidor ajuda a finançar places reduïdes."
         ],
         [
           "Cal experiència prèvia?",
