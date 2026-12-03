@@ -29,7 +29,7 @@ ICONS = json.loads((SRC / "icons.json").read_text(encoding="utf-8"))
 
 # Tipus de secció que saben pintar les plantilles (src/templates/parts.html, macro «section»)
 SECTION_TYPES = {"text", "cards", "list", "faq", "note", "infografia", "cta", "contact", "form", "reviews", "articles",
-                 "doors", "steps", "formats", "feature", "strip", "offers", "prices", "ribbon", "flow", "gains", "limits", "durades"}
+                 "doors", "steps", "formats", "feature", "strip", "offers", "prices", "ribbon", "flow", "gains", "limits", "durades", "arcs"}
 
 # Formulari de Google inserit a la pàgina (les respostes continuen arribant al compte que el va crear)
 FORM_URL = "https://docs.google.com/forms/d/e/{}/viewform"
@@ -66,7 +66,7 @@ def bold(v):
     if isinstance(v, tuple):
         return tuple(bold(x) for x in v)
     if isinstance(v, dict):
-        return {k: (bold(x) if k not in ("id", "href", "icon", "type", "form", "url", "name", "variant", "band") else x) for k, x in v.items()}
+        return {k: (bold(x) if k not in ("id", "href", "icon", "type", "form", "url", "name", "variant", "band", "src") else x) for k, x in v.items()}
     return v
 
 
@@ -241,7 +241,20 @@ def prepare_sections(sections, where, lang="ca"):
                 errors.append(f"{where}: no trobo la infografia {f.relative_to(ROOT)}")
         if s.get("scene") and not (SRC / "templates" / "infografies" / f"infografia-{s['scene']}.html").exists():
             errors.append(f"{where}: no trobo l'escena src/templates/infografies/infografia-{s['scene']}.html")
+        # C4 · Ranures d'imatge en arc: només es mostren si la imatge és a src/img/ (cap quadre buit mentre no hi sigui)
+        ranures = [a for a in ([s["side_arc"]] if s.get("side_arc") else []) + (s.get("images") or [])]
+        for k, a in enumerate(ranures):
+            for key in ("src", "alt", "w", "h"):
+                if not a.get(key):
+                    errors.append(f"{where}: la ranura d'imatge de «{s.get('title') or s['id']}» no porta «{key}»")
+            a["id"] = f"slot-{s['id']}-{k}"
+        if t == "arcs":
+            s["images"] = [a for a in s.get("images") or [] if a.get("src") and (SRC / "img" / a["src"]).exists()]
+        if s.get("side_arc") and not (SRC / "img" / s["side_arc"].get("src", "-")).exists():
+            s["side_arc"] = None
         for it in s.get("items", []) if t in ("cards", "list") else []:
+            if isinstance(it, dict) and it.get("band") and not (SRC / "templates" / "escenes" / f"band-{it['band']}.html").exists():
+                errors.append(f"{where}: no trobo l'escena de targeta src/templates/escenes/band-{it['band']}.html")
             if isinstance(it, dict) and "icon" not in it and card_icon(it.get("href"), lang):
                 it["icon"] = card_icon(it.get("href"), lang)
             if isinstance(it, dict) and it.get("photo") and not (SRC / "img" / it["photo"]).exists():
@@ -293,7 +306,7 @@ def prepare_sections(sections, where, lang="ca"):
             s["rows"] = note_rows(bold(s.get("paragraphs")))
         for k in list(s):
             if k not in ("rows",):
-                s[k] = bold(s[k]) if k not in ("id", "type", "band", "infografia", "variant", "name", "edifici", "lloc", "list_icon", "style", "align") else s[k]
+                s[k] = bold(s[k]) if k not in ("id", "type", "band", "infografia", "variant", "name", "edifici", "lloc", "list_icon", "style", "align", "mod", "layout", "images", "side_arc") else s[k]
     # Seccions que només es veuen amb una durada (pàgina d'El Treball que Reconnecta): la de la durada per defecte surt oberta
     dd = next((x.get("default") or "" for x in sections or [] if x.get("type") == "durades"), "")
     for x in sections or []:
@@ -395,10 +408,14 @@ for lang in LANGS:
     s, pgs, arts = raw[lang]
     home = s["home"]
     home["sections"] = prepare_sections(home.get("sections"), f"data/{LANGS[lang]['prefix']}site.json (home)", lang)
+    if home.get("arc") and not (SRC / "templates" / "escenes" / f"arc-{home['arc']}.html").exists():
+        errors.append(f"data/{LANGS[lang]['prefix']}site.json (home): no trobo l'escena d'arc src/templates/escenes/arc-{home['arc']}.html")
     pages = []
     for f, p in pgs:
         p["sections"] = prepare_sections(p.get("sections"), str(f.relative_to(ROOT)), lang)
         # "metafora": {"name": ..., "text": ...}: l'escena petita sota el títol (src/templates/infografies/infografia-metafora.html)
+        if p.get("arc") and not (SRC / "templates" / "escenes" / f"arc-{p['arc']}.html").exists():
+            errors.append(f"{f.relative_to(ROOT)}: no trobo l'escena d'arc src/templates/escenes/arc-{p['arc']}.html")
         if p.get("metafora") and p["metafora"].get("name") not in ESCENES:
             errors.append(f"{f.relative_to(ROOT)}: l'escena «{p['metafora'].get('name')}» de \"metafora\" no existeix (n'hi ha: {', '.join(sorted(ESCENES))})")
         pages.append(p)

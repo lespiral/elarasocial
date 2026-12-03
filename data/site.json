@@ -162,11 +162,12 @@
       {
         "type": "infografia",
         "id": "esperanca-activa",
-        "name": "esperanca-activa"
+        "name": "esperanca-activa",
+        "band": "salvia"
       },
       {
         "type": "steps",
-        "band": "soft",
+        "band": "white",
         "id": "que-es",
         "kicker": "què fem exactament",
         "title": "Som el pont entre el malestar individual i l'acció col·lectiva.",
@@ -202,7 +203,7 @@
       },
       {
         "type": "formats",
-        "band": "white",
+        "band": "sol",
         "id": "formats",
         "title": "Com són les propostes?",
         "intro": "Tens diferents formats, segons el que necessitis: un minicurs, un taller o un acompanyament. Aquí veuràs què passa a cada un.",
@@ -271,6 +272,34 @@
         "chips": [
           "No és teràpia",
           "No cal experiència prèvia"
+        ],
+        "mod": "warm"
+      },
+      {
+        "type": "arcs",
+        "id": "arcs-ambient",
+        "band": "cream",
+        "layout": "three",
+        "images": [
+          {
+            "src": "ambient-mans-tassa.webp",
+            "alt": "Mans que sostenen una tassa de te davant d'una finestra",
+            "w": 190,
+            "h": 210
+          },
+          {
+            "src": "ambient-passeig.webp",
+            "alt": "Camí d'un parc de ciutat entre arbres",
+            "w": 230,
+            "h": 290,
+            "dots": true
+          },
+          {
+            "src": "ambient-jardi.webp",
+            "alt": "Jardí o camí de camp, en verds apagats",
+            "w": 190,
+            "h": 240
+          }
         ]
       },
       {
@@ -367,7 +396,7 @@
       },
       {
         "type": "cta",
-        "band": "white",
+        "band": "final",
         "id": "cta-final",
         "kicker": "Explica'ns què necessites",
         "paragraphs": [
@@ -386,7 +415,8 @@
           }
         ]
       }
-    ]
+    ],
+    "arc": "hero"
   },
   "reviews": {
     "title": "Excel·lent",
@@ -441,7 +471,11 @@
       "book": "Reserva la meva plaça",
       "sessions": "{n} sessions de {d}",
       "sessions_one": "{n} sessió de {d}",
-      "formats": {"taller": "Taller · 2 h", "cicle": "Cicle · 4 × 2 h", "cap-de-setmana": "Cap de setmana · 2 × 6 h"}
+      "formats": {
+        "taller": "Taller · 2 h",
+        "cicle": "Cicle · 4 × 2 h",
+        "cap-de-setmana": "Cap de setmana · 2 × 6 h"
+      }
     }
   }
 }

@@ -1157,5 +1157,85 @@
       "\"Passar a l’acció vol dir sortir al món acompanyats. La comunitat és la xarxa que ens sosté: un suport mutu que ens ajuda a fer el pas sense sentir-nos sols.\"",
       "\"Pasar a la acción quiere decir salir al mundo acompañados. La comunidad es la red que nos sostiene: un apoyo mutuo que nos ayuda a dar el paso sin sentirnos solos.\""
     ]
+  ],
+  "escenes/arc-entitats.html": [
+    [
+      "Quatre edificis sota el sol",
+      "Cuatro edificios bajo el sol"
+    ],
+    [
+      "Un centre de salut, una escola, una cooperativa i un ajuntament, dibuixats sobre turons verds sota el sol.",
+      "Un centro de salud, una escuela, una cooperativa y un ayuntamiento, dibujados sobre colinas verdes bajo el sol."
+    ]
+  ],
+  "escenes/arc-hero.html": [
+    [
+      "Blocs de pisos i un cercle de persones",
+      "Bloques de pisos y un círculo de personas"
+    ],
+    [
+      "Dibuix sense cares d'uns blocs de pisos, uns arbres i sis persones assegudes en cercle a la gespa, sota el sol i unides per un fil de punts.",
+      "Dibujo sin caras de unos bloques de pisos, unos árboles y seis personas sentadas en círculo sobre el césped, bajo el sol y unidas por un hilo de puntos."
+    ]
+  ],
+  "escenes/arc-persones.html": [
+    [
+      "Núvol de pluja i camí cap al sol",
+      "Nube de lluvia y camino hacia el sol"
+    ],
+    [
+      "Una persona camina per un camí de punts grocs que surt de sota un núvol de pluja i va cap al sol.",
+      "Una persona camina por un camino de puntos amarillos que sale de debajo de una nube de lluvia y va hacia el sol."
+    ]
+  ],
+  "escenes/arc-quefem.html": [
+    [
+      "Espiral amb passos i sol al centre",
+      "Espiral con pasos y sol en el centro"
+    ],
+    [
+      "Una espiral verda amb set punts, quatre de blau marí i tres de groc, que arriba a un sol al centre.",
+      "Una espiral verde con siete puntos, cuatro de azul marino y tres de amarillo, que llega a un sol en el centro."
+    ]
+  ],
+  "escenes/arc-sobre.html": [
+    [
+      "Planta que creix sota el sol",
+      "Planta que crece bajo el sol"
+    ],
+    [
+      "Una planta jove que creix d'una olla blava, amb un sol pàl·lid gran al darrere.",
+      "Una planta joven que crece de una maceta azul, con un sol pálido grande detrás."
+    ]
+  ],
+  "escenes/band-bloqueig.html": [
+    [
+      "Un camí que es bifurca",
+      "Un camino que se bifurca"
+    ],
+    [
+      "Una persona al davant d'un camí que es bifurca, amb un núvol de pluja a un costat i el sol al fons.",
+      "Una persona delante de un camino que se bifurca, con una nube de lluvia a un lado y el sol al fondo."
+    ]
+  ],
+  "escenes/band-gent.html": [
+    [
+      "Un cercle de persones",
+      "Un círculo de personas"
+    ],
+    [
+      "Sis persones en cercle sobre la gespa, unides per un fil de punts, sota el sol.",
+      "Seis personas en círculo sobre el césped, unidas por un hilo de puntos, bajo el sol."
+    ]
+  ],
+  "escenes/band-pilot.html": [
+    [
+      "Una pausa sota l'arbre",
+      "Una pausa bajo el árbol"
+    ],
+    [
+      "Una persona asseguda en un banc sota un arbre, amb el sol al fons.",
+      "Una persona sentada en un banco bajo un árbol, con el sol al fondo."
+    ]
   ]
 }

@@ -120,11 +120,12 @@
       {
         "type": "infografia",
         "id": "esperanza-activa",
-        "name": "esperanca-activa"
+        "name": "esperanca-activa",
+        "band": "salvia"
       },
       {
         "type": "steps",
-        "band": "soft",
+        "band": "white",
         "id": "que-es",
         "kicker": "qué hacemos exactamente",
         "title": "Somos el puente entre el malestar individual y la acción colectiva.",
@@ -160,7 +161,7 @@
       },
       {
         "type": "formats",
-        "band": "white",
+        "band": "sol",
         "id": "formatos",
         "title": "¿Cómo son las propuestas?",
         "intro": "Tienes diferentes formatos, según lo que necesites: un minicurso, un taller o un acompañamiento. Aquí verás qué pasa en cada uno.",
@@ -229,6 +230,34 @@
         "chips": [
           "No es terapia",
           "No hace falta experiencia previa"
+        ],
+        "mod": "warm"
+      },
+      {
+        "type": "arcs",
+        "id": "arcs-ambient",
+        "band": "cream",
+        "layout": "three",
+        "images": [
+          {
+            "src": "ambient-mans-tassa.webp",
+            "alt": "Manos que sostienen una taza de té delante de una ventana",
+            "w": 190,
+            "h": 210
+          },
+          {
+            "src": "ambient-passeig.webp",
+            "alt": "Camino de un parque de ciudad entre árboles",
+            "w": 230,
+            "h": 290,
+            "dots": true
+          },
+          {
+            "src": "ambient-jardi.webp",
+            "alt": "Jardín o camino de campo, en verdes apagados",
+            "w": 190,
+            "h": 240
+          }
         ]
       },
       {
@@ -325,7 +354,7 @@
       },
       {
         "type": "cta",
-        "band": "white",
+        "band": "final",
         "id": "cta-final",
         "kicker": "Cuéntanos qué necesitas",
         "paragraphs": [
@@ -344,7 +373,8 @@
           }
         ]
       }
-    ]
+    ],
+    "arc": "hero"
   },
   "redirects": {
     "la-espiral-de-la-esperanza-activa": "el-trabajo-que-reconecta/?durada=taller",
@@ -363,7 +393,11 @@
       "book": "Reservar mi plaza",
       "sessions": "{n} sesiones de {d}",
       "sessions_one": "{n} sesión de {d}",
-      "formats": {"taller": "Taller · 2 h", "cicle": "Ciclo · 4 × 2 h", "cap-de-setmana": "Fin de semana · 2 × 6 h"}
+      "formats": {
+        "taller": "Taller · 2 h",
+        "cicle": "Ciclo · 4 × 2 h",
+        "cap-de-setmana": "Fin de semana · 2 × 6 h"
+      }
     }
   }
 }

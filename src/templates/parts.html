@@ -1,13 +1,43 @@
 {# Peces que fan servir totes les pàgines. La macro "section" pinta cada secció de data/ segons el seu "type". #}
 
-{% macro page_head(kicker, title, lead=None, center=True, escena=None, metafora=None, actions=None) -%}
-<section class="pagehead pagehead--blue{% if center %} pagehead--center{% endif %}">
-  <div class="wrap pagehead__in">
+{# C1 · Arc il·lustrat: contenidor amb la part de dalt arrodonida (330 x 402) i la vora de punts groga desplaçada. L'escena és a src/templates/escenes/arc-<nom>.html (title i desc inclosos). #}
+{% macro arc_art(name) -%}
+<svg class="arc" viewBox="0 0 330 402" role="img" aria-labelledby="arc-{{ name }}-t arc-{{ name }}-d" focusable="false">
+  <defs><clipPath id="arc-clip-{{ name }}"><path d="M0 380V150A150 150 0 0 1 300 150V380Z"/></clipPath></defs>
+  <path d="M0 380V150A150 150 0 0 1 300 150V380Z" transform="translate(22 18)" fill="none" stroke="#e2c668" stroke-width="2.8" stroke-dasharray="3 9" stroke-linecap="round"/>
+  {% include "escenes/arc-" ~ name ~ ".html" %}
+</svg>
+{%- endmacro %}
+
+{# C3 · Banda il·lustrada d'una targeta (300 x 130), de src/templates/escenes/band-<nom>.html #}
+{% macro band_art(name) -%}
+<svg class="card__band-svg" viewBox="0 0 300 130" preserveAspectRatio="xMidYMid slice" role="img" aria-labelledby="band-{{ name }}-t band-{{ name }}-d" focusable="false">{% include "escenes/band-" ~ name ~ ".html" %}</svg>
+{%- endmacro %}
+
+{# C4 · Espai d'imatge en arc (ranura opcional): {"id", "src" (a src/img/), "alt", "w", "h", "dots"}. Només es pinta si la imatge existeix (build.py treu les que no hi són). #}
+{% macro slot(a) -%}
+{% set w = a.w %}{% set h = a.h %}{% set rx = (w / 2)|round(1) %}{% set ry = [rx, h - 40]|min %}
+{% set d = 'M0 ' ~ (h - 14) ~ 'V' ~ ry ~ 'A' ~ rx ~ ' ' ~ ry ~ ' 0 0 1 ' ~ w ~ ' ' ~ ry ~ 'V' ~ (h - 14) ~ 'Q' ~ w ~ ' ' ~ h ~ ' ' ~ (w - 14) ~ ' ' ~ h ~ 'H14Q0 ' ~ h ~ ' 0 ' ~ (h - 14) ~ 'Z' %}
+<svg class="slot" viewBox="0 0 {{ w + 22 }} {{ h + 18 }}" role="img" aria-labelledby="{{ a.id }}-t" focusable="false">
+  <title id="{{ a.id }}-t">{{ a.alt }}</title>
+  <defs><clipPath id="{{ a.id }}-c"><path d="{{ d }}"/></clipPath></defs>
+  {% if a.dots %}<path d="{{ d }}" transform="translate(22 18)" fill="none" stroke="#e2c668" stroke-width="2.8" stroke-dasharray="3 9" stroke-linecap="round"/>{% endif %}
+  <image href="{{ aroot }}assets/img/{{ a.src }}" width="{{ w }}" height="{{ h }}" preserveAspectRatio="xMidYMid slice" clip-path="url(#{{ a.id }}-c)"/>
+</svg>
+{%- endmacro %}
+
+{# C2 · Capçalera de pàgina. Amb "arc": "<escena>" a la pàgina, el text a l'esquerra i l'arc a la dreta (al mòbil, l'arc a dalt) #}
+{% macro page_head(kicker, title, lead=None, center=True, escena=None, metafora=None, actions=None, arc=None) -%}
+<section class="pagehead pagehead--blue{% if arc %} pagehead--scene{% elif center %} pagehead--center{% endif %}">
+  <div class="wrap pagehead__in{% if arc %} pagehead__in--scene{% endif %}">
+    {% if arc %}<div class="pagehead__txt">{% endif %}
     {% if kicker %}<p class="kicker">{{ kicker }}</p>{% endif %}
     <h1>{{ title }}</h1>
     {% if lead %}<p class="lead">{{ lead }}</p>{% endif %}
     {# "actions": [{"text", "href"}] a la pàgina: botons sota el lead (el primer ple, els altres de contorn) #}
     {% if actions %}<p class="pagehead__actions">{% for b in actions %}{{ button(b, root, 'btn--light' if loop.first else 'btn--ghost-light') }}{% endfor %}</p>{% endif %}
+    {% if arc %}</div>
+    <div class="pagehead__art">{{ arc_art(arc) }}</div>{% endif %}
   </div>
   <svg class="pagehead__wave" viewBox="0 0 1360 150" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0 70 C240 20 430 70 700 84 C960 98 1140 40 1360 20 L1360 150 L0 150Z" fill="#46703d" opacity=".55"/><path d="M0 104 C260 70 480 108 760 112 C1040 116 1180 82 1360 66 L1360 150 L0 150Z" fill="#b9d4ad" opacity=".85"/><path d="M0 134 C300 118 560 138 820 140 C1060 142 1220 128 1360 120 L1360 150 L0 150Z" fill="#f6f7f4"/></svg>
 </section>
@@ -38,9 +68,10 @@
 {% macro cards(items, root, heading_level=3, align='center', tone='') -%}
 <ul class="cards cards--3{% if align == 'left' %} cards--left{% endif %}{% if tone == 'blue' %} cards--blue{% endif %}{% if tone == 'accent' %} cards--accent{% endif %}{% if tone == 'row' %} cards--row{% endif %}{% if tone == 'courses' %} cards--courses{% endif %}{% if tone == 'compact' %} cards--compact{% endif %}{% if tone == 'strip' %} cards--strip{% endif %}{% if tone == 'grid3' %} cards--grid3{% endif %}">
   {% for c in items %}
-  <li class="card card--course"{% if c.id %} id="{{ c.id }}"{% endif %}>
+  <li class="card card--course{% if c.band %} card--band{% endif %}"{% if c.id %} id="{{ c.id }}"{% endif %}>
+    {% if c.band %}<span class="card__band">{{ band_art(c.band) }}</span>{% endif %}
     {% if c.photo %}<span class="card__photo"><img src="{{ aroot }}assets/img/{{ c.photo }}" alt="" width="320" height="320" loading="lazy" decoding="async"></span>{% endif %}
-    {% if c.icon %}<span class="card__icon" aria-hidden="true">{{ icon(c.icon) }}</span>{% endif %}
+    {% if c.icon and not c.band %}<span class="card__icon" aria-hidden="true">{{ icon(c.icon) }}</span>{% endif %}
     {% if c.badge %}<span class="card__badge">{{ c.badge }}</span>{% endif %}
     <h{{ heading_level }} class="card__title">{{ c.title }}</h{{ heading_level }}>
     {% if c.subtitle %}<p class="card__subtitle">{{ c.subtitle }}</p>{% endif %}
@@ -223,9 +254,10 @@
 
 {# Una secció de pàgina. Tipus: text, cards, list, faq, note, infografia, cta, contact, form (vegeu el README). #}
 {% macro section(s, root) -%}
-{% set band = {'white': ' band--white', 'soft': ' band--soft', 'slim': ' band--slim', 'navy': ' band--navy'}.get(s.band, '') %}
+{% if s.type != 'arcs' or s.images %}
+{% set band = {'white': ' band--white', 'soft': ' band--soft', 'slim': ' band--slim', 'navy': ' band--navy', 'cream': ' band--cream', 'salvia': ' band--salvia', 'sol': ' band--sol', 'final': ' band--final'}.get(s.band, '') %}{% if s.mod %}{% set band = band ~ ' band--' ~ s.mod %}{% endif %}
 {# Amplada: els textos, estrets; si porten una llista de 4 o més elements (en dues columnes), una mica més amples #}
-{% set wcls = ' wrap--mid' if s.type == 'text' and (s.list or [])|length >= 4 else ' wrap--narrow' if s.type in ('text', 'faq', 'note', 'list', 'form', 'durades') and not s.wide else '' %}
+{% set wcls = ' wrap--mid' if s.type == 'text' and ((s.list or [])|length >= 4 or s.side_arc) else ' wrap--narrow' if s.type in ('text', 'faq', 'note', 'list', 'form', 'durades') and not s.wide else '' %}
 <section class="band{{ band }} band--{{ s.type }}{% if s.durada %} dur-item{% if s.durada_on %} is-on{% endif %}{% endif %}" id="{{ s.id }}"{% if s.durada %} data-durada="{{ s.durada }}"{% endif %}{% if s.title %} aria-labelledby="h-{{ s.id }}"{% endif %}>
   <div class="wrap{{ wcls }}">
     {% if s.type == 'cta' %}<div class="cta-box">{% endif %}
@@ -244,6 +276,7 @@
     {% if s.type == 'text' %}
       {# El primer paràgraf, més gran; si no hi ha llista, la resta va dins d'un quadre de color #}
       {% set pars = s.paragraphs or [] %}
+      {% if s.side_arc %}<div class="withart"><div class="withart__t">{% endif %}
       <div class="prose">
         {# "quote_after_lead": true: l'etiqueta (primer paràgraf) va abans de la citació #}
         {% if s.quote and not s.quote_after_lead %}<blockquote class="quote"><p>{{ s.quote }}</p></blockquote>{% endif %}
@@ -260,6 +293,10 @@
         {% for p in s.after or [] %}<p class="prose__after">{{ p }}</p>{% endfor %}
         {% if s.text_html %}{{ s.text_html }}{% endif %}
       </div>
+      {% if s.side_arc %}</div><div class="withart__a">{{ slot(s.side_arc) }}</div></div>{% endif %}
+    {% elif s.type == 'arcs' %}
+      {# C4: franja d'arcs amb imatge (només es veu si hi ha imatges): "images": [{"src", "alt", "w", "h", "dots"}], "layout": "three" | "wide" #}
+      <div class="arcs arcs--{{ s.layout or 'three' }}">{% for a in s.images %}<div class="arcs__i" style="flex: {{ a.w }} 1 0">{{ slot(a) }}</div>{% endfor %}</div>
     {% elif s.type == 'cards' %}
       {% if s.before %}<div class="prose prose--before">{% for p in s.before %}<p>{{ p }}</p>{% endfor %}</div>{% endif %}
       {% if s.infografia and s.before %}<div class="infografia infografia--top">{% include "infografies/infografia-" ~ s.infografia ~ ".html" %}</div>{% endif %}
@@ -471,4 +508,5 @@
     {% if s.buttons and s.type not in ('cta', 'feature', 'strip', 'limits') %}<p class="block__actions block__actions--center">{% for b in s.buttons %}{{ button(b, root, 'btn--primary' if loop.first else 'btn--outline') }}{% endfor %}</p>{% endif %}
   </div>
 </section>
+{% endif %}
 {%- endmacro %}

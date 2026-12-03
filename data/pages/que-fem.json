@@ -61,7 +61,8 @@
             "La comunitat és la xarxa que ens sosté: un suport mutu que ens ajuda a fer el pas sense sentir-nos sols."
           ]
         }
-      ]
+      ],
+      "band": "salvia"
     },
     {
       "type": "cards",
@@ -110,7 +111,7 @@
     },
     {
       "type": "cta",
-      "band": "white",
+      "band": "final",
       "title": "Troba la proposta que s’ajusta a tu",
       "paragraphs": [
         "Tant si busques arrelar-te com si vols impulsar un canvi col·lectiu, a Elara Social t’acompanyem a fer-ne el pas. Adaptem les propostes a cada persona, equip o comunitat."
@@ -126,5 +127,6 @@
         }
       ]
     }
-  ]
+  ],
+  "arc": "quefem"
 }

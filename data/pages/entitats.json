@@ -5,6 +5,19 @@
   "escena": "dia",
   "sections": [
     {
+      "type": "arcs",
+      "id": "arc-ambient",
+      "layout": "wide",
+      "images": [
+        {
+          "src": "ambient-cercle-cadires.webp",
+          "alt": "Sala lluminosa amb cadires en cercle i una taula buida amb tasses",
+          "w": 1140,
+          "h": 150
+        }
+      ]
+    },
+    {
       "type": "doors",
       "id": "camins",
       "items": [
@@ -80,7 +93,8 @@
           "href": "#propostes",
           "button": "Veure propostes"
         }
-      ]
+      ],
+      "band": "salvia"
     },
     {
       "type": "formats",
@@ -189,7 +203,7 @@
     },
     {
       "type": "steps",
-      "band": "soft",
+      "band": "sol",
       "id": "com-treballem",
       "title": "Com treballem amb vosaltres",
       "items": [
@@ -230,7 +244,8 @@
           "form": "1FAIpQLSejHP-fDmCZ45zeOBVjpRFbqFLmIhIXJ2uoo9kCHsZLw4F5Bw",
           "height": 3000
         }
-      ]
+      ],
+      "band": "cream"
     },
     {
       "type": "faq",
@@ -250,7 +265,8 @@
           "No. No és teràpia ni un servei d'urgències. Si algú necessita un acompanyament més profund, Elara Social forma part de L'Espiral (lespiral.cat), on hi ha psicòlegs i terapeutes. En una urgència, orienteu cap al 061 (Catalunya) o el 112."
         ]
       ],
-      "band": "soft"
+      "band": "salvia"
     }
-  ]
+  ],
+  "arc": "entitats"
 }

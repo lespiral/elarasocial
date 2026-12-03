@@ -62,7 +62,8 @@
             "La comunidad es la red que nos sostiene: un apoyo mutuo que nos ayuda a dar el paso sin sentirnos solos."
           ]
         }
-      ]
+      ],
+      "band": "salvia"
     },
     {
       "type": "cards",
@@ -111,7 +112,7 @@
     },
     {
       "type": "cta",
-      "band": "white",
+      "band": "final",
       "title": "Encuentra la propuesta que se ajusta a ti",
       "paragraphs": [
         "Tanto si buscas arraigarte como si quieres impulsar un cambio colectivo, en Elara Social te acompañamos a dar el paso. Adaptamos las propuestas a cada persona, equipo o comunidad."
@@ -127,5 +128,6 @@
         }
       ]
     }
-  ]
+  ],
+  "arc": "quefem"
 }

@@ -1,5 +1,5 @@
 {% extends "base.html" %}
-{% from "parts.html" import section, button with context %}
+{% from "parts.html" import section, button, arc_art with context %}
 {% block content %}
 {# La portada: la capçalera (h.kicker, h.title, h.lead, h.actions) i les seccions de "home" a data/site.json #}
 <section class="hero hero--home">
@@ -12,9 +12,9 @@
       {% for b in h.actions %}{{ button(b, root, 'btn--light' if loop.first else 'btn--ghost-light') }}{% endfor %}
     </div>
     {% endif %}
+    {% if h.arc %}<div class="hero__art">{{ arc_art(h.arc) }}</div>{% endif %}
   </div>
-  {# Decoració: el sol i l'ona (colors de la web) #}
-  <svg class="hero__sun" viewBox="0 0 520 440" aria-hidden="true" focusable="false"><circle cx="330" cy="130" r="86" fill="none" stroke="#e2c668" stroke-width="2" opacity=".4"/><circle cx="330" cy="130" r="62" fill="#e2c668"/></svg>
+  {# C1: l'arc il·lustrat de la portada (h.arc a data/site.json); substitueix el sol flotant #}
   <svg class="hero__wave" viewBox="0 0 1360 150" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0 70 C240 20 430 70 700 84 C960 98 1140 40 1360 20 L1360 150 L0 150Z" fill="#46703d" opacity=".55"/><path d="M0 104 C260 70 480 108 760 112 C1040 116 1180 82 1360 66 L1360 150 L0 150Z" fill="#b9d4ad" opacity=".85"/><path d="M0 134 C300 118 560 138 820 140 C1060 142 1220 128 1360 120 L1360 150 L0 150Z" fill="#f6f7f4"/></svg>
 </section>
 

@@ -14,7 +14,14 @@
       "paragraphs": [
         "En Elara Social **hacemos este camino en compañía, para que el estancamiento se convierta en fuerza compartida**.",
         "**Sostener la vida está en el centro de nuestra actividad**. Por eso no buscamos soluciones rápidas, sino procesos que puedan sostenerse en el tiempo, cuidando a la vez lo que te pasa a ti y el mundo que compartimos."
-      ]
+      ],
+      "side_arc": {
+        "src": "ambient-raco.webp",
+        "alt": "Silla de madera y una planta cerca de una ventana",
+        "w": 168,
+        "h": 214,
+        "dots": true
+      }
     },
     {
       "type": "cards",
@@ -26,28 +33,32 @@
           "title": "¿Sientes bloqueo o desorientación?",
           "text": "La situación global o personal te sobrepasa, y la preocupación se queda atrapada en la cabeza sin saber hacia dónde tirar.",
           "href": "caminos",
-          "button": "Conocer Caminos de Esperanza"
+          "button": "Conocer Caminos de Esperanza",
+          "band": "bloqueig"
         },
         {
           "icon": "sun",
           "title": "¿Vas con el piloto automático?",
           "text": "Cumples con todo pero conectas poco, y necesitas una pausa de verdad.",
           "href": "#propuesta-individual",
-          "button": "Ver el acompañamiento individual"
+          "button": "Ver el acompañamiento individual",
+          "band": "pilot"
         },
         {
           "icon": "users-three",
           "title": "¿Buscas gente con quien hablar de verdad?",
           "text": "Si te cuesta llevarlo todo en soledad, hay espacios de grupo donde compartir lo que te pasa con otras personas.",
           "href": "#propuesta-treball-que-reconnecta",
-          "button": "Ver los grupos"
+          "button": "Ver los grupos",
+          "band": "gent"
         }
-      ]
+      ],
+      "band": "salvia"
     },
     {
       "type": "cards",
       "tone": "row",
-      "band": "white",
+      "band": "sol",
       "title": "Del bloqueo a un primer paso",
       "before": [
         "Puede que el mundo parezca seguir igual, pero tú lo puedes mirar con otros ojos.",
@@ -110,7 +121,7 @@
     {
       "type": "formats",
       "layout": "list",
-      "band": "soft",
+      "band": "white",
       "id": "propuestas",
       "title": "Propuestas",
       "intro": "Las propuestas de pago tienen tres precios: uno reducido, uno estándar y uno sostenedor. El estándar cubre preparación, facilitación, materiales y espacio; el sostenedor ayuda a financiar las plazas reducidas.",
@@ -226,11 +237,12 @@
             "href": "acompanamiento-individual#inscripcion"
           }
         }
-      ]
+      ],
+      "mod": "cardscream"
     },
     {
       "type": "steps",
-      "band": "white",
+      "band": "cream",
       "id": "como-te-apuntas",
       "title": "Cómo te apuntas",
       "items": [
@@ -269,11 +281,12 @@
           "¿Puedo cancelar?",
           "<p>Sí. Si nos avisas con 7 días o más de antelación, te devolvemos todo el importe. Con menos tiempo no hay devolución, pero puedes ceder la plaza a otra persona o pasarla a una edición futura.</p><p>Si somos nosotros quienes cancelamos, te devolvemos todo el importe o te guardamos la plaza para la próxima edición.</p><p>Las sesiones de acompañamiento individual se pueden anular o cambiar sin coste hasta 24 horas antes.</p>"
         ]
-      ]
+      ],
+      "band": "salvia"
     },
     {
       "type": "cta",
-      "band": "white",
+      "band": "final",
       "kicker": "¿te apetece empezar?",
       "paragraphs": [
         "Puedes venir tal como estás hoy. El primer paso no es estar bien, sino buscar un espacio donde poder ser tú."
@@ -285,5 +298,6 @@
         }
       ]
     }
-  ]
+  ],
+  "arc": "persones"
 }

@@ -13,7 +13,14 @@
       "paragraphs": [
         "A Elara Social **fem aquest camí en companyia, perquè l'estancament es converteixi en força compartida**.",
         "**Sostenir la vida és al centre de la nostra activitat**. Per això no busquem solucions ràpides, sinó processos que es puguin sostenir en el temps, cuidant alhora el que et passa a tu i el món que compartim."
-      ]
+      ],
+      "side_arc": {
+        "src": "ambient-raco.webp",
+        "alt": "Cadira de fusta i una planta prop d'una finestra",
+        "w": 168,
+        "h": 214,
+        "dots": true
+      }
     },
     {
       "type": "cards",
@@ -25,28 +32,32 @@
           "title": "Sents bloqueig o desorientació?",
           "text": "La situació global o personal et sobrepassa, i la preocupació es queda atrapada al cap sense saber cap a on tirar.",
           "href": "camins",
-          "button": "Conèixer Camins d'Esperança"
+          "button": "Conèixer Camins d'Esperança",
+          "band": "bloqueig"
         },
         {
           "icon": "sun",
           "title": "Vas amb el pilot automàtic?",
           "text": "Compleixes amb tot però connectes poc, i necessites una pausa de debò.",
           "href": "#prop-individual",
-          "button": "Veure l'acompanyament individual"
+          "button": "Veure l'acompanyament individual",
+          "band": "pilot"
         },
         {
           "icon": "users-three",
           "title": "Busques gent amb qui parlar de veritat?",
           "text": "Si et costa portar-ho tot en solitud, hi ha espais de grup on compartir el que et passa amb altres persones.",
           "href": "#prop-treball-que-reconnecta",
-          "button": "Veure els grups"
+          "button": "Veure els grups",
+          "band": "gent"
         }
-      ]
+      ],
+      "band": "salvia"
     },
     {
       "type": "cards",
       "tone": "row",
-      "band": "white",
+      "band": "sol",
       "title": "Del bloqueig a un primer pas",
       "before": [
         "Potser el món sembla que continua igual, però tu el pots mirar amb uns altres ulls.",
@@ -109,7 +120,7 @@
     {
       "type": "formats",
       "layout": "list",
-      "band": "soft",
+      "band": "white",
       "id": "propostes",
       "title": "Propostes",
       "intro": "Les propostes de pagament tenen tres preus: un de reduït, un d’estàndard i un de sostenidor. L’estàndard cobreix preparació, facilitació, materials i espai; el sostenidor ajuda a finançar les places reduïdes.",
@@ -227,11 +238,12 @@
             "href": "acompanyament-individual#inscripcio"
           }
         }
-      ]
+      ],
+      "mod": "cardscream"
     },
     {
       "type": "steps",
-      "band": "white",
+      "band": "cream",
       "id": "com-tapuntes",
       "title": "Com t'hi apuntes",
       "items": [
@@ -270,11 +282,12 @@
           "Puc cancel·lar?",
           "<p>Sí. Si ens ho dius amb 7 dies o més d'antelació, et retornem tot l'import. Amb menys temps no hi ha devolució, però pots cedir la plaça a una altra persona o passar-la a una edició futura.</p><p>Si som nosaltres qui cancel·lem, et retornem tot l'import o et guardem la plaça per a la propera edició.</p><p>Les sessions d'acompanyament individual es poden anul·lar o canviar sense cost fins a 24 hores abans.</p>"
         ]
-      ]
+      ],
+      "band": "salvia"
     },
     {
       "type": "cta",
-      "band": "white",
+      "band": "final",
       "kicker": "et ve de gust començar?",
       "paragraphs": [
         "Pots venir tal com estàs avui. El primer pas no és estar bé, sinó buscar un espai on poder ser tu."
@@ -286,5 +299,6 @@
         }
       ]
     }
-  ]
+  ],
+  "arc": "persones"
 }
