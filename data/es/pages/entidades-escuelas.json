@@ -7,7 +7,7 @@
   "sections": [
     {
       "type": "flow",
-      "band": "soft",
+      "band": "cream",
       "id": "com-ho-viuria",
       "title": "Cómo lo viviría una persona de vuestro centro",
       "animated": true,
@@ -60,7 +60,7 @@
     {
       "type": "cards",
       "tone": "courses",
-      "band": "soft",
+      "band": "salvia",
       "id": "cursos",
       "title": "Qué curso orientar",
       "intro": "Gratuitos y en línea, para hacer a su ritmo.",
@@ -100,7 +100,7 @@
     {
       "type": "note",
       "style": "care",
-      "band": "soft",
+      "band": "sol",
       "id": "cursos-a-mida",
       "title": "Cursos adaptables a vuestro centro",
       "paragraphs": [
@@ -126,8 +126,23 @@
       ]
     },
     {
+      "type": "arcs",
+      "id": "ruta-imatge",
+      "band": "white",
+      "layout": "one",
+      "images": [
+        {
+          "src": "ambient-ruta-escoles.webp",
+          "alt": "Imagen de ambiente de una ruta a pie",
+          "w": 168,
+          "h": 214,
+          "dots": true
+        }
+      ]
+    },
+    {
       "type": "list",
-      "band": "soft",
+      "band": "cream",
       "id": "donar-ho-a-coneixer",
       "title": "Cómo darlo a conocer",
       "list_icon": "signpost",
@@ -157,7 +172,7 @@
     {
       "type": "note",
       "style": "care",
-      "band": "white",
+      "band": "sol",
       "id": "condicions",
       "title": "Condiciones",
       "paragraphs": [
@@ -166,7 +181,7 @@
     },
     {
       "type": "limits",
-      "band": "soft",
+      "band": "salvia",
       "id": "limits",
       "title": "Los límites",
       "paragraphs": [
@@ -192,7 +207,7 @@
     },
     {
       "type": "cta",
-      "band": "white",
+      "band": "final",
       "id": "parlem",
       "title": "Hablamos",
       "paragraphs": [
@@ -215,8 +230,10 @@
       ],
       "after": [
         "672 86 32 02 · esperanza@elarasocial.com"
-      ]
+      ],
+      "mod": "titolblanc"
     }
   ],
-  "ca": "entitats-escoles"
+  "ca": "entitats-escoles",
+  "arc": "e-escoles"
 }

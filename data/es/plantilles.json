@@ -1237,5 +1237,125 @@
       "Una persona asseguda en un banc sota un arbre, amb el sol al fons.",
       "Una persona sentada en un banco bajo un árbol, con el sol al fondo."
     ]
+  ],
+  "escenes/arc-e-salut.html": [
+    [
+      "Centre de salut sota el sol",
+      "Centro de salud bajo el sol"
+    ],
+    [
+      "Dibuix sense cares d'un centre de salut amb una creu verda, una porta arquejada i una persona que en surt per un camí de punts, sota el sol.",
+      "Dibujo sin caras de un centro de salud con una cruz verde, una puerta en arco y una persona que sale por un camino de puntos, bajo el sol."
+    ]
+  ],
+  "escenes/arc-e-escoles.html": [
+    [
+      "Escola amb bandera sota el sol",
+      "Escuela con bandera bajo el sol"
+    ],
+    [
+      "Dibuix sense cares d'una escola amb teulada a dues aigües, una bandera groga, dues finestres, una porta arquejada i un arbre petit, sota el sol.",
+      "Dibujo sin caras de una escuela con tejado a dos aguas, una bandera amarilla, dos ventanas, una puerta en arco y un árbol pequeño, bajo el sol."
+    ]
+  ],
+  "escenes/arc-e-administracio.html": [
+    [
+      "Ajuntament amb columnes sota el sol",
+      "Ayuntamiento con columnas bajo el sol"
+    ],
+    [
+      "Dibuix sense cares d'un ajuntament amb frontó triangular, quatre columnes i graons a la base, sota el sol.",
+      "Dibujo sin caras de un ayuntamiento con frontón triangular, cuatro columnas y escalones en la base, bajo el sol."
+    ]
+  ],
+  "escenes/arc-e-collectius.html": [
+    [
+      "Casa de cooperativa sota el sol",
+      "Casa de cooperativa bajo el sol"
+    ],
+    [
+      "Dibuix sense cares d'una casa de cooperativa amb teulada verda i porta arquejada, envoltada d'una el·lipse de punts i amb dues persones blaves als costats, sota el sol.",
+      "Dibujo sin caras de una casa de cooperativa con tejado verde y puerta en arco, rodeada de una elipse de puntos y con dos personas azules a los lados, bajo el sol."
+    ]
+  ],
+  "escenes/arc-e-cursamida.html": [
+    [
+      "Edifici d'institució i un full de pla",
+      "Edificio de institución y una hoja de plan"
+    ],
+    [
+      "Dibuix sense cares d'un edifici d'institució amb frontó i quatre columnes, i al davant un full de pla amb línies i una marca de verificació, sota el sol.",
+      "Dibujo sin caras de un edificio de institución con frontón y cuatro columnas, y delante una hoja de plan con líneas y una marca de verificación, bajo el sol."
+    ]
+  ],
+  "escenes/arc-e-centre.html": [
+    [
+      "Casa amb la porta oberta i un cartell amb QR",
+      "Casa con la puerta abierta y un cartel con QR"
+    ],
+    [
+      "Dibuix sense cares d'una casa amb teulada verda i la porta oberta i il·luminada, amb un camí de punts que porta a un cartell amb QR, sota el sol.",
+      "Dibujo sin caras de una casa con tejado verde y la puerta abierta e iluminada, con un camino de puntos que lleva a un cartel con QR, bajo el sol."
+    ]
+  ],
+  "escenes/arc-e-camins.html": [
+    [
+      "Els quatre espais junts",
+      "Los cuatro espacios juntos"
+    ],
+    [
+      "Dibuix sense cares dels quatre espais del recurs, un al costat de l'altre sota el sol: un centre de salut amb una creu verda, una escola amb una bandera groga, una cooperativa amb una cúpula baixa i un ajuntament amb frontó i columnes.",
+      "Dibujo sin caras de los cuatro espacios del recurso, uno junto al otro bajo el sol: un centro de salud con una cruz verde, una escuela con una bandera amarilla, una cooperativa con una cúpula baja y un ayuntamiento con frontón y columnas."
+    ]
+  ],
+  "escenes/arc-e-comesfa.html": [
+    [
+      "Un camí de punts que puja cap al sol",
+      "Un camino de puntos que sube hacia el sol"
+    ],
+    [
+      "Dibuix sense cares d'un camí de punts grocs que puja en S cap al sol, amb una persona que hi camina i un cartell amb QR a baix a la dreta.",
+      "Dibujo sin caras de un camino de puntos amarillos que sube en S hacia el sol, con una persona que camina por él y un cartel con QR abajo a la derecha."
+    ]
+  ],
+  "escenes/door-salut.html": [
+    [
+      "Centre de salut amb una persona que en surt",
+      "Centro de salud con una persona que sale de él"
+    ],
+    [
+      "Un centre de salut blau amb una creu crema i una persona verda que en surt per un camí de punts verd, sota el sol.",
+      "Un centro de salud azul con una cruz crema y una persona verde que sale por un camino de puntos verde, bajo el sol."
+    ]
+  ],
+  "escenes/door-escoles.html": [
+    [
+      "Escola amb bandera i un arbre",
+      "Escuela con bandera y un árbol"
+    ],
+    [
+      "Una escola blava amb una bandera groga al capdamunt i un arbre al costat, sota el sol.",
+      "Una escuela azul con una bandera amarilla en lo alto y un árbol al lado, bajo el sol."
+    ]
+  ],
+  "escenes/door-administracio.html": [
+    [
+      "Ajuntament amb quatre columnes",
+      "Ayuntamiento con cuatro columnas"
+    ],
+    [
+      "Un ajuntament blau amb frontó i quatre columnes cremes, sota el sol.",
+      "Un ayuntamiento azul con frontón y cuatro columnas crema, bajo el sol."
+    ]
+  ],
+  "escenes/door-entitats.html": [
+    [
+      "Casa de cooperativa amb dues persones",
+      "Casa de cooperativa con dos personas"
+    ],
+    [
+      "Una casa blava amb teulada verda, envoltada d'una el·lipse de punts verds i amb dues persones blaves als costats, sota el sol.",
+      "Una casa azul con tejado verde, rodeada de una elipse de puntos verdes y con dos personas azules a los lados, bajo el sol."
+    ]
   ]
 }

@@ -6,14 +6,15 @@
   "sections": [
     {
       "type": "ribbon",
-      "band": "white",
+      "band": "sol",
       "id": "exemple",
       "label": "Exemple de format",
-      "text": "Mostra com podria ser per al vostre sector."
+      "text": "Mostra com podria ser per al vostre sector.",
+      "mod": "ribbonthin"
     },
     {
       "type": "steps",
-      "band": "soft",
+      "band": "cream",
       "id": "cami-espai",
       "title": "Un camí que passa per l'espai",
       "items": [
@@ -33,7 +34,8 @@
           "title": "Torna amb una nova mirada",
           "text": "Una nova comprensió i una passa decidida per al seu dia a dia i per a la relació amb el vostre espai."
         }
-      ]
+      ],
+      "mod": "dotline"
     },
     {
       "type": "cards",
@@ -63,7 +65,7 @@
     },
     {
       "type": "text",
-      "band": "soft",
+      "band": "salvia",
       "id": "cartell-qr",
       "title": "Un cartell amb QR",
       "paragraphs": [
@@ -82,7 +84,7 @@
     },
     {
       "type": "list",
-      "band": "soft",
+      "band": "sol",
       "id": "pagina-de-centre",
       "title": "Una pàgina de centre",
       "list_icon": "check",
@@ -94,11 +96,12 @@
         "Com funciona, en quatre passos.",
         "Sobre el centre.",
         "Els límits: no és teràpia ni urgències; per a teràpia, L'Espiral; en urgència, 061 · 112."
-      ]
+      ],
+      "mod": "pills"
     },
     {
       "type": "cta",
-      "band": "white",
+      "band": "final",
       "id": "fer-vos-centre",
       "kicker": "Fer-vos centre col·laborador",
       "paragraphs": [
@@ -113,8 +116,10 @@
           "text": "Parlem-ne",
           "href": "entitats#demana-proposta"
         }
-      ]
+      ],
+      "mod": "titolblanc"
     }
   ],
-  "description": "Un exemple de com podria ser per al vostre espai: orientar, fer el curs i fer la caminada."
+  "description": "Un exemple de com podria ser per al vostre espai: orientar, fer el curs i fer la caminada.",
+  "arc": "e-comesfa"
 }

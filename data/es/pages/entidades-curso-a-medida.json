@@ -25,7 +25,7 @@
     },
     {
       "type": "list",
-      "band": "soft",
+      "band": "salvia",
       "id": "que-inclou",
       "title": "Qué incluye",
       "list_icon": "check",
@@ -35,21 +35,23 @@
         "Textos propios.",
         "Enlaces a vuestros recursos.",
         "Mantenimiento: la duración la concretamos en la primera conversación."
-      ]
+      ],
+      "mod": "pills"
     },
     {
       "type": "note",
       "style": "care",
-      "band": "white",
+      "band": "sol",
       "id": "que-no-es",
       "title": "En qué se diferencia del curso gratuito",
       "paragraphs": [
         "No es el curso gratuito de Camins con vuestro logotipo. Es un curso nuevo y separado, con vídeos nuevos y textos propios."
-      ]
+      ],
+      "mod": "vline"
     },
     {
       "type": "steps",
-      "band": "soft",
+      "band": "cream",
       "id": "com-es-treballa",
       "title": "Cómo se trabaja",
       "items": [
@@ -68,7 +70,8 @@
         {
           "title": "Publicación y seguimiento"
         }
-      ]
+      ],
+      "mod": "dotline"
     },
     {
       "type": "text",
@@ -81,7 +84,7 @@
     },
     {
       "type": "text",
-      "band": "soft",
+      "band": "salvia",
       "id": "grup-propi",
       "title": "¿Solo queréis un grupo propio de los cursos gratuitos?",
       "paragraphs": [
@@ -90,7 +93,7 @@
     },
     {
       "type": "cta",
-      "band": "white",
+      "band": "final",
       "id": "pressupost",
       "kicker": "Pide presupuesto",
       "paragraphs": [
@@ -112,9 +115,11 @@
       ],
       "after": [
         "672 86 32 02 · esperanza@elarasocial.com"
-      ]
+      ],
+      "mod": "titolblanc"
     }
   ],
   "description": "Cogemos el camino de los 7 pasos y lo hacemos vuestro: con textos, vídeos nuevos y recursos propios.",
-  "ca": "entitats-curs-a-mida"
+  "ca": "entitats-curs-a-mida",
+  "arc": "e-cursamida"
 }

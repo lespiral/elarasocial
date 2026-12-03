@@ -25,7 +25,7 @@
     },
     {
       "type": "list",
-      "band": "soft",
+      "band": "salvia",
       "id": "que-inclou",
       "title": "Què inclou",
       "list_icon": "check",
@@ -35,21 +35,23 @@
         "Textos propis.",
         "Enllaços als vostres recursos.",
         "Manteniment: la durada la concretem en la primera conversa."
-      ]
+      ],
+      "mod": "pills"
     },
     {
       "type": "note",
       "style": "care",
-      "band": "white",
+      "band": "sol",
       "id": "que-no-es",
       "title": "En què es diferencia del curs gratuït",
       "paragraphs": [
         "No és el curs gratuït de Camins amb el vostre logotip. És un curs nou i separat, amb vídeos nous i textos propis."
-      ]
+      ],
+      "mod": "vline"
     },
     {
       "type": "steps",
-      "band": "soft",
+      "band": "cream",
       "id": "com-es-treballa",
       "title": "Com es treballa",
       "items": [
@@ -68,7 +70,8 @@
         {
           "title": "Publicació i seguiment"
         }
-      ]
+      ],
+      "mod": "dotline"
     },
     {
       "type": "text",
@@ -81,7 +84,7 @@
     },
     {
       "type": "text",
-      "band": "soft",
+      "band": "salvia",
       "id": "grup-propi",
       "title": "Només voleu un grup propi dels cursos gratuïts?",
       "paragraphs": [
@@ -90,7 +93,7 @@
     },
     {
       "type": "cta",
-      "band": "white",
+      "band": "final",
       "id": "pressupost",
       "kicker": "Demana pressupost",
       "paragraphs": [
@@ -112,8 +115,10 @@
       ],
       "after": [
         "672 86 32 02 · esperanza@elarasocial.com"
-      ]
+      ],
+      "mod": "titolblanc"
     }
   ],
-  "description": "Agafem el camí de les 7 passes i el fem vostre: amb textos, vídeos nous i recursos propis."
+  "description": "Agafem el camí de les 7 passes i el fem vostre: amb textos, vídeos nous i recursos propis.",
+  "arc": "e-cursamida"
 }

@@ -16,7 +16,7 @@
   "sections": [
     {
       "type": "gains",
-      "band": "white",
+      "band": "salvia",
       "id": "guanyeu-demanem",
       "title": "Què hi guanyeu i què us demanem",
       "gain": {
@@ -37,7 +37,7 @@
     },
     {
       "type": "text",
-      "band": "soft",
+      "band": "white",
       "id": "criteri",
       "html": true,
       "title": "Criteri d'entrada",
@@ -50,7 +50,7 @@
     },
     {
       "type": "steps",
-      "band": "white",
+      "band": "cream",
       "id": "com-es-fa",
       "title": "Com es fa",
       "items": [
@@ -69,11 +69,12 @@
         {
           "title": "Us ho ensenyem abans de publicar"
         }
-      ]
+      ],
+      "mod": "dotline"
     },
     {
       "type": "feature",
-      "band": "soft",
+      "band": "final",
       "id": "comencem",
       "variant": "sun",
       "title": "Un camí preparat per obrir al vostre espai.",
@@ -92,7 +93,8 @@
       ],
       "after": [
         "672 86 32 02 · esperanza@elarasocial.com"
-      ]
+      ],
+      "mod": "titolblanc"
     },
     {
       "type": "faq",
@@ -112,8 +114,10 @@
           "Se'n pot sortir?",
           "Sí: retirem la pàgina."
         ]
-      ]
+      ],
+      "mod": "dotsep"
     }
   ],
-  "description": "Cursos en línia gratuïts i rutes a peu que surten de la vostra porta, amb una pàgina i un cartell amb QR perquè les persones del vostre espai els trobin. Vosaltres només orienteu."
+  "description": "Cursos en línia gratuïts i rutes a peu que surten de la vostra porta, amb una pàgina i un cartell amb QR perquè les persones del vostre espai els trobin. Vosaltres només orienteu.",
+  "arc": "e-centre"
 }

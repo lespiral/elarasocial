@@ -2,11 +2,26 @@
 
 {# C1 · Arc il·lustrat: contenidor amb la part de dalt arrodonida (330 x 402) i la vora de punts groga desplaçada. L'escena és a src/templates/escenes/arc-<nom>.html (title i desc inclosos). #}
 {% macro arc_art(name) -%}
+{% if name.startswith('e-') %}
+{# Variant de les pàgines d'entitats (doc 53): arc blau, 200 x 236 #}
+<svg class="arc arc--e" viewBox="0 0 200 236" role="img" aria-labelledby="arc-{{ name }}-t arc-{{ name }}-d" focusable="false">
+  <defs><clipPath id="arc-clip-{{ name }}"><path d="M8 220V96A82 82 0 0 1 172 96V220Z"/></clipPath></defs>
+  <path d="M8 220V96A82 82 0 0 1 172 96V220Z" transform="translate(16 10)" fill="none" stroke="#e2c668" stroke-width="2" stroke-dasharray="3 9" stroke-linecap="round"/>
+  <path d="M8 220V96A82 82 0 0 1 172 96V220Z" fill="#1a4a75"/>
+  {% include "escenes/arc-" ~ name ~ ".html" %}
+</svg>
+{% else %}
 <svg class="arc" viewBox="0 0 330 402" role="img" aria-labelledby="arc-{{ name }}-t arc-{{ name }}-d" focusable="false">
   <defs><clipPath id="arc-clip-{{ name }}"><path d="M0 380V150A150 150 0 0 1 300 150V380Z"/></clipPath></defs>
   <path d="M0 380V150A150 150 0 0 1 300 150V380Z" transform="translate(22 18)" fill="none" stroke="#e2c668" stroke-width="2.8" stroke-dasharray="3 9" stroke-linecap="round"/>
   {% include "escenes/arc-" ~ name ~ ".html" %}
 </svg>
+{% endif %}
+{%- endmacro %}
+
+{# Il·lustració d'una porta (290 x 84), de src/templates/escenes/door-<nom>.html #}
+{% macro door_art(name) -%}
+<svg class="door__art-svg" viewBox="0 0 290 84" preserveAspectRatio="xMidYMax slice" role="img" aria-labelledby="door-{{ name }}-t door-{{ name }}-d" focusable="false">{% include "escenes/door-" ~ name ~ ".html" %}</svg>
 {%- endmacro %}
 
 {# C3 · Banda il·lustrada d'una targeta (300 x 130), de src/templates/escenes/band-<nom>.html #}
@@ -37,7 +52,7 @@
     {# "actions": [{"text", "href"}] a la pàgina: botons sota el lead (el primer ple, els altres de contorn) #}
     {% if actions %}<p class="pagehead__actions">{% for b in actions %}{{ button(b, root, 'btn--light' if loop.first else 'btn--ghost-light') }}{% endfor %}</p>{% endif %}
     {% if arc %}</div>
-    <div class="pagehead__art">{{ arc_art(arc) }}</div>{% endif %}
+    <div class="pagehead__art{% if arc.startswith('e-') %} pagehead__art--e{% endif %}">{{ arc_art(arc) }}</div>{% endif %}
   </div>
   <svg class="pagehead__wave" viewBox="0 0 1360 150" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0 70 C240 20 430 70 700 84 C960 98 1140 40 1360 20 L1360 150 L0 150Z" fill="#46703d" opacity=".55"/><path d="M0 104 C260 70 480 108 760 112 C1040 116 1180 82 1360 66 L1360 150 L0 150Z" fill="#b9d4ad" opacity=".85"/><path d="M0 134 C300 118 560 138 820 140 C1060 142 1220 128 1360 120 L1360 150 L0 150Z" fill="#f6f7f4"/></svg>
 </section>
@@ -174,7 +189,8 @@
 {% macro doors(items, root) -%}
 <div class="doors">
   {% for d in items %}
-  <article class="door door--{{ d.style or 'light' }}"{% if d.id %} id="{{ d.id }}"{% endif %}>
+  <article class="door door--{{ d.style or 'light' }}{% if d.band %} door--art{% endif %}"{% if d.id %} id="{{ d.id }}"{% endif %}>
+    {% if d.band %}<span class="door__art">{{ door_art(d.band) }}</span>{% endif %}
     {% if d.kicker %}<p class="door__kicker">{{ d.kicker }}</p>{% endif %}
     <h2 class="door__title">{{ d.title }}</h2>
     {% if d.ask %}<p class="door__ask">{{ d.ask }}</p>{% endif %}

@@ -7,7 +7,7 @@
   "sections": [
     {
       "type": "flow",
-      "band": "soft",
+      "band": "cream",
       "id": "com-ho-viuria",
       "title": "Com ho viuria una persona del vostre centre",
       "animated": true,
@@ -60,7 +60,7 @@
     {
       "type": "cards",
       "tone": "courses",
-      "band": "soft",
+      "band": "salvia",
       "id": "cursos",
       "title": "Quin curs orientar",
       "intro": "Gratuïts i en línia, a fer al seu ritme.",
@@ -100,7 +100,7 @@
     {
       "type": "note",
       "style": "care",
-      "band": "soft",
+      "band": "sol",
       "id": "cursos-a-mida",
       "title": "Cursos adaptables al vostre centre",
       "paragraphs": [
@@ -126,8 +126,23 @@
       ]
     },
     {
+      "type": "arcs",
+      "id": "ruta-imatge",
+      "band": "white",
+      "layout": "one",
+      "images": [
+        {
+          "src": "ambient-ruta-escoles.webp",
+          "alt": "Imatge d'ambient d'una ruta a peu",
+          "w": 168,
+          "h": 214,
+          "dots": true
+        }
+      ]
+    },
+    {
       "type": "list",
-      "band": "soft",
+      "band": "cream",
       "id": "donar-ho-a-coneixer",
       "title": "Com donar-ho a conèixer",
       "list_icon": "signpost",
@@ -157,7 +172,7 @@
     {
       "type": "note",
       "style": "care",
-      "band": "white",
+      "band": "sol",
       "id": "condicions",
       "title": "Condicions",
       "paragraphs": [
@@ -166,7 +181,7 @@
     },
     {
       "type": "limits",
-      "band": "soft",
+      "band": "salvia",
       "id": "limits",
       "title": "Els límits",
       "paragraphs": [
@@ -192,7 +207,7 @@
     },
     {
       "type": "cta",
-      "band": "white",
+      "band": "final",
       "id": "parlem",
       "title": "Parlem",
       "paragraphs": [
@@ -215,7 +230,9 @@
       ],
       "after": [
         "672 86 32 02 · esperanza@elarasocial.com"
-      ]
+      ],
+      "mod": "titolblanc"
     }
-  ]
+  ],
+  "arc": "e-escoles"
 }

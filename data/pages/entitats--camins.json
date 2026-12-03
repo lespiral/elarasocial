@@ -17,7 +17,8 @@
           "style": "dark",
           "href": "entitats-salut",
           "button": "Veure el recurs per a salut",
-          "id": "salut"
+          "id": "salut",
+          "band": "salut"
         },
         {
           "title": "Escoles i projectes educatius",
@@ -25,7 +26,8 @@
           "style": "light",
           "href": "entitats-escoles",
           "button": "Veure el recurs per a escoles",
-          "id": "escoles"
+          "id": "escoles",
+          "band": "escoles"
         },
         {
           "title": "Administracions i serveis",
@@ -33,7 +35,8 @@
           "style": "light",
           "href": "entitats-administracio",
           "button": "Veure el recurs per a administracions i serveis",
-          "id": "administracio"
+          "id": "administracio",
+          "band": "administracio"
         },
         {
           "title": "Entitats i col·lectius",
@@ -41,14 +44,15 @@
           "style": "dark",
           "href": "entitats-collectius",
           "button": "Veure el recurs per a entitats",
-          "id": "entitats"
+          "id": "entitats",
+          "band": "entitats"
         }
       ]
     },
     {
       "type": "cards",
       "tone": "accent",
-      "band": "soft",
+      "band": "salvia",
       "id": "mes-enlla",
       "title": "Si voleu anar més enllà",
       "intro": "Tres maneres de fer-ho, de menys a més compromís. Podeu parar quan vulgueu.",
@@ -79,12 +83,14 @@
     },
     {
       "type": "contact",
-      "band": "white",
+      "band": "final",
       "id": "parlem",
       "title": "Parlem de com ho faríem al vostre espai",
       "paragraphs": [
         "Us responem. La primera conversa és sense compromís."
-      ]
+      ],
+      "mod": "titolblanc"
     }
-  ]
+  ],
+  "arc": "e-camins"
 }

@@ -6,14 +6,15 @@
   "sections": [
     {
       "type": "ribbon",
-      "band": "white",
+      "band": "sol",
       "id": "exemple",
       "label": "Ejemplo de formato",
-      "text": "Muestra cómo podría ser para vuestro sector."
+      "text": "Muestra cómo podría ser para vuestro sector.",
+      "mod": "ribbonthin"
     },
     {
       "type": "steps",
-      "band": "soft",
+      "band": "cream",
       "id": "cami-espai",
       "title": "Un camino que pasa por el espacio",
       "items": [
@@ -33,7 +34,8 @@
           "title": "Vuelve con una nueva mirada",
           "text": "Una nueva comprensión y un paso decidido para su día a día y para la relación con vuestro espacio."
         }
-      ]
+      ],
+      "mod": "dotline"
     },
     {
       "type": "cards",
@@ -63,7 +65,7 @@
     },
     {
       "type": "text",
-      "band": "soft",
+      "band": "salvia",
       "id": "cartell-qr",
       "title": "Un cartel con QR",
       "paragraphs": [
@@ -82,7 +84,7 @@
     },
     {
       "type": "list",
-      "band": "soft",
+      "band": "sol",
       "id": "pagina-de-centre",
       "title": "Una página de centro",
       "list_icon": "check",
@@ -94,11 +96,12 @@
         "Cómo funciona, en cuatro pasos.",
         "Sobre el centro.",
         "Los límites: no es terapia ni urgencias; para terapia, L'Espiral; en urgencia, 061 · 112."
-      ]
+      ],
+      "mod": "pills"
     },
     {
       "type": "cta",
-      "band": "white",
+      "band": "final",
       "id": "fer-vos-centre",
       "kicker": "Haceros centro colaborador",
       "paragraphs": [
@@ -113,9 +116,11 @@
           "text": "Hablemos",
           "href": "entidades#pide-propuesta"
         }
-      ]
+      ],
+      "mod": "titolblanc"
     }
   ],
   "description": "Un ejemplo de cómo podría ser para vuestro espacio: orientar, hacer el curso y hacer la caminata.",
-  "ca": "entitats-com-es-fa"
+  "ca": "entitats-com-es-fa",
+  "arc": "e-comesfa"
 }

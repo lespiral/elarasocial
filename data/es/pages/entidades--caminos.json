@@ -17,7 +17,8 @@
           "style": "dark",
           "href": "entidades-salud",
           "button": "Ver el recurso para salud",
-          "id": "salud"
+          "id": "salud",
+          "band": "salut"
         },
         {
           "title": "Escuelas y proyectos educativos",
@@ -25,7 +26,8 @@
           "style": "light",
           "href": "entidades-escuelas",
           "button": "Ver el recurso para escuelas",
-          "id": "escuelas"
+          "id": "escuelas",
+          "band": "escoles"
         },
         {
           "title": "Administraciones y servicios",
@@ -33,7 +35,8 @@
           "style": "light",
           "href": "entidades-administracion",
           "button": "Ver el recurso para administraciones y servicios",
-          "id": "administracion"
+          "id": "administracion",
+          "band": "administracio"
         },
         {
           "title": "Entidades y colectivos",
@@ -41,14 +44,15 @@
           "style": "dark",
           "href": "entidades-colectivos",
           "button": "Ver el recurso para entidades",
-          "id": "entidades"
+          "id": "entidades",
+          "band": "entitats"
         }
       ]
     },
     {
       "type": "cards",
       "tone": "accent",
-      "band": "soft",
+      "band": "salvia",
       "id": "mas-alla",
       "title": "Si queréis ir más allá",
       "intro": "Tres maneras de hacerlo, de menos a más compromiso. Podéis parar cuando queráis.",
@@ -79,13 +83,15 @@
     },
     {
       "type": "contact",
-      "band": "white",
+      "band": "final",
       "id": "hablemos",
       "title": "Hablemos de cómo lo haríamos en vuestro espacio",
       "paragraphs": [
         "Os respondemos. La primera conversación es sin compromiso."
-      ]
+      ],
+      "mod": "titolblanc"
     }
   ],
-  "ca": "entitats/camins"
+  "ca": "entitats/camins",
+  "arc": "e-camins"
 }
