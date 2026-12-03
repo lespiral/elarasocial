@@ -67,28 +67,28 @@
       "id": "situaciones",
       "items": [
         {
-          "icon": "nav",
+          "band": "ent-bloqueig",
           "title": "¿Os sentís bloqueados o desorientados?",
           "text": "La situación global o del sector os pesa, y el grupo se queda atrapado en el apagafuegos y la preocupación, sin saber cómo avanzar.",
           "href": "#propuestas",
           "button": "Ver propuestas"
         },
         {
-          "icon": "cloud-rain",
+          "band": "ent-pilot",
           "title": "¿Vais con el piloto automático?",
           "text": "Cumplís con todo, pero habéis perdido el hilo de lo que os unió, y necesitáis una pausa de verdad.",
           "href": "#propuestas",
           "button": "Ver propuestas"
         },
         {
-          "icon": "check",
+          "band": "ent-coherencia",
           "title": "¿Buscáis coherencia?",
           "text": "Os pesa la contradicción entre lo que hacéis y cómo lo hacéis. Os acompañamos a revisar el sentido y los valores de vuestro proyecto.",
           "href": "#propuestas",
           "button": "Ver propuestas"
         },
         {
-          "icon": "users-three",
+          "band": "ent-espais",
           "title": "¿Os faltan espacios de encuentro o herramientas compartidas?",
           "text": "Facilitamos espacios donde reencontrarse, tejer vínculos de confianza y hacer red en torno a necesidades comunes.",
           "href": "#propuestas",

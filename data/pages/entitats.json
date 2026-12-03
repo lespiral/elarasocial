@@ -66,28 +66,28 @@
       "id": "situacions",
       "items": [
         {
-          "icon": "nav",
+          "band": "ent-bloqueig",
           "title": "Us sentiu bloquejats o desorientats?",
           "text": "La situació global o del sector us pesa, i el grup es queda atrapat en l'apaga-focs i la preocupació, sense saber com avançar.",
           "href": "#propostes",
           "button": "Veure propostes"
         },
         {
-          "icon": "cloud-rain",
+          "band": "ent-pilot",
           "title": "Aneu amb el pilot automàtic?",
           "text": "Compliu amb tot, però heu perdut el fil del que us va unir, i necessiteu una pausa de debò.",
           "href": "#propostes",
           "button": "Veure propostes"
         },
         {
-          "icon": "check",
+          "band": "ent-coherencia",
           "title": "Busqueu coherència?",
           "text": "Us pesa la contradicció entre allò que feu i com ho feu. Us acompanyem a revisar el sentit i els valors del vostre projecte.",
           "href": "#propostes",
           "button": "Veure propostes"
         },
         {
-          "icon": "users-three",
+          "band": "ent-espais",
           "title": "Us falten espais de trobada o eines compartides?",
           "text": "Facilitem espais on retrobar-se, teixir vincles de confiança i fer xarxa al voltant de necessitats comunes.",
           "href": "#propostes",

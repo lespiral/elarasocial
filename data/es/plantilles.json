@@ -1387,5 +1387,45 @@
       "Dibuix d'un llibre obert amb quatre línies de text a les pàgines i una planta petita que en creix, sota el sol.",
       "Dibujo de un libro abierto con cuatro líneas de texto en las páginas y una planta pequeña que crece de él, bajo el sol."
     ]
+  ],
+  "escenes/band-ent-bloqueig.html": [
+    [
+      "Un equip davant d'un camí que es bifurca",
+      "Un equipo ante un camino que se bifurca"
+    ],
+    [
+      "Tres persones davant d'un camí que es bifurca, amb un núvol de pluja a un costat i el sol al fons.",
+      "Tres personas ante un camino que se bifurca, con una nube de lluvia a un lado y el sol al fondo."
+    ]
+  ],
+  "escenes/band-ent-pilot.html": [
+    [
+      "Un equip fent una pausa sota l'arbre",
+      "Un equipo haciendo una pausa bajo el árbol"
+    ],
+    [
+      "Tres persones assegudes en un banc sota un arbre, amb el sol al fons.",
+      "Tres personas sentadas en un banco bajo un árbol, con el sol al fondo."
+    ]
+  ],
+  "escenes/band-ent-coherencia.html": [
+    [
+      "Una casa de cooperativa i un camí que va cap al sol",
+      "Una casa de cooperativa y un camino que va hacia el sol"
+    ],
+    [
+      "Una casa amb porta d'arc i un camí de punts que va directe cap al sol, amb una persona a cada costat.",
+      "Una casa con puerta de arco y un camino de puntos que va directo hacia el sol, con una persona a cada lado."
+    ]
+  ],
+  "escenes/band-ent-espais.html": [
+    [
+      "Tres espais units per un fil de punts",
+      "Tres espacios unidos por un hilo de puntos"
+    ],
+    [
+      "Un centre de salut, una escola i una cooperativa units per un fil de punts, amb el sol al fons i una persona al camí.",
+      "Un centro de salud, una escuela y una cooperativa unidos por un hilo de puntos, con el sol al fondo y una persona en el camino."
+    ]
   ]
 }
