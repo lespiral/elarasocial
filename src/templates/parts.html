@@ -42,7 +42,7 @@
 
 {# C2 · Capçalera de pàgina. Amb "arc": "<escena>" a la pàgina, el text a l'esquerra i l'arc a la dreta (al mòbil, l'arc a dalt) #}
 {% macro page_head(kicker, title, lead=None, center=True, escena=None, metafora=None, actions=None, arc=None) -%}
-<section class="pagehead pagehead--blue{% if arc %} pagehead--scene{% elif center %} pagehead--center{% endif %}">
+<section class="pagehead pagehead--blue{% if arc %} pagehead--scene{% elif center %} pagehead--center{% endif %}{% if escena or metafora %} pagehead--tosalvia{% endif %}">
   <div class="wrap pagehead__in{% if arc %} pagehead__in--scene{% endif %}">
     {% if arc %}<div class="pagehead__txt">{% endif %}
     {% if kicker %}<p class="kicker">{{ kicker }}</p>{% endif %}

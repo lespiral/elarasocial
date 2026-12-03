@@ -1188,3 +1188,7 @@ a.feature__opt:hover { background: #245786; color: #fff; }
   .band--filera .feature__main { grid-template-columns: minmax(0, 1fr); }
   .band--filera .feature__actions { grid-column: 1; grid-row: auto; justify-content: flex-start; margin-top: 8px; }
 }
+
+/* Retoc (doc 56): la franja de l'escena animada de sota la capçalera és salvia; el darrer turó de l'ona agafa el mateix color perquè no es vegi cap tall */
+.pagehead--after { background: var(--salvia); }
+.pagehead--tosalvia .pagehead__wave path:last-child { fill: #e6f0df; }
