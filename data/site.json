@@ -6,7 +6,7 @@
   },
   "description": "Acompanyem persones, grups i comunitats a trobar sentit, arrelament i direcció en temps de crisi ecosocial.",
   "contact": {
-    "email": "esperanza@elarasocial.com",
+    "email": "esperanza.activa@elarasocial.com",
     "phone": "672 86 32 02",
     "phone_tel": "+34672863202",
     "whatsapp": "https://wa.me/34672863202",
@@ -31,7 +31,7 @@
           "href": "https://esperanzaactiva.org/"
         }
       ],
-      "email": "esperanza@elarasocial.com"
+      "email": "esperanza.activa@elarasocial.com"
     },
     "legal": [
       {
@@ -400,7 +400,7 @@
         "buttons": [
           {
             "text": "Escriu-nos",
-            "href": "mailto:esperanza@elarasocial.com",
+            "href": "mailto:esperanza.activa@elarasocial.com",
             "arrow": false
           },
           {

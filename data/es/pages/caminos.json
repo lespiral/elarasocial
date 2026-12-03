@@ -7,7 +7,7 @@
     {
       "text": "Avísame cuando se abran",
       "aria": "Avísame cuando se abran los cursos (abre un correo)",
-      "href": "mailto:esperanza@elarasocial.com?subject=Av%C3%ADsame%20cuando%20se%20abran%20los%20cursos%20de%20Caminos"
+      "href": "mailto:esperanza.activa@elarasocial.com?subject=Av%C3%ADsame%20cuando%20se%20abran%20los%20cursos%20de%20Caminos"
     },
     {
       "text": "Cómo funciona",
@@ -72,7 +72,7 @@
         "text": "Escríbenos y te avisaremos cuando se abran.",
         "button": {
           "text": "Avísame cuando se abran",
-          "href": "mailto:esperanza@elarasocial.com?subject=Av%C3%ADsame%20cuando%20se%20abran%20los%20cursos%20de%20Caminos"
+          "href": "mailto:esperanza.activa@elarasocial.com?subject=Av%C3%ADsame%20cuando%20se%20abran%20los%20cursos%20de%20Caminos"
         }
       },
       "items": [

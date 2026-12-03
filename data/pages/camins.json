@@ -7,7 +7,7 @@
     {
       "text": "Avisa'm quan s'obrin",
       "aria": "Avisa'm quan s'obrin els cursos (obre un correu)",
-      "href": "mailto:esperanza@elarasocial.com?subject=Avisa'm%20quan%20s'obrin%20els%20cursos%20de%20Camins"
+      "href": "mailto:esperanza.activa@elarasocial.com?subject=Avisa'm%20quan%20s'obrin%20els%20cursos%20de%20Camins"
     },
     {
       "text": "Com funciona",
@@ -72,7 +72,7 @@
         "text": "Escriu-nos i t'avisarem quan s'obrin.",
         "button": {
           "text": "Avisa'm quan s'obrin",
-          "href": "mailto:esperanza@elarasocial.com?subject=Avisa'm%20quan%20s'obrin%20els%20cursos%20de%20Camins"
+          "href": "mailto:esperanza.activa@elarasocial.com?subject=Avisa'm%20quan%20s'obrin%20els%20cursos%20de%20Camins"
         }
       },
       "items": [

@@ -218,7 +218,7 @@
         },
         {
           "text": "Escribir un correo",
-          "href": "mailto:esperanza@elarasocial.com?subject=Camins%20para%20centros%20de%20salud",
+          "href": "mailto:esperanza.activa@elarasocial.com?subject=Camins%20para%20centros%20de%20salud",
           "aria": "Escribir un correo (abre un correo)"
         },
         {
@@ -227,7 +227,7 @@
         }
       ],
       "after": [
-        "672 86 32 02 · esperanza@elarasocial.com"
+        "672 86 32 02 · esperanza.activa@elarasocial.com"
       ],
       "mod": "titolblanc"
     }
