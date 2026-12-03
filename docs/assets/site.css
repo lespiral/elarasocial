@@ -114,20 +114,20 @@ strong { font-weight: 700; }
 a.lang__a:hover { color: var(--blau-900); background: var(--blau-50); }
 .lang__a.is-current { color: #fff; background: var(--blau-900); }
 
-/* El menú del mòbil fins a 1023 px (a sota, el menú i el selector de llengua no hi caben en una línia); fins a 1199 px, més compacte */
-@media (min-width: 1024px) and (max-width: 1199px) {
+/* El menú plegable (mòbil) fins a 1099 px (a sota, el menú i el selector de llengua no hi caben en una línia); de 1100 a 1249 px, el menú d'ordinador és més compacte */
+@media (min-width: 1100px) and (max-width: 1249px) {
   .menu ul { gap: 2px; }
   .menu a { padding: 9px 9px; font-size: .92rem; }
 }
-/* En castellà els noms del menú són més llargs: el menú compacte a totes les amplades d'ordinador, i encara més entre 1024 i 1099 px */
-@media (min-width: 1024px) {
+/* En castellà els noms del menú són més llargs: el menú compacte a totes les amplades d'ordinador */
+@media (min-width: 1100px) {
   html[lang="es"] .menu ul { gap: 2px; }
   html[lang="es"] .menu a { padding: 9px 9px; font-size: .92rem; }
 }
-@media (min-width: 1024px) and (max-width: 1099px) {
+@media (min-width: 1100px) and (max-width: 1149px) {
   html[lang="es"] .menu a { padding: 8px 6px; font-size: .88rem; }
 }
-@media (max-width: 1023px) {
+@media (max-width: 1099px) {
   .lang { margin-left: auto; }
   .menu-btn { display: block; }
   .menu { position: absolute; left: 0; right: 0; top: 100%; background: #fff; border-top: 1px solid var(--line); box-shadow: 0 12px 24px rgba(1, 49, 91, .1); display: none; }
