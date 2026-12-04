@@ -92,7 +92,13 @@
       ],
       "buttons": [
         {
-          "text": "Ver todos los cursos en Camins d'Esperança",
+          "text": "Mira cómo sería en vuestro caso",
+          "href": "https://esperanzaactiva.org/centros/ejemplo-escuela/"
+        }
+      ],
+      "small_links": [
+        {
+          "text": "Ver todos los cursos en Caminos de Esperanza",
           "href": "https://esperanzaactiva.org/"
         }
       ]
