@@ -81,31 +81,37 @@
       "items": [
         {
           "icon": "footprints",
+          "mini": "aterrar",
           "title": "Aterrizar",
           "text": "Prácticas guiadas para conectar con el cuerpo y el presente."
         },
         {
           "icon": "lightbulb",
+          "mini": "donar-nom",
           "title": "Poner nombre",
           "text": "Dinámicas de introspección para ordenar lo que nos pasa por dentro."
         },
         {
           "icon": "chats-circle",
+          "mini": "parlar-escoltar",
           "title": "Hablar y escuchar",
           "text": "Diálogo profundo, a tu ritmo y sin obligación de compartir."
         },
         {
           "icon": "hand-heart",
+          "mini": "sostenir",
           "title": "Sostenernos",
           "text": "Recursos de autocuidado y estabilidad para acompañar emociones difíciles."
         },
         {
           "icon": "users-three",
+          "mini": "sentir-part",
           "title": "Sentirnos parte",
           "text": "Prácticas para mirarlo en conjunto y recordar que formamos parte de algo más grande."
         },
         {
           "icon": "path",
+          "mini": "tancar",
           "title": "Cerrar con pasos",
           "text": "Un cierre con pasos concretos, para continuar juntos."
         }
@@ -134,7 +140,8 @@
           "icon": "person-simple-walk",
           "title": "Puedes salir un momento si lo necesitas"
         }
-      ]
+      ],
+      "infografia": "grup-ritme"
     },
     {
       "type": "faq",

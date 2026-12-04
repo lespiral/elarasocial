@@ -218,21 +218,14 @@
       ]
     },
     {
-      "type": "contact",
-      "band": "white",
-      "id": "demana-proposta",
-      "title": "Demana una proposta",
-      "paragraphs": [
-        "Explica'ns què necessiteu i us responem amb una proposta o una primera conversa."
-      ]
-    },
-    {
       "type": "form",
       "id": "formulari-entitats",
-      "title": "Formulari de sol·licitud",
+      "anchors": ["demana-proposta"],
+      "title": "Demana una proposta",
       "paragraphs": [
-        "Expliqueu-nos què necessiteu i us responem en pocs dies amb una proposta o una primera conversa. Si teniu pressa, escriviu-nos per WhatsApp al 672 86 32 02."
+        "Expliqueu-nos què necessiteu i us responem en pocs dies amb una proposta o una primera conversa."
       ],
+      "note_html": "Si teniu pressa o preferiu parlar-ne, escriviu-nos a <a class=\"nw\" href=\"mailto:esperanza.activa@elarasocial.com\">esperanza.activa@elarasocial.com</a> o per WhatsApp al <a class=\"nw\" href=\"https://wa.me/34672863202\">672 86 32 02</a>.",
       "forms": [
         {
           "label": "Demana una proposta",
@@ -240,7 +233,7 @@
           "heights": [3205, 2640, 2528]
         }
       ],
-      "band": "cream"
+      "band": "white"
     },
     {
       "type": "faq",

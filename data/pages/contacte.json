@@ -9,8 +9,14 @@
       "title": "Parlem-ne",
       "paragraphs": [
         "Utilitza aquest espai per explicar-nos què necessites, ja sigui per a tu o per a la teva organització. Et llegirem i et respondrem ben aviat per veure com podem acompanyar-te.",
-        "Tant si tens clara la teva necessitat com si només vols fer-nos una consulta prèvia, escriu-nos o truca'ns:"
-      ]
+        "Tant si tens clara la teva necessitat com si només vols fer-nos una consulta prèvia, escriu-nos o truca'ns."
+      ],
+      "lite": true,
+      "contact_buttons": [
+        { "text": "Escriu-nos", "href": "mailto:esperanza.activa@elarasocial.com", "icon": "mail" },
+        { "text": "WhatsApp", "href": "https://wa.me/34672863202", "icon": "phone" }
+      ],
+      "note_html": "O truca'ns al <a class=\"nw\" href=\"tel:+34672863202\">672 86 32 02</a>."
     },
     {
       "type": "cards",

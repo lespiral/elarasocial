@@ -72,31 +72,37 @@
       "items": [
         {
           "icon": "footprints",
+          "mini": "aterrar",
           "title": "Aterrar",
           "text": "Pràctiques guiades per connectar amb el cos i el present."
         },
         {
           "icon": "lightbulb",
+          "mini": "donar-nom",
           "title": "Donar nom",
           "text": "Dinàmiques d’introspecció per ordenar el que ens passa per dins."
         },
         {
           "icon": "chats-circle",
+          "mini": "parlar-escoltar",
           "title": "Parlar i escoltar",
           "text": "Diàleg profund, al teu ritme i sense obligació de compartir."
         },
         {
           "icon": "hand-heart",
+          "mini": "sostenir",
           "title": "Sostenir-nos",
           "text": "Recursos d’autocura i estabilitat per acompanyar emocions difícils."
         },
         {
           "icon": "users-three",
+          "mini": "sentir-part",
           "title": "Sentir-nos part",
           "text": "Pràctiques per mirar-ho en conjunt i recordar que formem part d’alguna cosa més gran."
         },
         {
           "icon": "path",
+          "mini": "tancar",
           "title": "Tancar amb passos",
           "text": "Un tancament amb passos concrets, per continuar plegats."
         }

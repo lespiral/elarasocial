@@ -199,6 +199,10 @@ a.lang__a:hover { color: var(--blau-900); background: var(--blau-50); }
 .card--course:hover { box-shadow: var(--shadow); transform: translateY(-2px); }
 .card__icon { display: grid; place-items: center; width: 84px; height: 84px; border-radius: 50%; background: var(--blau-50); color: var(--blau-700); margin-bottom: 20px; }
 .card__icon .i { width: 44px; height: 44px; }
+/* Mini-dibuix rodó en lloc de la icona (doc 64): 76 px a escriptori (el lloc de la icona de 84 px, sense fer créixer la targeta) i 64 px al mòbil */
+.card__mini { display: block; width: 76px; height: 76px; margin: 4px 4px 24px; flex: none; line-height: 0; }
+.card__mini-svg { display: block; width: 100%; height: 100%; border-radius: 50%; }
+@media (max-width: 560px) { .card__mini { width: 64px; height: 64px; margin: 0 0 16px; } }
 .card__title { font: 700 1.2rem/1.25 var(--font-head); color: var(--blau-900); margin-bottom: 10px; display: block; }
 .card__text { color: var(--muted); flex: 1; margin-bottom: 22px; display: block; }
 .card--city { display: flex; }
@@ -262,6 +266,10 @@ details[open] > summary .faq__caret { transform: rotate(180deg); }
 .contact-box { background: var(--blau-100); border-radius: var(--radius-lg); padding: 32px; text-align: center; }
 .contact-box h2 { font-size: 1.35rem; }
 .contact-box__links { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin: 18px 0 0; }
+.contact-box__note, .form-note { margin: 14px 0 0; font-size: .92rem; text-align: center; }
+.contact-box__note a, .form-note a { text-decoration: underline; text-underline-offset: 2px; }
+.contact-box__note .nw, .form-note .nw { white-space: nowrap; }
+.anchor { display: block; height: 0; }
 
 /* ---------- Píndoles (canvia de curs / ciutat) ---------- */
 .pills { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-bottom: 32px; }
@@ -1196,3 +1204,5 @@ a.feature__opt:hover { background: #245786; color: #fff; }
 /* Retoc (doc 56): la franja de l'escena animada de sota la capçalera és salvia; el darrer turó de l'ona agafa el mateix color perquè no es vegi cap tall */
 .pagehead--after { background: var(--salvia); }
 .pagehead--tosalvia .pagehead__wave path:last-child { fill: #e6f0df; }
+/* El mail/telèfon dels botons de contacte de la banda final (titolblanc) agafen el color del text del botó, no el verd clar de la resta d'icones (es perdia sobre el botó verd) */
+.band--titolblanc .contact-box .btn .i { color: currentColor; }

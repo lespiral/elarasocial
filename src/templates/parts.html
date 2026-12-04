@@ -28,6 +28,11 @@
 <svg class="card__band-svg" viewBox="0 0 300 130" preserveAspectRatio="xMidYMid slice" role="img" aria-labelledby="band-{{ name }}-t band-{{ name }}-d" focusable="false">{% include "escenes/band-" ~ name ~ ".html" %}</svg>
 {%- endmacro %}
 
+{# Mini-dibuix rodó d'una targeta (76 x 76, doc 64), de src/templates/escenes/mini-<nom>.html: decoratiu (aria-hidden), ocupa el lloc de la icona. Retallat en cercle amb border-radius (sense ids). #}
+{% macro mini_art(name) -%}
+<svg class="card__mini-svg" viewBox="-38 -38 76 76" aria-hidden="true" focusable="false">{% include "escenes/mini-" ~ name ~ ".html" %}</svg>
+{%- endmacro %}
+
 {# C4 · Espai d'imatge en arc (ranura opcional): {"id", "src" (a src/img/), "alt", "w", "h", "dots"}. Només es pinta si la imatge existeix (build.py treu les que no hi són). #}
 {% macro slot(a) -%}
 {% set w = a.w %}{% set h = a.h %}{% set rx = (w / 2)|round(1) %}{% set ry = [rx, h - 40]|min %}
@@ -85,7 +90,8 @@
   <li class="card card--course{% if c.band %} card--band{% endif %}"{% if c.id %} id="{{ c.id }}"{% endif %}>
     {% if c.band %}<span class="card__band">{{ band_art(c.band) }}</span>{% endif %}
     {% if c.photo %}<span class="card__photo"><img src="{{ aroot }}assets/img/{{ c.photo }}" alt="" width="320" height="320" loading="lazy" decoding="async"></span>{% endif %}
-    {% if c.icon and not c.band %}<span class="card__icon" aria-hidden="true">{{ icon(c.icon) }}</span>{% endif %}
+    {% if c.mini %}<span class="card__mini">{{ mini_art(c.mini) }}</span>{% endif %}
+    {% if c.icon and not c.band and not c.mini %}<span class="card__icon" aria-hidden="true">{{ icon(c.icon) }}</span>{% endif %}
     {% if c.badge %}<span class="card__badge">{{ c.badge }}</span>{% endif %}
     <h{{ heading_level }} class="card__title">{{ c.title }}</h{{ heading_level }}>
     {% if c.subtitle %}<p class="card__subtitle">{{ c.subtitle }}</p>{% endif %}
@@ -274,6 +280,8 @@
 {% set band = {'white': ' band--white', 'soft': ' band--soft', 'slim': ' band--slim', 'navy': ' band--navy', 'cream': ' band--cream', 'salvia': ' band--salvia', 'sol': ' band--sol', 'final': ' band--final'}.get(s.band, '') %}{% if s.mod %}{% set band = band ~ ' band--' ~ s.mod %}{% endif %}
 {# Amplada: els textos, estrets; si porten una llista de 4 o més elements (en dues columnes), una mica més amples #}
 {% set wcls = ' wrap--mid' if s.type == 'text' and ((s.list or [])|length >= 4 or s.side_arc) else ' wrap--narrow' if s.type in ('text', 'faq', 'note', 'list', 'form', 'durades') and not s.wide else '' %}
+{# "anchors": ids addicionals (àncores buides just abans de la secció) perquè els enllaços antics continuïn arribant al lloc bo quan dues seccions es fusionen #}
+{% for a in s.anchors or [] %}<span class="anchor" id="{{ a }}"></span>{% endfor %}
 <section class="band{{ band }} band--{{ s.type }}{% if s.durada %} dur-item{% if s.durada_on %} is-on{% endif %}{% endif %}" id="{{ s.id }}"{% if s.durada %} data-durada="{{ s.durada }}"{% endif %}{% if s.title %} aria-labelledby="h-{{ s.id }}"{% endif %}>
   <div class="wrap{{ wcls }}">
     {% if s.type == 'cta' %}<div class="cta-box">{% endif %}
@@ -357,6 +365,8 @@
     {% elif s.type == 'form' %}
       {% for p in s.paragraphs or [] %}<p>{{ p }}</p>{% endfor %}
       {{ forms(s) }}
+      {# "note_html": línia petita i centrada sota el formulari amb altres maneres de contactar (enllaços, no botons) #}
+      {% if s.note_html %}<p class="form-note">{{ s.note_html }}</p>{% endif %}
     {% elif s.type == 'articles' %}
       {{ article_cards(articles, root) }}
     {% elif s.type == 'reviews' %}
@@ -494,6 +504,13 @@
         {% for p in s.paragraphs or [] %}<p class="limits__p">{{ p }}</p>{% endfor %}
         <p class="limits__calls">{% for b in s.buttons %}<a class="btn btn--call" href="{{ b.href }}"><strong>{{ icon('phone' if b.href.startswith('tel:') else 'hand-heart') }}{{ b.text }}</strong>{% if b.note %}<small>{{ b.note }}</small>{% endif %}</a>{% endfor %}</p>
       </aside>
+    {% elif s.type == 'contact' and s.lite %}
+      {# Variant "lite" (4/12/2026, doc 64): només els botons "contact_buttons" (amb "icon" opcional) i una línia petita "note_html"; sense llista de contacte ni Instagram (ja són al peu) #}
+      <div class="contact-box contact-box--lite">
+        {% for p in s.paragraphs or [] %}<p>{{ p }}</p>{% endfor %}
+        {% if s.contact_buttons %}<p class="contact-box__links">{% for b in s.contact_buttons %}<a class="btn {{ b.style or ('btn--primary' if loop.first else 'btn--outline') }}" href="{{ b.href }}">{% if b.icon %}{{ icon(b.icon) }}{% endif %}{{ b.text }}</a>{% endfor %}</p>{% endif %}
+        {% if s.note_html %}<p class="contact-box__note">{{ s.note_html }}</p>{% endif %}
+      </div>
     {% elif s.type == 'contact' %}
       <div class="contact-box">
         {% for p in s.paragraphs or [] %}<p>{{ p }}</p>{% endfor %}

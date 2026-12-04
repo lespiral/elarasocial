@@ -89,6 +89,12 @@
       "paragraphs": [
         "Us responem. La primera conversa és sense compromís."
       ],
+      "lite": true,
+      "contact_buttons": [
+        { "text": "Escriu-nos", "href": "mailto:esperanza.activa@elarasocial.com", "icon": "mail" },
+        { "text": "WhatsApp", "href": "https://wa.me/34672863202", "icon": "phone" }
+      ],
+      "note_html": "O truqueu-nos al <a class=\"nw\" href=\"tel:+34672863202\">672 86 32 02</a>.",
       "mod": "titolblanc"
     }
   ],

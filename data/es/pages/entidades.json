@@ -219,21 +219,14 @@
       ]
     },
     {
-      "type": "contact",
-      "band": "white",
-      "id": "pide-propuesta",
-      "title": "Pide una propuesta",
-      "paragraphs": [
-        "Cuéntanos qué necesitáis y te respondemos con una propuesta o una primera conversación."
-      ]
-    },
-    {
       "type": "form",
       "id": "formulario-entidades",
-      "title": "Formulario de solicitud",
+      "anchors": ["pide-propuesta"],
+      "title": "Pide una propuesta",
       "paragraphs": [
-        "Contadnos qué necesitáis y os respondemos en pocos días con una propuesta o una primera conversación. Si tenéis prisa, escribidnos por WhatsApp al 672 86 32 02."
+        "Contadnos qué necesitáis y os respondemos en pocos días con una propuesta o una primera conversación."
       ],
+      "note_html": "Si tenéis prisa o preferís hablarlo, escribidnos a <a class=\"nw\" href=\"mailto:esperanza.activa@elarasocial.com\">esperanza.activa@elarasocial.com</a> o por WhatsApp al <a class=\"nw\" href=\"https://wa.me/34672863202\">672 86 32 02</a>.",
       "forms": [
         {
           "label": "Pide una propuesta",
@@ -241,7 +234,7 @@
           "heights": [3217, 2560, 2448]
         }
       ],
-      "band": "cream"
+      "band": "white"
     },
     {
       "type": "faq",

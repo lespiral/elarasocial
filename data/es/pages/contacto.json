@@ -10,8 +10,14 @@
       "title": "Hablemos",
       "paragraphs": [
         "Utiliza este espacio para explicarnos qué necesitas, ya sea para ti o para tu organización. Te leeremos y te responderemos muy pronto para ver cómo podemos acompañarte.",
-        "Tanto si tienes clara tu necesidad como si solo quieres hacernos una consulta previa, escríbenos o llámanos:"
-      ]
+        "Tanto si tienes clara tu necesidad como si solo quieres hacernos una consulta previa, escríbenos o llámanos."
+      ],
+      "lite": true,
+      "contact_buttons": [
+        { "text": "Escríbenos", "href": "mailto:esperanza.activa@elarasocial.com", "icon": "mail" },
+        { "text": "WhatsApp", "href": "https://wa.me/34672863202", "icon": "phone" }
+      ],
+      "note_html": "O llámanos al <a class=\"nw\" href=\"tel:+34672863202\">672 86 32 02</a>."
     },
     {
       "type": "cards",
