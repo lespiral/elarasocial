@@ -1206,3 +1206,8 @@ a.feature__opt:hover { background: #245786; color: #fff; }
 .pagehead--tosalvia .pagehead__wave path:last-child { fill: #e6f0df; }
 /* El mail/telèfon dels botons de contacte de la banda final (titolblanc) agafen el color del text del botó, no el verd clar de la resta d'icones (es perdia sobre el botó verd) */
 .band--titolblanc .contact-box .btn .i { color: currentColor; }
+/* Dibuix de fitxa de curs en lloc de la icona rodona (doc 68, canvi 7): fins a 190 px d'ample, centrat, amb 12 px d'aire a sota; la fitxa passa de 22/28 px a 18 px de padding de dalt */
+.card__curs { display: block; width: 100%; max-width: 190px; margin: 0 auto 12px; line-height: 0; }
+.card__curs-svg { display: block; width: 100%; height: auto; }
+.cards--courses .card--curs { padding-top: 18px; }
+@media (max-width: 560px) { .cards--courses .card--curs { padding-left: 8px; padding-right: 8px; } }

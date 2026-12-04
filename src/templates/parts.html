@@ -33,6 +33,11 @@
 <svg class="card__mini-svg" viewBox="-38 -38 76 76" aria-hidden="true" focusable="false">{% include "escenes/mini-" ~ name ~ ".html" %}</svg>
 {%- endmacro %}
 
+{# Dibuix d'una fitxa de curs (doc 68, canvi 7; viewBox 204 x 180) dins un marc arquejat amb contorn de punts, de src/templates/escenes/curs-<nom>.html. Decoratiu (aria-hidden). Un id de clipPath per curs: cada curs surt un sol cop per pàgina. #}
+{% macro curs_art(name) -%}
+<svg class="card__curs-svg" viewBox="0 0 204 180" aria-hidden="true" focusable="false"><defs><clipPath id="curs-arc-{{ name }}"><path d="M14 170V90A86 86 0 0 1 186 90V170Z"/></clipPath></defs><path d="M14 170V90A86 86 0 0 1 186 90V170Z" transform="translate(8 8)" fill="none" stroke="#e2c668" stroke-width="2.8" stroke-dasharray="3 9" stroke-linecap="round"/><g clip-path="url(#curs-arc-{{ name }})">{% include "escenes/curs-" ~ name ~ ".html" %}</g></svg>
+{%- endmacro %}
+
 {# C4 · Espai d'imatge en arc (ranura opcional): {"id", "src" (a src/img/), "alt", "w", "h", "dots"}. Només es pinta si la imatge existeix (build.py treu les que no hi són). #}
 {% macro slot(a) -%}
 {% set w = a.w %}{% set h = a.h %}{% set rx = (w / 2)|round(1) %}{% set ry = [rx, h - 40]|min %}
@@ -87,11 +92,12 @@
 {% macro cards(items, root, heading_level=3, align='center', tone='') -%}
 <ul class="cards cards--3{% if align == 'left' %} cards--left{% endif %}{% if tone == 'blue' %} cards--blue{% endif %}{% if tone == 'accent' %} cards--accent{% endif %}{% if tone == 'row' %} cards--row{% endif %}{% if tone == 'courses' %} cards--courses{% endif %}{% if tone == 'compact' %} cards--compact{% endif %}{% if tone == 'strip' %} cards--strip{% endif %}{% if tone == 'grid3' %} cards--grid3{% endif %}">
   {% for c in items %}
-  <li class="card card--course{% if c.band %} card--band{% endif %}"{% if c.id %} id="{{ c.id }}"{% endif %}>
+  <li class="card card--course{% if c.band %} card--band{% endif %}{% if c.curs %} card--curs{% endif %}"{% if c.id %} id="{{ c.id }}"{% endif %}>
     {% if c.band %}<span class="card__band">{{ band_art(c.band) }}</span>{% endif %}
     {% if c.photo %}<span class="card__photo"><img src="{{ aroot }}assets/img/{{ c.photo }}" alt="" width="320" height="320" loading="lazy" decoding="async"></span>{% endif %}
     {% if c.mini %}<span class="card__mini">{{ mini_art(c.mini) }}</span>{% endif %}
-    {% if c.icon and not c.band and not c.mini %}<span class="card__icon" aria-hidden="true">{{ icon(c.icon) }}</span>{% endif %}
+    {% if c.curs %}<span class="card__curs">{{ curs_art(c.curs) }}</span>{% endif %}
+    {% if c.icon and not c.band and not c.mini and not c.curs %}<span class="card__icon" aria-hidden="true">{{ icon(c.icon) }}</span>{% endif %}
     {% if c.badge %}<span class="card__badge">{{ c.badge }}</span>{% endif %}
     <h{{ heading_level }} class="card__title">{{ c.title }}</h{{ heading_level }}>
     {% if c.subtitle %}<p class="card__subtitle">{{ c.subtitle }}</p>{% endif %}

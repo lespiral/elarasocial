@@ -255,6 +255,8 @@ def prepare_sections(sections, where, lang="ca"):
         for it in s.get("items", []) if t in ("cards", "list") else []:
             if isinstance(it, dict) and it.get("mini") and not (SRC / "templates" / "escenes" / f"mini-{it['mini']}.html").exists():
                 errors.append(f"{where}: no trobo el mini-dibuix de targeta src/templates/escenes/mini-{it['mini']}.html")
+            if isinstance(it, dict) and it.get("curs") and not (SRC / "templates" / "escenes" / f"curs-{it['curs']}.html").exists():
+                errors.append(f"{where}: no trobo el dibuix de fitxa de curs src/templates/escenes/curs-{it['curs']}.html")
             if isinstance(it, dict) and it.get("band") and not (SRC / "templates" / "escenes" / f"band-{it['band']}.html").exists():
                 errors.append(f"{where}: no trobo l'escena de targeta src/templates/escenes/band-{it['band']}.html")
             if isinstance(it, dict) and "icon" not in it and card_icon(it.get("href"), lang):
