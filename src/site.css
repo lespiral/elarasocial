@@ -482,8 +482,7 @@ details[open] > summary .faq__caret { transform: rotate(180deg); }
 .article__body h3 { font-size: 1.2rem; margin: 1.5em 0 .5em; color: var(--blau-700); }
 .article__body > p:first-child::first-letter { float: left; font: 700 3.4em/.9 var(--font-head); color: var(--verd-fosc); margin: .06em .08em 0 0; }
 
-/* ==========================================================================
-   Més vida (novembre 2026): tipografia més clara, quadres de color, icones
+/* ===================================================================   Més vida (novembre 2026): tipografia més clara, quadres de color, icones
    i títols que es mouen en fer scroll. Mana sobre les regles de més amunt.
    - El primer paràgraf d'un text, més gran; la resta, dins d'un quadre de color.
    - **text** a data/ → negreta amb un subratllat de retolador verd.
@@ -1214,3 +1213,7 @@ a.feature__opt:hover { background: #245786; color: #fff; }
 /* A /camins/ (fitxes compactes): el dibuix, reduït a 96 px, ocupa la columna de l'esquerra en lloc de la icona (decidit amb l'Aleix el 4/12/2026) */
 .cards--compact .card--curs { grid-template-columns: 96px minmax(0, 1fr); }
 .cards--compact .card__curs { grid-row: 1 / span 3; width: 96px; margin: 0; }
+=======
+/* Enllaç de text petit sota els botons d'una secció (doc 64, canvis 5 i 6) */
+.block__small { margin: 14px 0 0; text-align: center; font-size: .95rem; }
+.block__small a { text-decoration: underline; text-underline-offset: 2px; }

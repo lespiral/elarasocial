@@ -96,6 +96,12 @@
       ],
       "buttons": [
         {
+          "text": "Mira com seria en el vostre cas",
+          "href": "https://xn--esperanaactiva-mjb.cat/centres/exemple-entitat/"
+        }
+      ],
+      "small_links": [
+        {
           "text": "Veure tots els cursos a Camins",
           "href": "https://xn--esperanaactiva-mjb.cat/"
         }
