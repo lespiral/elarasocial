@@ -253,6 +253,8 @@ def prepare_sections(sections, where, lang="ca"):
         if s.get("side_arc") and not (SRC / "img" / s["side_arc"].get("src", "-")).exists():
             s["side_arc"] = None
         for it in s.get("items", []) if t in ("cards", "list") else []:
+            if isinstance(it, dict) and it.get("curs") and not (SRC / "templates" / "escenes" / f"curs-{it['curs']}.html").exists():
+                errors.append(f"{where}: no trobo el dibuix de fitxa de curs src/templates/escenes/curs-{it['curs']}.html")
             if isinstance(it, dict) and it.get("band") and not (SRC / "templates" / "escenes" / f"band-{it['band']}.html").exists():
                 errors.append(f"{where}: no trobo l'escena de targeta src/templates/escenes/band-{it['band']}.html")
             if isinstance(it, dict) and "icon" not in it and card_icon(it.get("href"), lang):
