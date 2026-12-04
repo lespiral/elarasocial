@@ -1201,3 +1201,6 @@ a.feature__opt:hover { background: #245786; color: #fff; }
 .card__curs-svg { display: block; width: 100%; height: auto; }
 .cards--courses .card--curs { padding-top: 18px; }
 @media (max-width: 560px) { .cards--courses .card--curs { padding-left: 8px; padding-right: 8px; } }
+/* A /camins/ (fitxes compactes): el dibuix, reduït a 96 px, ocupa la columna de l'esquerra en lloc de la icona (decidit amb l'Aleix el 4/12/2026) */
+.cards--compact .card--curs { grid-template-columns: 96px minmax(0, 1fr); }
+.cards--compact .card__curs { grid-row: 1 / span 3; width: 96px; margin: 0; }
