@@ -370,6 +370,10 @@ def load_lang(lang):
     pgs = []
     for f in sorted((d / "pages").glob("*.json")):
         p = json.loads(f.read_text(encoding="utf-8"))
+        # "despublicada": true → la pàgina es queda al repositori (font i dades) però no es genera ni surt al sitemap;
+        # per tornar-la a publicar, n'hi ha prou amb treure la clau
+        if p.get("despublicada"):
+            continue
         # Adreces amb subcarpeta (p. ex. /entitats/camins/): el fitxer porta «--» en lloc de «/» (entitats--camins.json)
         p.setdefault("slug", f.stem.replace("--", "/"))
         if p["slug"] != f.stem.replace("--", "/"):
