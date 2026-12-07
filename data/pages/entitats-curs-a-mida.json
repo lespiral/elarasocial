@@ -39,39 +39,135 @@
       "mod": "pills"
     },
     {
-      "type": "note",
-      "style": "care",
-      "band": "sol",
+      "type": "compare",
+      "band": "white",
       "id": "que-no-es",
       "title": "En què es diferencia del curs gratuït",
-      "paragraphs": [
-        "No és el curs gratuït de Camins amb el vostre logotip. És un curs nou i separat, amb vídeos nous i textos propis."
+      "intro": "El curs gratuït és per a qualsevol persona. El curs a mida és només per a les vostres.",
+      "columns": [
+        {
+          "tag": "Per a tothom",
+          "title": "Curs gratuït de Camins",
+          "rows": [
+            [
+              "Vídeos",
+              "Els de Camins, iguals per a tothom."
+            ],
+            [
+              "Textos",
+              "Els de Camins."
+            ],
+            [
+              "Recursos",
+              "Els oberts de Camins."
+            ],
+            [
+              "Qui el fa",
+              "Camins, ja fet i publicat."
+            ],
+            [
+              "Preu",
+              "Gratuït."
+            ]
+          ]
+        },
+        {
+          "tag": "Per a la vostra institució",
+          "title": "Curs a mida",
+          "on": true,
+          "rows": [
+            [
+              "Vídeos",
+              "Vídeos nous, gravats per a la vostra institució."
+            ],
+            [
+              "Textos",
+              "Textos propis, escrits amb vosaltres."
+            ],
+            [
+              "Recursos",
+              "Enllaços als vostres recursos i serveis."
+            ],
+            [
+              "Qui el fa",
+              "Ho fem junts: vosaltres ens expliqueu, nosaltres ho preparem."
+            ],
+            [
+              "Preu",
+              "A mida. Es demana pressupost."
+            ]
+          ]
+        }
       ],
-      "mod": "vline"
+      "after": [
+        "No és el curs gratuït de Camins amb el vostre logotip. És un curs nou i separat, amb vídeos nous i textos propis."
+      ]
     },
     {
       "type": "steps",
-      "band": "cream",
+      "band": "salvia",
       "id": "com-es-treballa",
-      "title": "Com es treballa",
+      "title": "Com es treballa, pas a pas",
+      "paragraphs": [
+        "Cinc passos. A cadascun, us diem què fem nosaltres i què us demanem a vosaltres."
+      ],
+      "you_label": "Vosaltres",
+      "we_label": "Nosaltres",
       "items": [
         {
-          "title": "Conversa"
+          "title": "Conversa",
+          "you": "Ens expliqueu a qui va dirigit i què necessiteu.",
+          "we": "Escoltem i us diem si hi encaixem."
         },
         {
-          "title": "Pressupost a mida"
+          "title": "Pressupost a mida",
+          "you": "Valideu el que us proposem.",
+          "we": "Us enviem un pressupost clar, sense sorpreses."
         },
         {
-          "title": "Guió i gravació"
+          "title": "Guió i gravació",
+          "you": "Ens passeu els recursos i reviseu el guió.",
+          "we": "Escrivim el guió i gravem els vídeos."
         },
         {
-          "title": "Muntatge i revisió conjunta"
+          "title": "Muntatge i revisió conjunta",
+          "you": "Mireu el curs i ens digueu què canviaríeu.",
+          "we": "Muntem el curs i hi fem els canvis."
         },
         {
-          "title": "Publicació i seguiment"
+          "title": "Publicació i seguiment",
+          "you": "Compartiu l'accés amb les vostres persones.",
+          "we": "Publiquem el curs i us acompanyem després."
         }
-      ],
-      "mod": "dotline"
+      ]
+    },
+    {
+      "type": "tilecards",
+      "band": "cream",
+      "id": "que-rebreu",
+      "title": "Què rebreu",
+      "items": [
+        {
+          "icon": "users",
+          "title": "Un curs separat, a Thinkific.",
+          "text": "Només hi accedeixen les persones que vosaltres convideu."
+        },
+        {
+          "icon": "sparkle",
+          "title": "Vídeos nous.",
+          "text": "Gravats per a la vostra institució."
+        },
+        {
+          "icon": "file-text",
+          "title": "Textos propis.",
+          "text": "Amb el to i les paraules de la vostra institució."
+        },
+        {
+          "icon": "signpost",
+          "title": "Els vostres recursos.",
+          "text": "Enllaços als serveis, telèfons i recursos que ja teniu."
+        }
+      ]
     },
     {
       "type": "text",
@@ -80,6 +176,16 @@
       "title": "Preu",
       "paragraphs": [
         "Es pressuposta com a encàrrec. El preu el concretem a la primera conversa, després d'escoltar què necessiteu."
+      ],
+      "buttons": [
+        {
+          "text": "Demana pressupost",
+          "href": "#pressupost"
+        },
+        {
+          "text": "Només voleu una pàgina pròpia? Centre col·laborador",
+          "href": "entitats-centre-colaborador"
+        }
       ]
     },
     {

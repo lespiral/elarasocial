@@ -15,6 +15,34 @@
   ],
   "sections": [
     {
+      "type": "preview",
+      "band": "white",
+      "id": "mira-com-seria",
+      "title": "Mira cómo sería en vuestro caso",
+      "paragraphs": [
+        "Esta es la página que verían las personas que llegan desde vuestro espacio: una bienvenida corta, una práctica guiada y una ruta a pie que sale de vuestra puerta."
+      ],
+      "small": "Es un ejemplo de formato: ninguna entidad colabora todavía. El texto y la ruta los adaptamos a vuestro espacio.",
+      "button": {
+        "text": "Mira cómo sería en vuestro caso",
+        "href": "https://esperanzaactiva.org/centros/ejemplo-entidad/"
+      },
+      "button_note": "Se abre en Caminos de Esperanza",
+      "preview": {
+        "alt": "Previsualización de la página de ejemplo de un centro en Caminos de Esperanza",
+        "ribbon_label": "Ejemplo de formato:",
+        "ribbon_text": "es la página que vería una persona a quien el espacio le comparte el enlace.",
+        "kicker": "Una propuesta del Espacio",
+        "title": "Una práctica, una caminata, un pequeño paso",
+        "lead": "Escucha una práctica guiada, camina una ruta cerca y da un pequeño paso posible.",
+        "small": "Gratis y a tu ritmo.",
+        "route_kicker": "Ruta de ejemplo",
+        "route_title": "Una caminata que sale del Espacio",
+        "route_name": "Ruta 1: L'Espiral del Prat",
+        "route_meta": "Ruta circular · 1,29 km · 16–20 min caminando"
+      }
+    },
+    {
       "type": "gains",
       "band": "salvia",
       "id": "ganais-pedimos",
@@ -34,6 +62,37 @@
           "Que no sustituya ninguna atención que ya hacéis."
         ]
       }
+    },
+    {
+      "type": "flow",
+      "band": "cream",
+      "id": "com-ho-viuria",
+      "title": "Cómo lo viviría una persona de vuestro espacio",
+      "animated": true,
+      "items": [
+        {
+          "icon": "signpost",
+          "title": "Ve el cartel con QR",
+          "text": "En vuestro espacio, allí donde lo coloquéis."
+        },
+        {
+          "icon": "globe",
+          "title": "Abre la página de vuestro espacio",
+          "text": "Allí encuentra una bienvenida corta, los cursos y las rutas."
+        },
+        {
+          "icon": "headphones",
+          "title": "Hace la práctica",
+          "text": "Una práctica guiada corta, a su ritmo."
+        },
+        {
+          "icon": "person-simple-walk",
+          "title": "Camina desde vuestra puerta",
+          "text": "La ruta sale de vuestro espacio, a pie y a su ritmo."
+        }
+      ],
+      "escena": "sector-cami",
+      "sector": "collectius"
     },
     {
       "type": "text",

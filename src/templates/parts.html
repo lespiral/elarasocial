@@ -215,9 +215,10 @@
 {%- endmacro %}
 
 {# Passos numerats: [{"title", "text"}] #}
-{% macro steps(items) -%}
+{% macro steps(items, you_label=none, we_label=none) -%}
+{# Passos amb "you" i "we" (Vosaltres / Nosaltres): cada pas porta dues caixes, una amb el que fan ells i una amb el que fem nosaltres #}
 <ol class="nsteps">
-  {% for it in items %}<li class="nstep"><span class="nstep__n" aria-hidden="true">{{ loop.index }}</span><span class="nstep__b"><strong class="nstep__t">{{ it.title }}</strong>{% if it.text %}<span class="nstep__d">{{ it.text }}</span>{% endif %}</span></li>{% endfor %}
+  {% for it in items %}<li class="nstep{% if it.you %} nstep--duo{% endif %}"><span class="nstep__n" aria-hidden="true">{{ loop.index }}</span><span class="nstep__b"><strong class="nstep__t">{{ it.title }}</strong>{% if it.text %}<span class="nstep__d">{{ it.text }}</span>{% endif %}{% if it.you %}<span class="duo"><span class="duo__b duo__b--you"><strong class="duo__l">{{ you_label }}</strong><span>{{ it.you }}</span></span><span class="duo__b duo__b--we"><strong class="duo__l">{{ we_label }}</strong><span>{{ it.we }}</span></span></span>{% endif %}</span></li>{% endfor %}
 </ol>
 {%- endmacro %}
 
@@ -392,7 +393,7 @@
       {{ doors(s["items"], root) }}
     {% elif s.type == 'steps' %}
       {% if s.paragraphs %}<div class="prose prose--before">{% for p in s.paragraphs %}<p>{{ p }}</p>{% endfor %}</div>{% endif %}
-      {{ steps(s["items"]) }}
+      {{ steps(s["items"], s.you_label, s.we_label) }}
       {% for p in s.after or [] %}<p class="nsteps__after">{{ p }}</p>{% endfor %}
     {% elif s.type == 'formats' %}
       {# Cada format amb la seva escena (infografia "metafora"). Portada: a mòbil es plega (el primer, obert); a l'ordinador, tot obert (site.js).
@@ -498,6 +499,52 @@
         {% for it in s["items"] %}<li class="flow__i"><span class="flow__ic" aria-hidden="true">{{ icon(it.icon) }}</span><strong class="flow__t">{{ it.title }}</strong>{% if it.text %}<span class="flow__d">{{ it.text }}</span>{% endif %}{% if it.link %}<a class="flow__go" href="{{ link_href(it.link.href, root) }}">{{ it.link.text }}</a>{% endif %}</li>{% endfor %}
       </ol>
       {% for p in s.after or [] %}<p class="nsteps__after">{{ p }}</p>{% endfor %}
+    {% elif s.type == 'preview' %}
+      {# "Mira com seria" (doc 71): text i botó a l'esquerra; a la dreta, una previsualització de la pàgina d'exemple feta amb els seus textos reals ("preview"), sense captura.
+         "preview": {"alt", "ribbon_label", "ribbon_text", "kicker", "title", "lead", "small", "route_kicker", "route_title", "route_name", "route_meta"} #}
+      {% set pv = s.preview %}
+      <div class="preview">
+        <div class="preview__t">
+          {% for p in s.paragraphs or [] %}<p class="preview__p">{{ p }}</p>{% endfor %}
+          {% if s.small %}<p class="preview__small">{{ s.small }}</p>{% endif %}
+          <p class="block__actions"><a class="btn btn--primary" href="{{ s.button.href }}" target="_blank" rel="noopener">{{ s.button.text }} {{ icon('external') }}</a></p>
+          {% if s.button_note %}<p class="preview__note">{{ s.button_note }}</p>{% endif %}
+        </div>
+        <figure class="preview__fig" role="img" aria-label="{{ pv.alt }}">
+          <div class="shot" aria-hidden="true">
+            <div class="shot__bar"><span></span><span></span><span></span><i></i></div>
+            <p class="shot__ribbon"><strong>{{ pv.ribbon_label }}</strong> {{ pv.ribbon_text }}</p>
+            <div class="shot__hero">
+              <p class="shot__kicker">{{ pv.kicker }}</p>
+              <p class="shot__title">{{ pv.title }}</p>
+              <p class="shot__lead">{{ pv.lead }}</p>
+              <p class="shot__small">{{ pv.small }}</p>
+            </div>
+            <div class="shot__route">
+              <p class="shot__rk">{{ pv.route_kicker }}</p>
+              <p class="shot__rt">{{ pv.route_title }}</p>
+              <p class="shot__rm"><strong>{{ pv.route_name }}</strong><br>{{ pv.route_meta }}</p>
+            </div>
+          </div>
+        </figure>
+      </div>
+    {% elif s.type == 'compare' %}
+      {# Comparació de dues columnes (doc 71): "columns": [{"tag", "title", "rows": [[etiqueta, valor]], "on": true}] i "after": línia petita sota les targetes #}
+      <div class="compare">
+        {% for c in s.columns %}
+        <article class="compare__c{% if c.on %} compare__c--on{% endif %}">
+          <p class="compare__tag">{{ c.tag }}</p>
+          <h3 class="compare__t">{{ c.title }}</h3>
+          <dl class="compare__rows">{% for k, v in c.rows %}<div><dt>{{ k }}</dt><dd>{{ v }}</dd></div>{% endfor %}</dl>
+        </article>
+        {% endfor %}
+      </div>
+      {% for p in s.after or [] %}<p class="nsteps__after">{{ p }}</p>{% endfor %}
+    {% elif s.type == 'tilecards' %}
+      {# Targetes amb icona en cercle, de dues columnes: "items": [{"icon", "title", "text"}] #}
+      <ul class="tiles tiles--2 tiles--cards">
+        {% for i in s["items"] %}<li class="tile"><span class="tile__i" aria-hidden="true">{{ icon(i.icon) }}</span><span class="tile__t"><strong>{{ i.title }}</strong> {{ i.text }}</span></li>{% endfor %}
+      </ul>
     {% elif s.type == 'gains' %}
       {# Dues columnes: "gain" (què hi guanyeu) i "ask" (què us demanem), cada una amb "title" i "items" #}
       <div class="gains">

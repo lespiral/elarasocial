@@ -39,39 +39,135 @@
       "mod": "pills"
     },
     {
-      "type": "note",
-      "style": "care",
-      "band": "sol",
+      "type": "compare",
+      "band": "white",
       "id": "que-no-es",
       "title": "En qué se diferencia del curso gratuito",
-      "paragraphs": [
-        "No es el curso gratuito de Camins con vuestro logotipo. Es un curso nuevo y separado, con vídeos nuevos y textos propios."
+      "intro": "El curso gratuito es para cualquier persona. El curso a medida es solo para las vuestras.",
+      "columns": [
+        {
+          "tag": "Para todos",
+          "title": "Curso gratuito de Camins",
+          "rows": [
+            [
+              "Vídeos",
+              "Los de Camins, iguales para todos."
+            ],
+            [
+              "Textos",
+              "Los de Camins."
+            ],
+            [
+              "Recursos",
+              "Los abiertos de Camins."
+            ],
+            [
+              "Quién lo hace",
+              "Camins, ya hecho y publicado."
+            ],
+            [
+              "Precio",
+              "Gratuito."
+            ]
+          ]
+        },
+        {
+          "tag": "Para vuestra institución",
+          "title": "Curso a medida",
+          "on": true,
+          "rows": [
+            [
+              "Vídeos",
+              "Vídeos nuevos, grabados para vuestra institución."
+            ],
+            [
+              "Textos",
+              "Textos propios, escritos con vosotros."
+            ],
+            [
+              "Recursos",
+              "Enlaces a vuestros recursos y servicios."
+            ],
+            [
+              "Quién lo hace",
+              "Lo hacemos juntos: vosotros nos contáis, nosotros lo preparamos."
+            ],
+            [
+              "Precio",
+              "A medida. Se pide presupuesto."
+            ]
+          ]
+        }
       ],
-      "mod": "vline"
+      "after": [
+        "No es el curso gratuito de Camins con vuestro logotipo. Es un curso nuevo y separado, con vídeos nuevos y textos propios."
+      ]
     },
     {
       "type": "steps",
-      "band": "cream",
+      "band": "salvia",
       "id": "com-es-treballa",
-      "title": "Cómo se trabaja",
+      "title": "Cómo se trabaja, paso a paso",
+      "paragraphs": [
+        "Cinco pasos. En cada uno, os decimos qué hacemos nosotros y qué os pedimos a vosotros."
+      ],
+      "you_label": "Vosotros",
+      "we_label": "Nosotros",
       "items": [
         {
-          "title": "Conversación"
+          "title": "Conversación",
+          "you": "Nos contáis a quién va dirigido y qué necesitáis.",
+          "we": "Escuchamos y os decimos si encajamos."
         },
         {
-          "title": "Presupuesto a medida"
+          "title": "Presupuesto a medida",
+          "you": "Validáis lo que os proponemos.",
+          "we": "Os enviamos un presupuesto claro, sin sorpresas."
         },
         {
-          "title": "Guion y grabación"
+          "title": "Guion y grabación",
+          "you": "Nos pasáis los recursos y revisáis el guion.",
+          "we": "Escribimos el guion y grabamos los vídeos."
         },
         {
-          "title": "Montaje y revisión conjunta"
+          "title": "Montaje y revisión conjunta",
+          "you": "Miráis el curso y nos decís qué cambiaríais.",
+          "we": "Montamos el curso y hacemos los cambios."
         },
         {
-          "title": "Publicación y seguimiento"
+          "title": "Publicación y seguimiento",
+          "you": "Compartís el acceso con vuestras personas.",
+          "we": "Publicamos el curso y os acompañamos después."
         }
-      ],
-      "mod": "dotline"
+      ]
+    },
+    {
+      "type": "tilecards",
+      "band": "cream",
+      "id": "que-rebreu",
+      "title": "Qué recibiréis",
+      "items": [
+        {
+          "icon": "users",
+          "title": "Un curso aparte, en Thinkific.",
+          "text": "Solo acceden las personas que vosotros invitéis."
+        },
+        {
+          "icon": "sparkle",
+          "title": "Vídeos nuevos.",
+          "text": "Grabados para vuestra institución."
+        },
+        {
+          "icon": "file-text",
+          "title": "Textos propios.",
+          "text": "Con el tono y las palabras de vuestra institución."
+        },
+        {
+          "icon": "signpost",
+          "title": "Vuestros recursos.",
+          "text": "Enlaces a los servicios, teléfonos y recursos que ya tenéis."
+        }
+      ]
     },
     {
       "type": "text",
@@ -80,6 +176,16 @@
       "title": "Precio",
       "paragraphs": [
         "Se presupuesta como encargo. El precio lo concretamos en la primera conversación, después de escuchar lo que necesitáis."
+      ],
+      "buttons": [
+        {
+          "text": "Pide presupuesto",
+          "href": "#pressupost"
+        },
+        {
+          "text": "¿Solo queréis una página propia? Centro colaborador",
+          "href": "entidades-centro-colaborador"
+        }
       ]
     },
     {
