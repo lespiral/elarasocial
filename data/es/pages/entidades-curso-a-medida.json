@@ -47,23 +47,23 @@
       "columns": [
         {
           "tag": "Para todos",
-          "title": "Curso gratuito de Camins",
+          "title": "Curso gratuito de Caminos de Esperanza",
           "rows": [
             [
               "Vídeos",
-              "Los de Camins, iguales para todos."
+              "Los de Caminos de Esperanza, iguales para todos."
             ],
             [
               "Textos",
-              "Los de Camins."
+              "Los de Caminos de Esperanza."
             ],
             [
               "Recursos",
-              "Los abiertos de Camins."
+              "Los abiertos de Caminos de Esperanza."
             ],
             [
               "Quién lo hace",
-              "Camins, ya hecho y publicado."
+              "Caminos de Esperanza, ya hecho y publicado."
             ],
             [
               "Precio",
@@ -100,7 +100,7 @@
         }
       ],
       "after": [
-        "No es el curso gratuito de Camins con vuestro logotipo. Es un curso nuevo y separado, con vídeos nuevos y textos propios."
+        "No es el curso gratuito de Caminos de Esperanza con vuestro logotipo. Es un curso nuevo y separado, con vídeos nuevos y textos propios."
       ]
     },
     {
@@ -208,7 +208,7 @@
       "buttons": [
         {
           "text": "Escribir por WhatsApp",
-          "href": "https://wa.me/34672863202?text=Hola%2C%20soy%20de%20una%20instituci%C3%B3n%20y%20me%20interesa%20un%20curso%20a%20medida%20de%20Camins%20d%27Esperan%C3%A7a."
+          "href": "https://wa.me/34672863202?text=Hola%2C%20soy%20de%20una%20instituci%C3%B3n%20y%20me%20interesa%20un%20curso%20a%20medida%20de%20Caminos%20de%20Esperanza."
         },
         {
           "text": "Escribir un correo",

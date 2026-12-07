@@ -131,7 +131,7 @@
           "title": "L'Espiral del Prat",
           "text": "Una caminata de 1,29 km que sale de la puerta del espacio.",
           "href": "https://esperanzaactiva.org/",
-          "button": "Ver las rutas en Camins d'Esperança"
+          "button": "Ver las rutas en Caminos de Esperanza"
         }
       ]
     },
@@ -226,11 +226,11 @@
       "buttons": [
         {
           "text": "Escribir por WhatsApp",
-          "href": "https://wa.me/34672863202?text=Hola%2C%20soy%20de%20una%20administraci%C3%B3n%20o%20servicio%20p%C3%BAblico%20y%20me%20interesa%20Camins%20d%27Esperan%C3%A7a."
+          "href": "https://wa.me/34672863202?text=Hola%2C%20soy%20de%20una%20administraci%C3%B3n%20o%20servicio%20p%C3%BAblico%20y%20me%20interesa%20Caminos%20de%20Esperanza."
         },
         {
           "text": "Escribir un correo",
-          "href": "mailto:esperanza.activa@elarasocial.com?subject=Camins%20para%20administraciones%20y%20servicios%20p%C3%BAblicos",
+          "href": "mailto:esperanza.activa@elarasocial.com?subject=Caminos%20para%20administraciones%20y%20servicios%20p%C3%BAblicos",
           "aria": "Escribir un correo (abre un correo)"
         },
         {

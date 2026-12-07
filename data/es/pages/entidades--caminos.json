@@ -1,6 +1,6 @@
 {
   "title": "Un recurso gratuito para recomendar a las personas que atendéis",
-  "kicker": "Camins d'Esperança para entidades",
+  "kicker": "Caminos de Esperanza para entidades",
   "lead": "Cursos en línea gratuitos y caminatas que salen de la puerta de vuestro espacio. Vosotros solo orientáis; cada persona lo hace a su ritmo.",
   "description": "Cursos en línea gratuitos y caminatas que salen de la puerta de vuestro espacio. Vosotros solo orientáis; cada persona lo hace a su ritmo.",
   "section": "entidades",
@@ -60,7 +60,7 @@
         {
           "icon": "seal-check",
           "title": "1. Centro colaborador",
-          "text": "Página propia en Camins d'Esperança. El coste lo concretamos en la primera conversación.",
+          "text": "Página propia en Caminos de Esperanza. El coste lo concretamos en la primera conversación.",
           "href": "entidades-centro-colaborador",
           "button": "Ver cómo funciona",
           "id": "centro-colaborador"
