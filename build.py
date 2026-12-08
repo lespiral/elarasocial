@@ -620,6 +620,9 @@ OUT.mkdir()
 pending = 0
 for lang, L in LANG.items():
     pre = LANGS[lang]["prefix"]
+    if L["home"].get("head_photo"):
+        check_photo(L["home"]["head_photo"], f"data/{pre}site.json (home, head_photo)")
+        REPLACED.add(f"escenes/arc-{L['home'].get('arc', 'hero')}.html")
     pending += len(PENDENT.findall(render("home.html", pre.rstrip("/"), lang, "", section="", h=L["home"])))
     for p in L["pages"]:
         pending += len(PENDENT.findall(render("page.html", pre + p["slug"], lang, p["slug"], section=p.get("section", p["slug"]), page_title=p["title"], page_description=p.get("description") or p.get("lead"), page=p)))

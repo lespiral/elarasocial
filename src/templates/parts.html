@@ -100,12 +100,13 @@
 {% macro cards(items, root, heading_level=3, align='center', tone='') -%}
 <ul class="cards cards--3{% if align == 'left' %} cards--left{% endif %}{% if tone == 'blue' %} cards--blue{% endif %}{% if tone == 'accent' %} cards--accent{% endif %}{% if tone == 'row' %} cards--row{% endif %}{% if tone == 'courses' %} cards--courses{% endif %}{% if tone == 'compact' %} cards--compact{% endif %}{% if tone == 'strip' %} cards--strip{% endif %}{% if tone == 'grid3' %} cards--grid3{% endif %}">
   {% for c in items %}
-  <li class="card card--course{% if c.band %} card--band{% endif %}{% if c.curs %} card--curs{% endif %}{% if c.img and c.curs %} card--cphoto{% endif %}"{% if c.id %} id="{{ c.id }}"{% endif %}>
+  <li class="card card--course{% if c.band %} card--band{% endif %}{% if c.curs %} card--curs{% endif %}{% if c.img and c.curs %} card--cphoto{% endif %}{% if c.img and not c.band and not c.curs %} card--pic{% endif %}"{% if c.id %} id="{{ c.id }}"{% endif %}>
     {% if c.band %}<span class="card__band{% if c.img %} card__band--photo{% endif %}">{% if c.img %}{{ foto(c.img, '(max-width: 560px) 92vw, 420px') }}{% else %}{{ band_art(c.band) }}{% endif %}</span>{% endif %}
     {% if c.photo %}<span class="card__photo"><img src="{{ aroot }}assets/img/{{ c.photo }}" alt="" width="320" height="320" loading="lazy" decoding="async"></span>{% endif %}
     {% if c.mini %}<span class="card__mini">{{ mini_art(c.mini) }}</span>{% endif %}
     {% if c.curs %}<span class="card__curs{% if c.img %} card__curs--photo{% endif %}">{% if c.img %}{{ foto(c.img, '(max-width: 560px) 92vw, (max-width: 899px) 46vw, 280px') }}{% else %}{{ curs_art(c.curs) }}{% endif %}</span>{% endif %}
-    {% if c.icon and not c.band and not c.mini and not c.curs %}<span class="card__icon" aria-hidden="true">{{ icon(c.icon) }}</span>{% endif %}
+    {% if c.img and not c.band and not c.curs %}<span class="card__pic">{{ foto(c.img, '(max-width: 560px) 92vw, (max-width: 899px) 46vw, 380px') }}</span>{% endif %}
+    {% if c.icon and not c.band and not c.mini and not c.curs and not c.img %}<span class="card__icon" aria-hidden="true">{{ icon(c.icon) }}</span>{% endif %}
     {% if c.badge %}<span class="card__badge">{{ c.badge }}</span>{% endif %}
     <h{{ heading_level }} class="card__title">{{ c.title }}</h{{ heading_level }}>
     {% if c.subtitle %}<p class="card__subtitle">{{ c.subtitle }}</p>{% endif %}

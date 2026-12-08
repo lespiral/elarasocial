@@ -79,6 +79,7 @@
       "items": [
         {
           "icon": "users-three",
+          "img": {"src": "elara-que-fem-persones-grups", "alt": "Una dona parlant amb auriculars davant d’un portàtil, en una habitació amb abrics penjats"},
           "title": "Per a persones i grups",
           "paragraphs": [
             "Et pesa la responsabilitat o has perdut el sentit del que fas?",
@@ -89,6 +90,7 @@
         },
         {
           "icon": "buildings",
+          "img": {"src": "elara-que-fem-equips", "alt": "Cinc persones d’un equip treballant al voltant d’una taula en un despatx"},
           "title": "Per a equips i organitzacions",
           "paragraphs": [
             "Sentiu que la inèrcia us desgasta?",
@@ -99,6 +101,7 @@
         },
         {
           "icon": "tree",
+          "img": {"src": "elara-que-fem-comunitat", "alt": "Una dona parla davant d’un grup de persones assegudes en una sala de barri"},
           "title": "Per a la comunitat",
           "paragraphs": [
             "Voleu teixir xarxes de suport en un món cada cop més fragmentat?",

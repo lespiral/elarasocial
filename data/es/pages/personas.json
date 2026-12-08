@@ -97,6 +97,7 @@
       "items": [
         {
           "icon": "lifebuoy",
+          "img": {"src": "elara-persones-seguretat-relacional", "alt": "Dos mujeres conversando sentadas en la escalera de un bloque de pisos, al atardecer"},
           "title": "Seguridad relacional",
           "paragraphs": [
             "Aquí puedes quitarte la máscara.",
@@ -105,6 +106,7 @@
         },
         {
           "icon": "tree",
+          "img": {"src": "elara-persones-arrelament", "alt": "Dos personas observando una plantación de alcachofas en un camino de tierra"},
           "title": "Arraigo",
           "paragraphs": [
             "Todo está conectado: tu mente, tu cuerpo y el lugar donde vives.",
@@ -113,6 +115,7 @@
         },
         {
           "icon": "sneaker",
+          "img": {"src": "elara-persones-accio-conscient", "alt": "Un grupo de personas limpiando la orilla de un río"},
           "title": "Acción consciente",
           "paragraphs": [
             "Te acompañamos a moverte, y a hacerlo con otras personas.",

@@ -44,5 +44,6 @@
       "band": "salvia"
     }
   ],
-  "arc": "e-contacte"
+  "arc": "e-contacte",
+  "head_photo": {"src": "elara-contacte-capcalera-v2", "alt": "Una dona asseguda en un sofà mira el mòbil, a punt d’escriure un missatge"}
 }

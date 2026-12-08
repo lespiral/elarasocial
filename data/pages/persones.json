@@ -96,6 +96,7 @@
       "items": [
         {
           "icon": "lifebuoy",
+          "img": {"src": "elara-persones-seguretat-relacional", "alt": "Dues dones conversant assegudes a l’escala d’un bloc de pisos, al vespre"},
           "title": "Seguretat relacional",
           "paragraphs": [
             "Aquí pots treure't la màscara.",
@@ -104,6 +105,7 @@
         },
         {
           "icon": "tree",
+          "img": {"src": "elara-persones-arrelament", "alt": "Dues persones observant una plantació d’alcachofes en un camí de terra"},
           "title": "Arrelament",
           "paragraphs": [
             "Tot està connectat: la teva ment, el teu cos i el lloc on vius.",
@@ -112,6 +114,7 @@
         },
         {
           "icon": "sneaker",
+          "img": {"src": "elara-persones-accio-conscient", "alt": "Un grup de persones netejant la vora d’un riu"},
           "title": "Acció conscient",
           "paragraphs": [
             "T'acompanyem a moure't, i a fer-ho amb altres persones.",

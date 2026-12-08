@@ -9,5 +9,6 @@
       "id": "llista"
     }
   ],
-  "arc": "e-articles"
+  "arc": "e-articles",
+  "head_photo": {"src": "elara-articles-capcalera-v2", "alt": "Un home assegut a la taula d’una cuina, llegint en un portàtil amb la mà a la galta"}
 }

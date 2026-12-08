@@ -1299,3 +1299,22 @@ a.feature__opt:hover { background: #245786; color: #fff; }
 }
 /* /entitats/: les 4 targetes amb banda de foto, en 2 × 2 a l'escriptori (doc 75, apartat 3) */
 @media (min-width: 900px) { .cards--accent:has(.card__band--photo):has(> .card:nth-child(4)) { grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 940px; margin-inline: auto; } }
+
+/* Fotos realistes (doc 77, 8/12/2026) */
+/* Portada: la foto al lloc de l'arc; a la dreta (16:10) a l'escriptori, a sobre del text al mòbil */
+.hero--home .hero__in:has(.hero__photo) { grid-template-columns: minmax(0, 1fr) minmax(0, 46%); column-gap: clamp(28px, 5vw, 64px); align-items: center; max-width: 1140px; }
+.hero--home .hero__in:has(.hero__photo) > :not(.hero__photo) { grid-column: 1; }
+.hero__photo { grid-column: 2; grid-row: 1 / span 6; align-self: center; width: 100%; aspect-ratio: 16 / 10; border-radius: 16px; overflow: hidden; box-shadow: 0 14px 30px rgba(0, 0, 0, .28); background: var(--blau-700); line-height: 0; }
+@media (max-width: 760px) {
+  .hero--home .hero__in:has(.hero__photo) { grid-template-columns: minmax(0, 1fr); }
+  .hero--home .hero__in:has(.hero__photo) > :not(.hero__photo) { grid-column: 1; }
+  .hero__photo { grid-column: 1; grid-row: auto; order: -1; margin-bottom: 22px; }
+}
+
+/* «Què ens mou?» (/persones/) i «Un mateix camí» (/que-fem/): foto 16:10 a dalt de la targeta, tocant les vores, en lloc de la icona; targeta blanca amb vora superior verda */
+.card--course.card--pic { padding: 0 26px 26px; overflow: hidden; border-top: 3px solid var(--verd); }
+.card__pic { display: block; align-self: stretch; width: calc(100% + 52px); margin: 0 -26px 22px; aspect-ratio: 16 / 10; line-height: 0; background: var(--blau-100); }
+.cards--blue .card--course.card--pic { background: var(--paper); border-color: var(--line); border-top-color: var(--verd); color: var(--ink); }
+.cards--blue .card--pic .card__title { color: var(--blau-800); }
+.cards--blue .card--pic .card__text, .cards--blue .card--pic.card--course p { color: var(--ink); }
+@media (max-width: 560px) { .card--course.card--pic { padding: 0 20px 22px; } .card__pic { width: calc(100% + 40px); margin: 0 -20px 18px; } }

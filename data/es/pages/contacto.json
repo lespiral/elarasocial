@@ -45,5 +45,6 @@
       "band": "salvia"
     }
   ],
-  "arc": "e-contacte"
+  "arc": "e-contacte",
+  "head_photo": {"src": "elara-contacte-capcalera-v2", "alt": "Una mujer sentada en un sofá mira el móvil, a punto de escribir un mensaje"}
 }

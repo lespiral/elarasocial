@@ -411,7 +411,8 @@
         ]
       }
     ],
-    "arc": "hero"
+    "arc": "hero",
+    "head_photo": {"src": "elara-inici-capcalera-v2", "alt": "Una dona s’atura a la vora d’una plaça de barri mentre un grup de veïns munta cadires i una taula davant d’un centre cívic", "pos": "left center"}
   },
   "reviews": {
     "title": "Excel·lent",

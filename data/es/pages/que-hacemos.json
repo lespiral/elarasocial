@@ -80,6 +80,7 @@
       "items": [
         {
           "icon": "users-three",
+          "img": {"src": "elara-que-fem-persones-grups", "alt": "Una mujer hablando con auriculares delante de un portátil, en una habitación con abrigos colgados"},
           "title": "Para personas y grupos",
           "paragraphs": [
             "¿Te pesa la responsabilidad o has perdido el sentido de lo que haces?",
@@ -90,6 +91,7 @@
         },
         {
           "icon": "buildings",
+          "img": {"src": "elara-que-fem-equips", "alt": "Cinco personas de un equipo trabajando alrededor de una mesa en un despacho"},
           "title": "Para equipos y organizaciones",
           "paragraphs": [
             "¿Sentís que la inercia os desgasta?",
@@ -100,6 +102,7 @@
         },
         {
           "icon": "tree",
+          "img": {"src": "elara-que-fem-comunitat", "alt": "Una mujer habla delante de un grupo de personas sentadas en una sala de barrio"},
           "title": "Para la comunidad",
           "paragraphs": [
             "¿Queréis tejer redes de apoyo en un mundo cada vez más fragmentado?",

@@ -10,5 +10,6 @@
       "id": "lista"
     }
   ],
-  "arc": "e-articles"
+  "arc": "e-articles",
+  "head_photo": {"src": "elara-articles-capcalera-v2", "alt": "Un hombre sentado a la mesa de una cocina, leyendo en un portátil con la mano en la mejilla"}
 }

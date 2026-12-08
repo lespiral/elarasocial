@@ -67,6 +67,24 @@
    960
   ]
  },
+ "elara-articles-capcalera-v2": {
+  "h": 900,
+  "w": 1600,
+  "widths": [
+   480,
+   960,
+   1600
+  ]
+ },
+ "elara-contacte-capcalera-v2": {
+  "h": 900,
+  "w": 1600,
+  "widths": [
+   480,
+   960,
+   1600
+  ]
+ },
  "elara-entitats-bloqueig-v2": {
   "h": 536,
   "w": 960,
@@ -108,6 +126,31 @@
    960
   ]
  },
+ "elara-inici-capcalera-v2": {
+  "h": 900,
+  "w": 1600,
+  "widths": [
+   480,
+   960,
+   1600
+  ]
+ },
+ "elara-persones-accio-conscient": {
+  "h": 540,
+  "w": 960,
+  "widths": [
+   480,
+   960
+  ]
+ },
+ "elara-persones-arrelament": {
+  "h": 540,
+  "w": 960,
+  "widths": [
+   480,
+   960
+  ]
+ },
  "elara-persones-bloqueig": {
   "h": 536,
   "w": 960,
@@ -132,6 +175,14 @@
    960
   ]
  },
+ "elara-persones-seguretat-relacional": {
+  "h": 540,
+  "w": 960,
+  "widths": [
+   480,
+   960
+  ]
+ },
  "elara-persones_capcalera": {
   "h": 893,
   "w": 1600,
@@ -141,6 +192,30 @@
    1600
   ]
  },
+ "elara-que-fem-comunitat": {
+  "h": 540,
+  "w": 960,
+  "widths": [
+   480,
+   960
+  ]
+ },
+ "elara-que-fem-equips": {
+  "h": 540,
+  "w": 960,
+  "widths": [
+   480,
+   960
+  ]
+ },
+ "elara-que-fem-persones-grups": {
+  "h": 540,
+  "w": 960,
+  "widths": [
+   480,
+   960
+  ]
+ },
  "elara-que-fem_capcalera": {
   "h": 893,
   "w": 1600,
@@ -148,6 +223,14 @@
    480,
    960,
    1600
+  ]
+ },
+ "elara-sobre-nosaltres-capcalera-v2": {
+  "h": 720,
+  "w": 960,
+  "widths": [
+   480,
+   960
   ]
  },
  "elara-sobre-nosaltres_capcalera": {

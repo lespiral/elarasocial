@@ -369,7 +369,8 @@
         ]
       }
     ],
-    "arc": "hero"
+    "arc": "hero",
+    "head_photo": {"src": "elara-inici-capcalera-v2", "alt": "Una mujer se detiene al borde de una plaza de barrio mientras un grupo de vecinos monta sillas y una mesa delante de un centro cívico", "pos": "left center"}
   },
   "redirects": {
     "la-espiral-de-la-esperanza-activa": "el-trabajo-que-reconecta/?durada=taller",
