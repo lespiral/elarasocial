@@ -18,7 +18,8 @@
           "href": "entidades-salud",
           "button": "Ver el recurso para salud",
           "id": "salud",
-          "band": "salut"
+          "band": "salut",
+          "img": {"src": "centre-salut_capcalera", "alt": "Una consulta de un centro de salud"}
         },
         {
           "title": "Escuelas y proyectos educativos",
@@ -27,7 +28,8 @@
           "href": "entidades-escuelas",
           "button": "Ver el recurso para escuelas",
           "id": "escuelas",
-          "band": "escoles"
+          "band": "escoles",
+          "img": {"src": "centre-escola_capcalera", "alt": "La entrada de una escuela"}
         },
         {
           "title": "Administraciones y servicios",
@@ -36,7 +38,8 @@
           "href": "entidades-administracion",
           "button": "Ver el recurso para administraciones y servicios",
           "id": "administracion",
-          "band": "administracio"
+          "band": "administracio",
+          "img": {"src": "centre-administracio_capcalera", "alt": "El edificio de un centro de promoción económica"}
         },
         {
           "title": "Entidades y colectivos",
@@ -45,7 +48,8 @@
           "href": "entidades-colectivos",
           "button": "Ver el recurso para entidades",
           "id": "entidades",
-          "band": "entitats"
+          "band": "entitats",
+          "img": {"src": "centre-entitat_capcalera", "alt": "Una sala de una entidad social"}
         }
       ]
     },
@@ -99,5 +103,6 @@
     }
   ],
   "ca": "entitats/camins",
-  "arc": "e-camins"
+  "arc": "e-camins",
+  "head_photo": {"src": "portada_parc", "alt": "Una persona sentada en un banco de un parque y otra que camina por el camino"}
 }

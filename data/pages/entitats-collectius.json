@@ -68,6 +68,7 @@
         {
           "icon": "lifebuoy",
           "curs": "desborda",
+          "img": {"src": "curs-malestar-emocional_terrassa", "alt": "Una persona asseguda a la terrassa d’un bar, amb auriculars"},
           "badge": "Malestar individual",
           "title": "Quan la vida et desborda",
           "text": "Ansietat, dol, conflictes i cansament emocional"
@@ -75,6 +76,7 @@
         {
           "icon": "users-three",
           "curs": "cuidar",
+          "img": {"src": "curs-cura-collectiva_dones", "alt": "Un grup de dones caminant juntes per una plaça del barri"},
           "badge": "Prescripció social",
           "title": "Quan cuidar-nos és una tasca col·lectiva",
           "text": "Suport mutu, xarxes de cura i necessitat de connexió"
@@ -82,6 +84,7 @@
         {
           "icon": "globe",
           "curs": "mon",
+          "img": {"src": "curs-accio-climatica_riu", "alt": "Una persona asseguda en un banc mirant el riu"},
           "badge": "Acció climàtica",
           "title": "Quan el món et preocupa",
           "text": "Crisi climàtica, ecoansietat i futur incert"
@@ -89,6 +92,7 @@
         {
           "icon": "house",
           "curs": "sostenir",
+          "img": {"src": "curs-sostenir-la-vida_parada-bus", "alt": "Gent esperant l’autobús de matinada"},
           "badge": "Bé comú",
           "title": "Quan sostenir la vida es fa difícil",
           "text": "Feina, habitatge, precarietat i incertesa econòmica"
@@ -246,5 +250,6 @@
       "mod": "titolblanc"
     }
   ],
-  "arc": "e-collectius"
+  "arc": "e-collectius",
+  "head_photo": {"src": "centre-entitat_capcalera", "alt": "Una sala d’una entitat social amb persones assegudes"}
 }

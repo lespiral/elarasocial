@@ -1,0 +1,171 @@
+{
+ "centre-administracio_capcalera": {
+  "h": 893,
+  "w": 1600,
+  "widths": [
+   480,
+   960,
+   1600
+  ]
+ },
+ "centre-entitat_capcalera": {
+  "h": 893,
+  "w": 1600,
+  "widths": [
+   480,
+   960,
+   1600
+  ]
+ },
+ "centre-escola_capcalera": {
+  "h": 893,
+  "w": 1600,
+  "widths": [
+   480,
+   960,
+   1600
+  ]
+ },
+ "centre-salut_capcalera": {
+  "h": 893,
+  "w": 1600,
+  "widths": [
+   480,
+   960,
+   1600
+  ]
+ },
+ "curs-accio-climatica_riu": {
+  "h": 536,
+  "w": 960,
+  "widths": [
+   480,
+   960
+  ]
+ },
+ "curs-cura-collectiva_dones": {
+  "h": 561,
+  "w": 960,
+  "widths": [
+   480,
+   960
+  ]
+ },
+ "curs-malestar-emocional_terrassa": {
+  "h": 538,
+  "w": 960,
+  "widths": [
+   480,
+   960
+  ]
+ },
+ "curs-sostenir-la-vida_parada-bus": {
+  "h": 536,
+  "w": 960,
+  "widths": [
+   480,
+   960
+  ]
+ },
+ "elara-entitats-bloqueig-v2": {
+  "h": 536,
+  "w": 960,
+  "widths": [
+   480,
+   960
+  ]
+ },
+ "elara-entitats-capcalera-v2": {
+  "h": 893,
+  "w": 1600,
+  "widths": [
+   480,
+   960,
+   1600
+  ]
+ },
+ "elara-entitats-coherencia-v2": {
+  "h": 536,
+  "w": 960,
+  "widths": [
+   480,
+   960
+  ]
+ },
+ "elara-entitats-espais-trobada-v2": {
+  "h": 536,
+  "w": 960,
+  "widths": [
+   480,
+   960
+  ]
+ },
+ "elara-entitats-pilot-automatic-v2": {
+  "h": 536,
+  "w": 960,
+  "widths": [
+   480,
+   960
+  ]
+ },
+ "elara-persones-bloqueig": {
+  "h": 536,
+  "w": 960,
+  "widths": [
+   480,
+   960
+  ]
+ },
+ "elara-persones-parlar-de-veritat": {
+  "h": 536,
+  "w": 960,
+  "widths": [
+   480,
+   960
+  ]
+ },
+ "elara-persones-pilot-automatic": {
+  "h": 536,
+  "w": 960,
+  "widths": [
+   480,
+   960
+  ]
+ },
+ "elara-persones_capcalera": {
+  "h": 893,
+  "w": 1600,
+  "widths": [
+   480,
+   960,
+   1600
+  ]
+ },
+ "elara-que-fem_capcalera": {
+  "h": 893,
+  "w": 1600,
+  "widths": [
+   480,
+   960,
+   1600
+  ]
+ },
+ "elara-sobre-nosaltres_capcalera": {
+  "h": 893,
+  "w": 1600,
+  "widths": [
+   480,
+   960,
+   1600
+  ]
+ },
+ "portada_parc": {
+  "h": 762,
+  "w": 1600,
+  "widths": [
+   480,
+   960,
+   1600
+  ]
+ }
+}

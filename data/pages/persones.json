@@ -33,7 +33,8 @@
           "text": "La situació global o personal et sobrepassa, i la preocupació es queda atrapada al cap sense saber cap a on tirar.",
           "href": "camins",
           "button": "Conèixer Camins d'Esperança",
-          "band": "bloqueig"
+          "band": "bloqueig",
+          "img": {"src": "elara-persones-bloqueig", "alt": "Una persona asseguda sola en un camí del parc, pensativa"}
         },
         {
           "icon": "sun",
@@ -41,7 +42,8 @@
           "text": "Compleixes amb tot però connectes poc, i necessites una pausa de debò.",
           "href": "#prop-individual",
           "button": "Veure l'acompanyament individual",
-          "band": "pilot"
+          "band": "pilot",
+          "img": {"src": "elara-persones-pilot-automatic", "alt": "Gent creuant un pas de vianants, cadascú amb pressa"}
         },
         {
           "icon": "users-three",
@@ -49,7 +51,8 @@
           "text": "Si et costa portar-ho tot en solitud, hi ha espais de grup on compartir el que et passa amb altres persones.",
           "href": "#prop-treball-que-reconnecta",
           "button": "Veure els grups",
-          "band": "gent"
+          "band": "gent",
+          "img": {"src": "elara-persones-parlar-de-veritat", "alt": "Dues persones conversant assegudes a una taula"}
         }
       ],
       "band": "salvia"
@@ -295,5 +298,6 @@
       ]
     }
   ],
-  "arc": "persones"
+  "arc": "persones",
+  "head_photo": {"src": "elara-persones_capcalera", "alt": "Dues persones caminant juntes pel carrer, de conversa"}
 }

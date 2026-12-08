@@ -1269,3 +1269,33 @@ a.feature__opt:hover { background: #245786; color: #fff; }
 .tiles--cards .tile__t strong { background: none; padding: 0; }
 .nsteps:has(.nstep--duo) { grid-template-columns: 1fr; max-width: 860px; }
 .nstep--duo { padding: 20px 22px; }
+
+/* ---------- Fotos realistes (doc 75, 8/12/2026): fotos en lloc dels dibuixos a capçaleres, bandes de targeta, portes i fitxes de curs ---------- */
+.foto { display: block; width: 100%; height: 100%; object-fit: cover; }
+
+/* Capçalera: text a l'esquerra i foto 16:10 a la dreta; al mòbil la foto a dalt del text */
+.pagehead--photo .pagehead__in--photo { grid-template-columns: minmax(0, 1fr) minmax(0, 46%); gap: clamp(28px, 5vw, 64px); align-items: center; }
+.pagehead__photo { width: 100%; aspect-ratio: 16 / 10; border-radius: 16px; overflow: hidden; box-shadow: 0 14px 30px rgba(0, 0, 0, .28); background: var(--blau-700); line-height: 0; }
+.pagehead--photo h1 { font-size: clamp(2rem, 3.7vw, 2.9rem); }
+@media (max-width: 760px) {
+  .pagehead--photo .pagehead__in--photo { grid-template-columns: minmax(0, 1fr); gap: 22px; }
+  .pagehead__photo { order: -1; }
+  .pagehead--photo h1 { font-size: clamp(1.8rem, 7.7vw, 1.95rem); }
+}
+
+/* Bandes de targeta (/persones/ i /entitats/): foto 2,3:1 tocant les vores */
+.card__band--photo { aspect-ratio: 2.3 / 1; }
+
+/* Portes de /entitats/camins/: foto 2,4:1 tocant les vores */
+.door__art--photo { aspect-ratio: 2.4 / 1; margin-bottom: 16px; }
+
+/* «Quin curs orientar» (pàgines entitats-*): foto 3:2 a dalt de la fitxa, tocant les vores; al mòbil, una columna */
+.cards--courses .card--course.card--cphoto { --cpx: 14px; padding: 0 var(--cpx) 18px; overflow: hidden; }
+@media (min-width: 900px) { .cards--courses .card--course.card--cphoto { --cpx: 20px; padding-bottom: 22px; } }
+.card__curs.card__curs--photo { width: calc(100% + 2 * var(--cpx)); max-width: none; margin: 0 calc(-1 * var(--cpx)) 14px; aspect-ratio: 3 / 2; }
+@media (max-width: 560px) {
+  .cards--courses:has(.card--cphoto) { grid-template-columns: minmax(0, 1fr); }
+  .cards--courses .card--course.card--cphoto { --cpx: 20px; }
+}
+/* /entitats/: les 4 targetes amb banda de foto, en 2 × 2 a l'escriptori (doc 75, apartat 3) */
+@media (min-width: 900px) { .cards--accent:has(.card__band--photo):has(> .card:nth-child(4)) { grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 940px; margin-inline: auto; } }

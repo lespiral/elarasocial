@@ -207,6 +207,31 @@ def price_rows(slug, lang, where):
     return rows
 
 
+# Fotos realistes (doc 75): src/img/fotos/<nom>-<amplada>.webp + fotos.json (amplades i mida de la més gran). Es fan servir amb {"src": "<nom>", "alt": "…", "pos": "center 15%"}
+PHOTOS = json.loads((SRC / "img" / "fotos" / "fotos.json").read_text(encoding="utf-8")) if (SRC / "img" / "fotos" / "fotos.json").exists() else {}
+
+
+# Dibuixos que ja no es pinten perquè una foto els substitueix (es conserven a src/templates/escenes/ per poder-los tornar a posar): no compten com a «plantilles que no es fan servir»
+REPLACED = set()
+
+
+def photo_info(p, aroot=""):
+    """Les dades d'una foto per a la plantilla: src, srcset, amplada i alçada de la més gran, alt i object-position."""
+    m = PHOTOS[p["src"]]
+    base = f"{aroot}assets/img/fotos/{p['src']}"
+    return {"src": f"{base}-{m['widths'][len(m['widths']) // 2]}.webp",
+            "srcset": ", ".join(f"{base}-{w}.webp {w}w" for w in m["widths"]),
+            "w": m["w"], "h": m["h"], "alt": p["alt"], "pos": p.get("pos")}
+
+
+def check_photo(p, where):
+    """Una foto ha de portar src (conegut a fotos.json) i alt."""
+    if not isinstance(p, dict) or p.get("src") not in PHOTOS:
+        errors.append(f"{where}: la foto {p.get('src') if isinstance(p, dict) else p!r} no és a src/img/fotos/fotos.json")
+    elif not p.get("alt"):
+        errors.append(f"{where}: la foto «{p['src']}» no porta «alt»")
+
+
 def prepare_sections(sections, where, lang="ca"):
     """Revisa les seccions d'una pàgina i hi posa un id per enllaçar-hi (/pagina/#el-titol)."""
     ids = []
@@ -241,6 +266,14 @@ def prepare_sections(sections, where, lang="ca"):
                 errors.append(f"{where}: no trobo la infografia {f.relative_to(ROOT)}")
         if s.get("scene") and not (SRC / "templates" / "infografies" / f"infografia-{s['scene']}.html").exists():
             errors.append(f"{where}: no trobo l'escena src/templates/infografies/infografia-{s['scene']}.html")
+        # Foto en lloc del dibuix d'una targeta, porta o fitxa de curs (clau "img" a l'element; el dibuix es manté al JSON per poder-lo tornar a posar)
+        for it in s.get("items", []) if t in ("cards", "list", "doors") else []:
+            if isinstance(it, dict) and it.get("img"):
+                check_photo(it["img"], f"{where}: «{it.get('title')}»")
+                if it.get("curs"):
+                    REPLACED.add(f"escenes/curs-{it['curs']}.html")
+                elif it.get("band"):
+                    REPLACED.add(f"escenes/{'door' if t == 'doors' else 'band'}-{it['band']}.html")
         # C4 · Ranures d'imatge en arc: només es mostren si la imatge és a src/img/ (cap quadre buit mentre no hi sigui)
         ranures = [a for a in ([s["side_arc"]] if s.get("side_arc") else []) + (s.get("images") or [])]
         for k, a in enumerate(ranures):
@@ -424,6 +457,10 @@ for lang in LANGS:
         # "metafora": {"name": ..., "text": ...}: l'escena petita sota el títol (src/templates/infografies/infografia-metafora.html)
         if p.get("arc") and not (SRC / "templates" / "escenes" / f"arc-{p['arc']}.html").exists():
             errors.append(f"{f.relative_to(ROOT)}: no trobo l'escena d'arc src/templates/escenes/arc-{p['arc']}.html")
+        if p.get("head_photo"):
+            check_photo(p["head_photo"], f"{f.relative_to(ROOT)} (head_photo)")
+            if p.get("arc"):
+                REPLACED.add(f"escenes/arc-{p['arc']}.html")
         if p.get("metafora") and p["metafora"].get("name") not in ESCENES:
             errors.append(f"{f.relative_to(ROOT)}: l'escena «{p['metafora'].get('name')}» de \"metafora\" no existeix (n'hi ha: {', '.join(sorted(ESCENES))})")
         pages.append(p)
@@ -535,6 +572,7 @@ for lang in LANGS:
     env = Environment(loader=loader, autoescape=select_autoescape(["html"]), trim_blocks=True, lstrip_blocks=True)
     # |cap: la primera lletra en majúscula (els avantítols de WordPress anaven en minúscula perquè es pintaven en majúscules)
     env.filters["cap"] = cap
+    env.globals["photo_info"] = photo_info
     env.globals.update(icon=icon, site=LANG[lang]["site"], edicions=edicions_de(lang), tqr_formats=TQR_FORMATS, noindex=NOINDEX, version=str(int(time.time())),
                        logo=(img / "logo-elara.png").exists(),
                        favicon=(img / "favicon-48.png").exists(),
@@ -588,7 +626,7 @@ for lang, L in LANG.items():
     art_section = next((p["slug"] for p in L["pages"] if any(s.get("type") == "articles" for s in p["sections"])), "articles")
     for a in L["articles"]:
         pending += len(PENDENT.findall(render("article.html", pre + a["slug"], lang, a["slug"], section=art_section, page_title=a["title"], page_description=a["summary"], article=a, articles_slug=art_section)))
-    unused = set(ENVS[lang].loader.repl) - ENVS[lang].loader.used if lang != "ca" else set()
+    unused = set(ENVS[lang].loader.repl) - ENVS[lang].loader.used - REPLACED if lang != "ca" else set()
     if unused:
         errors.append(f"data/{pre}plantilles.json: aquestes plantilles no es fan servir enlloc: {', '.join(sorted(unused))}")
 render("404.html", "404.html", page_title="Pàgina no trobada", root=BASE, aroot=BASE, base=BASE)

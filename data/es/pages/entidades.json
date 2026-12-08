@@ -68,6 +68,7 @@
       "items": [
         {
           "band": "ent-bloqueig",
+          "img": {"src": "elara-entitats-bloqueig-v2", "alt": "Un equipo alrededor de una mesa de madera, indeciso ante papeles esparcidos"},
           "title": "¿Os sentís bloqueados o desorientados?",
           "text": "La situación global o del sector os pesa, y el grupo se queda atrapado en el apagafuegos y la preocupación, sin saber cómo avanzar.",
           "href": "#propuestas",
@@ -75,6 +76,7 @@
         },
         {
           "band": "ent-pilot",
+          "img": {"src": "elara-entitats-pilot-automatic-v2", "alt": "Cuatro personas en un espacio compartido, cada una a lo suyo, sin hablarse", "pos": "center 15%"},
           "title": "¿Vais con el piloto automático?",
           "text": "Cumplís con todo, pero habéis perdido el hilo de lo que os unió, y necesitáis una pausa de verdad.",
           "href": "#propuestas",
@@ -82,6 +84,7 @@
         },
         {
           "band": "ent-coherencia",
+          "img": {"src": "elara-entitats-coherencia-v2", "alt": "Tres personas conversando seriamente alrededor de una mesa, con papeles"},
           "title": "¿Buscáis coherencia?",
           "text": "Os pesa la contradicción entre lo que hacéis y cómo lo hacéis. Os acompañamos a revisar el sentido y los valores de vuestro proyecto.",
           "href": "#propuestas",
@@ -89,6 +92,7 @@
         },
         {
           "band": "ent-espais",
+          "img": {"src": "elara-entitats-espais-trobada-v2", "alt": "Cuatro personas preparando una sala comunitaria antes de una actividad", "pos": "center 35%"},
           "title": "¿Os faltan espacios de encuentro o herramientas compartidas?",
           "text": "Facilitamos espacios donde reencontrarse, tejer vínculos de confianza y hacer red en torno a necesidades comunes.",
           "href": "#propuestas",
@@ -257,5 +261,6 @@
       "band": "salvia"
     }
   ],
-  "arc": "entitats"
+  "arc": "entitats",
+  "head_photo": {"src": "elara-entitats-capcalera-v2", "alt": "Cuatro personas tomando un café en el patio interior del local de una entidad"}
 }

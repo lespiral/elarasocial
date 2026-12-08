@@ -67,6 +67,7 @@
       "items": [
         {
           "band": "ent-bloqueig",
+          "img": {"src": "elara-entitats-bloqueig-v2", "alt": "Un equip al voltant d’una taula de fusta, indecís davant de papers escampats"},
           "title": "Us sentiu bloquejats o desorientats?",
           "text": "La situació global o del sector us pesa, i el grup es queda atrapat en l'apaga-focs i la preocupació, sense saber com avançar.",
           "href": "#propostes",
@@ -74,6 +75,7 @@
         },
         {
           "band": "ent-pilot",
+          "img": {"src": "elara-entitats-pilot-automatic-v2", "alt": "Quatre persones en un espai compartit, cadascuna a la seva, sense parlar-se", "pos": "center 15%"},
           "title": "Aneu amb el pilot automàtic?",
           "text": "Compliu amb tot, però heu perdut el fil del que us va unir, i necessiteu una pausa de debò.",
           "href": "#propostes",
@@ -81,6 +83,7 @@
         },
         {
           "band": "ent-coherencia",
+          "img": {"src": "elara-entitats-coherencia-v2", "alt": "Tres persones conversant seriosament al voltant d’una taula, amb papers"},
           "title": "Busqueu coherència?",
           "text": "Us pesa la contradicció entre allò que feu i com ho feu. Us acompanyem a revisar el sentit i els valors del vostre projecte.",
           "href": "#propostes",
@@ -88,6 +91,7 @@
         },
         {
           "band": "ent-espais",
+          "img": {"src": "elara-entitats-espais-trobada-v2", "alt": "Quatre persones preparant una sala comunitària abans d’una activitat", "pos": "center 35%"},
           "title": "Us falten espais de trobada o eines compartides?",
           "text": "Facilitem espais on retrobar-se, teixir vincles de confiança i fer xarxa al voltant de necessitats comunes.",
           "href": "#propostes",
@@ -256,5 +260,6 @@
       "band": "salvia"
     }
   ],
-  "arc": "entitats"
+  "arc": "entitats",
+  "head_photo": {"src": "elara-entitats-capcalera-v2", "alt": "Quatre persones prenent un cafè al pati interior del local d’una entitat"}
 }

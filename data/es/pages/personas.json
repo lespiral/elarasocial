@@ -34,7 +34,8 @@
           "text": "La situación global o personal te sobrepasa, y la preocupación se queda atrapada en la cabeza sin saber hacia dónde tirar.",
           "href": "caminos",
           "button": "Conocer Caminos de Esperanza",
-          "band": "bloqueig"
+          "band": "bloqueig",
+          "img": {"src": "elara-persones-bloqueig", "alt": "Una persona sentada sola en un camino del parque, pensativa"}
         },
         {
           "icon": "sun",
@@ -42,7 +43,8 @@
           "text": "Cumples con todo pero conectas poco, y necesitas una pausa de verdad.",
           "href": "#propuesta-individual",
           "button": "Ver el acompañamiento individual",
-          "band": "pilot"
+          "band": "pilot",
+          "img": {"src": "elara-persones-pilot-automatic", "alt": "Gente cruzando un paso de peatones, cada uno con prisa"}
         },
         {
           "icon": "users-three",
@@ -50,7 +52,8 @@
           "text": "Si te cuesta llevarlo todo en soledad, hay espacios de grupo donde compartir lo que te pasa con otras personas.",
           "href": "#propuesta-treball-que-reconnecta",
           "button": "Ver los grupos",
-          "band": "gent"
+          "band": "gent",
+          "img": {"src": "elara-persones-parlar-de-veritat", "alt": "Dos personas conversando sentadas a una mesa"}
         }
       ],
       "band": "salvia"
@@ -294,5 +297,6 @@
       ]
     }
   ],
-  "arc": "persones"
+  "arc": "persones",
+  "head_photo": {"src": "elara-persones_capcalera", "alt": "Dos personas caminando juntas por la calle, conversando"}
 }

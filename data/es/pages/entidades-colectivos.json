@@ -68,6 +68,7 @@
         {
           "icon": "lifebuoy",
           "curs": "desborda",
+          "img": {"src": "curs-malestar-emocional_terrassa", "alt": "Una persona sentada en la terraza de un bar, con auriculares"},
           "badge": "Malestar individual",
           "title": "Cuando la vida te desborda",
           "text": "Ansiedad, duelo, conflictos y cansancio emocional"
@@ -75,6 +76,7 @@
         {
           "icon": "users-three",
           "curs": "cuidar",
+          "img": {"src": "curs-cura-collectiva_dones", "alt": "Un grupo de mujeres caminando juntas por una plaza del barrio"},
           "badge": "Prescripción social",
           "title": "Cuando cuidarnos es una tarea colectiva",
           "text": "Apoyo mutuo, redes de cuidado y necesidad de conexión"
@@ -82,6 +84,7 @@
         {
           "icon": "globe",
           "curs": "mon",
+          "img": {"src": "curs-accio-climatica_riu", "alt": "Una persona sentada en un banco mirando el río"},
           "badge": "Acción climática",
           "title": "Cuando el mundo te preocupa",
           "text": "Crisis climática, ecoansiedad y futuro incierto"
@@ -89,6 +92,7 @@
         {
           "icon": "house",
           "curs": "sostenir",
+          "img": {"src": "curs-sostenir-la-vida_parada-bus", "alt": "Gente esperando el autobús de madrugada"},
           "badge": "Bien común",
           "title": "Cuando sostener la vida se hace difícil",
           "text": "Trabajo, vivienda, precariedad e incertidumbre económica"
@@ -247,5 +251,6 @@
     }
   ],
   "ca": "entitats-collectius",
-  "arc": "e-collectius"
+  "arc": "e-collectius",
+  "head_photo": {"src": "centre-entitat_capcalera", "alt": "Una sala de una entidad social con personas sentadas"}
 }

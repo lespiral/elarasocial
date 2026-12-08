@@ -129,5 +129,6 @@
       ]
     }
   ],
-  "arc": "quefem"
+  "arc": "quefem",
+  "head_photo": {"src": "elara-que-fem_capcalera", "alt": "Una persona caminando por un camino de tierra entre campos"}
 }

@@ -50,17 +50,25 @@
 </svg>
 {%- endmacro %}
 
+{# Foto realista (doc 75): <img> responsiu en webp amb width/height (la mida real de la més gran), alt i retall (object-position) de les dades. "eager" = foto de capçalera (sense lazy). Les imatges són generades amb IA: cap peu de foto ni text a sobre. #}
+{% macro foto(p, sizes, eager=False) -%}
+{% set ph = photo_info(p, aroot) %}
+<img class="foto" src="{{ ph.src }}" srcset="{{ ph.srcset }}" sizes="{{ sizes }}" width="{{ ph.w }}" height="{{ ph.h }}" alt="{{ ph.alt }}"{% if ph.pos %} style="object-position: {{ ph.pos }}"{% endif %}{% if eager %} fetchpriority="high" decoding="async"{% else %} loading="lazy" decoding="async"{% endif %}>
+{%- endmacro %}
+
 {# C2 · Capçalera de pàgina. Amb "arc": "<escena>" a la pàgina, el text a l'esquerra i l'arc a la dreta (al mòbil, l'arc a dalt) #}
-{% macro page_head(kicker, title, lead=None, center=True, escena=None, metafora=None, actions=None, arc=None) -%}
-<section class="pagehead pagehead--blue{% if arc %} pagehead--scene{% elif center %} pagehead--center{% endif %}{% if escena or metafora %} pagehead--tosalvia{% endif %}">
-  <div class="wrap pagehead__in{% if arc %} pagehead__in--scene{% endif %}">
-    {% if arc %}<div class="pagehead__txt">{% endif %}
+{% macro page_head(kicker, title, lead=None, center=True, escena=None, metafora=None, actions=None, arc=None, head_photo=None) -%}
+<section class="pagehead pagehead--blue{% if head_photo %} pagehead--scene pagehead--photo{% elif arc %} pagehead--scene{% elif center %} pagehead--center{% endif %}{% if escena or metafora %} pagehead--tosalvia{% endif %}">
+  <div class="wrap pagehead__in{% if head_photo %} pagehead__in--scene pagehead__in--photo{% elif arc %} pagehead__in--scene{% endif %}">
+    {% if arc or head_photo %}<div class="pagehead__txt">{% endif %}
     {% if kicker %}<p class="kicker">{{ kicker }}</p>{% endif %}
     <h1>{{ title }}</h1>
     {% if lead %}<p class="lead">{{ lead }}</p>{% endif %}
     {# "actions": [{"text", "href"}] a la pàgina: botons sota el lead (el primer ple, els altres de contorn) #}
     {% if actions %}<p class="pagehead__actions">{% for b in actions %}{{ button(b, root, 'btn--light' if loop.first else 'btn--ghost-light') }}{% endfor %}</p>{% endif %}
-    {% if arc %}</div>
+    {% if head_photo %}</div>
+    <div class="pagehead__photo">{{ foto(head_photo, '(max-width: 760px) 94vw, 520px', true) }}</div>
+    {% elif arc %}</div>
     <div class="pagehead__art">{{ arc_art(arc) }}</div>{% endif %}
   </div>
   <svg class="pagehead__wave" viewBox="0 0 1360 150" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0 70 C240 20 430 70 700 84 C960 98 1140 40 1360 20 L1360 150 L0 150Z" fill="#46703d" opacity=".55"/><path d="M0 104 C260 70 480 108 760 112 C1040 116 1180 82 1360 66 L1360 150 L0 150Z" fill="#b9d4ad" opacity=".85"/><path d="M0 134 C300 118 560 138 820 140 C1060 142 1220 128 1360 120 L1360 150 L0 150Z" fill="#f6f7f4"/></svg>
@@ -92,11 +100,11 @@
 {% macro cards(items, root, heading_level=3, align='center', tone='') -%}
 <ul class="cards cards--3{% if align == 'left' %} cards--left{% endif %}{% if tone == 'blue' %} cards--blue{% endif %}{% if tone == 'accent' %} cards--accent{% endif %}{% if tone == 'row' %} cards--row{% endif %}{% if tone == 'courses' %} cards--courses{% endif %}{% if tone == 'compact' %} cards--compact{% endif %}{% if tone == 'strip' %} cards--strip{% endif %}{% if tone == 'grid3' %} cards--grid3{% endif %}">
   {% for c in items %}
-  <li class="card card--course{% if c.band %} card--band{% endif %}{% if c.curs %} card--curs{% endif %}"{% if c.id %} id="{{ c.id }}"{% endif %}>
-    {% if c.band %}<span class="card__band">{{ band_art(c.band) }}</span>{% endif %}
+  <li class="card card--course{% if c.band %} card--band{% endif %}{% if c.curs %} card--curs{% endif %}{% if c.img and c.curs %} card--cphoto{% endif %}"{% if c.id %} id="{{ c.id }}"{% endif %}>
+    {% if c.band %}<span class="card__band{% if c.img %} card__band--photo{% endif %}">{% if c.img %}{{ foto(c.img, '(max-width: 560px) 92vw, 420px') }}{% else %}{{ band_art(c.band) }}{% endif %}</span>{% endif %}
     {% if c.photo %}<span class="card__photo"><img src="{{ aroot }}assets/img/{{ c.photo }}" alt="" width="320" height="320" loading="lazy" decoding="async"></span>{% endif %}
     {% if c.mini %}<span class="card__mini">{{ mini_art(c.mini) }}</span>{% endif %}
-    {% if c.curs %}<span class="card__curs">{{ curs_art(c.curs) }}</span>{% endif %}
+    {% if c.curs %}<span class="card__curs{% if c.img %} card__curs--photo{% endif %}">{% if c.img %}{{ foto(c.img, '(max-width: 560px) 92vw, (max-width: 899px) 46vw, 280px') }}{% else %}{{ curs_art(c.curs) }}{% endif %}</span>{% endif %}
     {% if c.icon and not c.band and not c.mini and not c.curs %}<span class="card__icon" aria-hidden="true">{{ icon(c.icon) }}</span>{% endif %}
     {% if c.badge %}<span class="card__badge">{{ c.badge }}</span>{% endif %}
     <h{{ heading_level }} class="card__title">{{ c.title }}</h{{ heading_level }}>
@@ -202,7 +210,7 @@
 <div class="doors">
   {% for d in items %}
   <article class="door door--{{ d.style or 'light' }}{% if d.band %} door--art{% endif %}"{% if d.id %} id="{{ d.id }}"{% endif %}>
-    {% if d.band %}<span class="door__art">{{ door_art(d.band) }}</span>{% endif %}
+    {% if d.band %}<span class="door__art{% if d.img %} door__art--photo{% endif %}">{% if d.img %}{{ foto(d.img, '(max-width: 760px) 92vw, 560px') }}{% else %}{{ door_art(d.band) }}{% endif %}</span>{% endif %}
     {% if d.kicker %}<p class="door__kicker">{{ d.kicker }}</p>{% endif %}
     <h2 class="door__title">{{ d.title }}</h2>
     {% if d.ask %}<p class="door__ask">{{ d.ask }}</p>{% endif %}
