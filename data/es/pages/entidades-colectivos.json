@@ -114,13 +114,14 @@
           "aria": "Saber más sobre el curso «Cuando lo que es de todos te importa»"
         }
       ],
-      "buttons_intro": "Hemos preparado un borrador de cómo podría ser la propuesta para vuestro espacio. Podemos editarlo y cambiarlo todo para ajustarnos a vuestra manera de trabajar y a vuestra imagen corporativa. ¿Queréis verlo?",
-      "buttons": [
-        {
-          "text": "Ver el borrador de la propuesta",
+      "proposal": {
+        "badge": "Propuesta a medida",
+        "text": "Hemos preparado un boceto de cómo podría ser la propuesta para vuestro espacio. ==Podemos editarlo y cambiarlo todo== para ajustarnos a vuestra forma de trabajar y a vuestra imagen corporativa. ¿Queréis verlo?",
+        "button": {
+          "text": "Ver el boceto de la propuesta",
           "href": "https://esperanzaactiva.org/centros/ejemplo-entidad/"
         }
-      ]
+      }
     },
     {
       "type": "note",
@@ -130,6 +131,12 @@
       "title": "Cursos adaptables a vuestro espacio",
       "paragraphs": [
         "Podemos adaptarlos a vuestro espacio para que encajen con las personas que pasan por vuestro espacio."
+      ],
+      "note_buttons": [
+        {
+          "text": "Ver cómo funciona un curso a medida",
+          "href": "entidades-curso-a-medida"
+        }
       ]
     },
     {

@@ -179,14 +179,17 @@
   {% if s.title %}<h2 id="h-{{ s.id }}" class="note__title">{{ icon('lifebuoy') }}{{ s.title }}</h2>{% endif %}
   {% for p in s.paragraphs or [] %}<p class="note__p">{{ p }}</p>{% endfor %}
   {% if s.text_html %}<p class="note__p">{{ s.text_html }}</p>{% endif %}
+  {# "note_buttons": botons dins del quadre (p. ex. "Veure com funciona un curs a mida") #}
+  {% if s.note_buttons %}<p class="block__actions block__actions--center">{% for b in s.note_buttons %}{{ button(b, root, 'btn--primary' if loop.first else 'btn--outline') }}{% endfor %}</p>{% endif %}
 </aside>
 {% endif %}
 {%- endmacro %}
 
 {# Llista d'una secció de text: cada element en un quadre, amb la icona de la secció (vegeu LIST_ICONS a build.py) #}
-{% macro tiles(items, ic) -%}
+{# "marks": una icona i un color suau per a cada element: [{"icon", "tint": "verd|sol|blau"}] (només «Què inclou» de Curs a mida) #}
+{% macro tiles(items, ic, marks=None) -%}
 <ul class="tiles{% if items|length >= 4 %} tiles--2{% endif %}">
-  {% for i in items %}<li class="tile"><span class="tile__i" aria-hidden="true">{{ icon(ic) }}</span><span class="tile__t">{{ i }}</span></li>{% endfor %}
+  {% for i in items %}{% set mk = marks[loop.index0] if marks else None %}<li class="tile"><span class="tile__i{% if mk %} tile__i--mark tile__i--{{ mk.tint }}{% endif %}" aria-hidden="true">{{ icon(mk.icon if mk else ic) }}</span><span class="tile__t">{{ i }}</span></li>{% endfor %}
 </ul>
 {%- endmacro %}
 
@@ -357,7 +360,7 @@
       {{ cards(s["items"], root, align=s.align or 'center', tone=s.tone or '') }}
       {% endif %}
     {% elif s.type == 'list' %}
-      {{ tiles(s["items"], s.list_icon or 'check') }}
+      {{ tiles(s["items"], s.list_icon or 'check', s.list_marks) }}
     {% elif s.type == 'faq' %}
       <div class="faqs">{% for q, a, qid in s["items"] %}{{ faq_item(q, a, qid) }}{% endfor %}</div>
     {% elif s.type == 'note' %}
@@ -600,8 +603,8 @@
     </div>
     {% endif %}
 
-    {# "buttons_intro": paràgraf curt centrat a sobre dels botons (blocs de cursos de les pàgines d'entitats) #}
-    {% if s.buttons_intro and s.buttons and s.type not in ('cta', 'feature', 'strip', 'limits') %}<p class="block__actions-intro">{{ s.buttons_intro }}</p>{% endif %}
+    {# "proposal": quadre blanc centrat amb etiqueta, paràgraf (admet ==subratllat==) i botó primari: {"badge", "text", "button": {"text","href"}} (pàgines d'entitats, 9/12/2026) #}
+    {% if s.proposal %}{% set pr = s.proposal %}<div class="proposal">{% if pr.badge %}<span class="card__badge">{{ pr.badge }}</span>{% endif %}<p class="proposal__text">{{ pr.text }}</p><p class="block__actions block__actions--center">{{ button(pr.button, root, 'btn--primary') }}</p></div>{% endif %}
     {% if s.buttons and s.type not in ('cta', 'feature', 'strip', 'limits') %}<p class="block__actions block__actions--center">{% for b in s.buttons %}{{ button(b, root, 'btn--primary' if loop.first else 'btn--outline') }}{% endfor %}</p>{% endif %}
     {# "small_links": enllaços de text petits i centrats sota els botons: [{"text", "href"}] (doc 64, canvis 5 i 6) #}
     {% if s.small_links %}<p class="block__small">{% for l in s.small_links %}<a href="{{ link_href(l.href, root) }}"{% if l.href.startswith('http') %} rel="noopener"{% endif %}>{{ l.text }}</a>{% endfor %}</p>{% endif %}

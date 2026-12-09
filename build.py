@@ -349,6 +349,9 @@ def prepare_sections(sections, where, lang="ca"):
                 errors.append(f"{where}: no trobo la foto src/img/{it['photo']}")
             if isinstance(it, dict) and it.get("icon") and it["icon"] not in ICONS:
                 errors.append(f"{where}: la icona {it['icon']!r} no és a src/icons.json")
+        for mk in s.get("list_marks") or []:
+            if mk.get("icon") not in ICONS:
+                errors.append(f"{where}: la icona {mk.get('icon')!r} (list_marks) no és a src/icons.json")
         if t == "text" and s.get("list"):
             s["list_icon"] = s.get("list_icon") or list_icon(s.get("title"))
             if s["list_icon"] not in ICONS:

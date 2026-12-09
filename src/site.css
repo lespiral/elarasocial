@@ -1355,6 +1355,22 @@ mark.clau { background: none; color: inherit; text-decoration: underline; text-d
 .cards--compact .card--cphoto .card__text { margin-bottom: 14px; }
 .cards--compact .card--cphoto .btn { margin-top: auto; }
 
-/* Paràgraf a sobre del botó «Veure l'esbós de la proposta» (pàgines d'entitats) */
-.block__actions-intro { max-width: 640px; margin: 28px auto 0; text-align: center; text-wrap: balance; }
-.block__actions-intro + .block__actions { margin-top: 16px; }
+/* Quadre «Proposta a mida» sota les targetes de cursos (pàgines d'entitats) */
+.proposal { max-width: 46rem; margin: 32px auto 0; padding: 2rem; background: #fff; border-radius: 22px; border-top: 3px solid #b9d4ad; box-shadow: 0 6px 24px rgba(1, 49, 91, .10); text-align: center; }
+.proposal .card__badge { display: inline-block; margin: 0 0 14px; }
+.proposal__text { margin: 0 0 22px; font-size: 1.1rem; line-height: 1.6; color: #01315b; text-wrap: pretty; }
+.proposal .block__actions { margin: 0; }
+.proposal .btn { max-width: 100%; white-space: normal; text-align: center; text-wrap: balance; }
+@media (max-width: 560px) { .proposal { padding: 1.5rem 1.15rem; border-radius: 20px; } }
+/* Botons dins d'un quadre d'avís (p. ex. «Cursos adaptables al vostre centre»): text blanc i sense subratllat, com la resta de botons blaus */
+.note .block__actions { margin: 18px 0 0; }
+.note--care a.btn { text-decoration: none; font-weight: 700; }
+.note--care a.btn--primary, .note--care a.btn--primary:hover { color: #fff; }
+.note--care a.btn--outline { color: var(--blau-800); }
+
+/* «Què inclou» de Curs a mida: una icona i un color suau per a cada punt (només les pàgines que porten list_marks) */
+.tile__i.tile__i--mark { width: 52px; height: 52px; flex: 0 0 52px; margin-top: 0; }
+.tile__i.tile__i--mark .i { width: 28px; height: 28px; }
+.tile__i--verd { background: #e4ece0; color: #3d5c36; }
+.tile__i--sol { background: #f6ecc9; color: #8a6a12; }
+.tile__i--blau { background: #dbe6f1; color: #01315b; }

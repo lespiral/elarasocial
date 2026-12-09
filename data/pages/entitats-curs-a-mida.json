@@ -29,8 +29,9 @@
       "id": "que-inclou",
       "title": "Què inclou",
       "list_icon": "check",
+      "list_marks": [{"icon": "monitor-play", "tint": "verd"}, {"icon": "video-camera", "tint": "sol"}, {"icon": "pencil-simple-line", "tint": "blau"}, {"icon": "link-simple", "tint": "verd"}, {"icon": "calendar-check", "tint": "sol"}],
       "items": [
-        "Un curs separat a Thinkific.",
+        "Un curs a part a la nostra plataforma de cursos.",
         "Vídeos nous.",
         "Textos propis.",
         "Enllaços als vostres recursos.",
@@ -149,7 +150,7 @@
       "items": [
         {
           "icon": "users",
-          "title": "Un curs separat, a Thinkific.",
+          "title": "Un curs a part, a la nostra plataforma de cursos.",
           "text": "Només hi accedeixen les persones que vosaltres convideu."
         },
         {
@@ -194,7 +195,7 @@
       "id": "grup-propi",
       "title": "Només voleu un grup propi dels cursos gratuïts?",
       "paragraphs": [
-        "Es pot fer un grup privat a Thinkific, amb una benvinguda personalitzada. El preu, a concretar en la primera conversa."
+        "Es pot fer un grup privat a la nostra plataforma de cursos, amb una benvinguda personalitzada. El preu, a concretar en la primera conversa."
       ]
     },
     {

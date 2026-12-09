@@ -114,13 +114,14 @@
           "aria": "Saber-ne més sobre el curs «Quan el que és de tots t’importa»"
         }
       ],
-      "buttons_intro": "Hem preparat un esboç de com podria ser la proposta per al vostre espai. Podem editar-ho i canviar-ho tot per ajustar-nos a la vostra manera de treballar i a la vostra imatge corporativa. Voleu veure-ho?",
-      "buttons": [
-        {
-          "text": "Veure l'esbós de la proposta",
+      "proposal": {
+        "badge": "Proposta a mida",
+        "text": "Hem preparat un esboç de com podria ser la proposta per al vostre espai. ==Podem editar-ho i canviar-ho tot== per ajustar-nos a la vostra manera de treballar i a la vostra imatge corporativa. Voleu veure-ho?",
+        "button": {
+          "text": "Veure l'esboç de la proposta",
           "href": "https://xn--esperanaactiva-mjb.cat/centres/exemple-salut/"
         }
-      ]
+      }
     },
     {
       "type": "note",
@@ -130,6 +131,12 @@
       "title": "Cursos adaptables al vostre centre",
       "paragraphs": [
         "Podem adaptar-los al vostre centre perquè encaixin amb les persones que ateneu."
+      ],
+      "note_buttons": [
+        {
+          "text": "Veure com funciona un curs a mida",
+          "href": "entitats-curs-a-mida"
+        }
       ]
     },
     {
