@@ -2,7 +2,7 @@
   "ca": "politica-de-privacitat",
   "title": "Política de privacidad de Elara Social",
   "kicker": "Elara Social",
-  "lead": "Última actualización: 22 de noviembre de 2026",
+  "lead": "Última actualización: 9 de diciembre de 2026",
   "description": "Qué datos tuyos recogemos cuando visitas esta web o nos contactas, para qué los utilizamos y qué derechos tienes.",
   "sections": [
     {
@@ -50,7 +50,7 @@
       "id": "visitas",
       "title": "Cuando solo visitas la web",
       "paragraphs": [
-        "La web está alojada en GitHub Pages (GitHub, Inc.), y el dominio se gestiona con Bluehost. El servidor que aloja la web recibe tu dirección IP y datos técnicos del navegador para que la página pueda mostrarse. No los utilizamos para identificarte."
+        "La web está alojada en GitHub Pages (GitHub, Inc.), y el dominio se gestiona con SW Hosting. El servidor que aloja la web recibe tu dirección IP y datos técnicos del navegador para que la página pueda mostrarse. No los utilizamos para identificarte."
       ]
     },
     {
@@ -91,7 +91,7 @@
       "id": "quien-mas-tiene-acceso",
       "title": "Quién más tiene acceso",
       "paragraphs": [
-        "Solo las empresas de los servicios que utilizamos, para prestarnos el servicio: Google (correo y formularios), WhatsApp e Instagram (Meta), GitHub (alojamiento de la web), Bluehost (gestión del dominio) y, para los cursos, Thinkific. No los vendemos ni los cedemos a nadie. Algunos de estos servicios pueden tratar datos fuera de la Unión Europea, con las garantías que exige el RGPD."
+        "Solo las empresas de los servicios que utilizamos, para prestarnos el servicio: Google (correo y formularios), WhatsApp e Instagram (Meta), GitHub (alojamiento de la web), SW Hosting (gestión del dominio) y, para los cursos, Thinkific. No los vendemos ni los cedemos a nadie. Algunos de estos servicios pueden tratar datos fuera de la Unión Europea, con las garantías que exige el RGPD."
       ]
     },
     {

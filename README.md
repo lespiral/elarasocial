@@ -126,7 +126,7 @@ La web en castellà és a `/es/`, amb les adreces en castellà (`/es/personas/`,
 
 ## Publicació
 
-- La web es publica amb GitHub Pages (branca `main`, carpeta `/docs`) al domini **elarasocial.com** (fitxer `CNAME`). Els registres DNS del domini són a Bluehost: `@` apunta a les 4 adreces de GitHub Pages i `www` a `lespiral.github.io`; el correu continua a Bluehost (`mail.elarasocial.com`).
+- La web es publica amb GitHub Pages (branca `main`, carpeta `/docs`) al domini **elarasocial.com** (fitxer `CNAME`). El domini i els registres DNS són a SW Hosting (SWPanel) des del 08/12/2026: `@` apunta a les 4 adreces de GitHub Pages i `www` a `lespiral.github.io`; el correu és a Google Workspace (des del 03/12/2026).
 - L'adreça i si surt als cercadors són a `data/site.json`, a `publish`: `https://elarasocial.com/` i `"index": true` (amb `sitemap.xml`).
 
 ## Ressenyes de Google
