@@ -18,6 +18,24 @@
           "href": "entidades-salud",
           "button": "Ver el recurso para salud",
           "id": "salud",
+          "downloads": {
+            "title": "Material descargable · Ejemplo para adaptar a vuestro espacio",
+            "items": [
+              {
+                "text": "Descarga el cartel (PDF, A3)",
+                "href": "assets/descarregables/cartel-salud-a3.pdf"
+              },
+              {
+                "text": "Descarga el cartel (PDF, A4)",
+                "href": "assets/descarregables/cartel-salud-a4.pdf"
+              },
+              {
+                "text": "Descarga la ficha (PDF, A4)",
+                "href": "assets/descarregables/ficha-salud.pdf"
+              }
+            ],
+            "note": "Son ejemplos de formato: podéis adaptarlos a vuestro centro. Llevan un QR que lleva a una página de ejemplo."
+          },
           "band": "salut",
           "img": {"src": "centre-salut_capcalera", "alt": "Una consulta de un centro de salud"}
         },
@@ -28,6 +46,24 @@
           "href": "entidades-escuelas",
           "button": "Ver el recurso para escuelas",
           "id": "escuelas",
+          "downloads": {
+            "title": "Material descargable · Ejemplo para adaptar a vuestro espacio",
+            "items": [
+              {
+                "text": "Descarga el cartel (PDF, A3)",
+                "href": "assets/descarregables/cartel-escuelas-a3.pdf"
+              },
+              {
+                "text": "Descarga el cartel (PDF, A4)",
+                "href": "assets/descarregables/cartel-escuelas-a4.pdf"
+              },
+              {
+                "text": "Descarga la ficha (PDF, A4)",
+                "href": "assets/descarregables/ficha-escuelas.pdf"
+              }
+            ],
+            "note": "Son ejemplos de formato: podéis adaptarlos a vuestro centro. Llevan un QR que lleva a una página de ejemplo."
+          },
           "band": "escoles",
           "img": {"src": "centre-escola_capcalera", "alt": "La entrada de una escuela"}
         },
@@ -38,6 +74,24 @@
           "href": "entidades-administracion",
           "button": "Ver el recurso para administraciones y servicios",
           "id": "administracion",
+          "downloads": {
+            "title": "Material descargable · Ejemplo para adaptar a vuestro espacio",
+            "items": [
+              {
+                "text": "Descarga el cartel (PDF, A3)",
+                "href": "assets/descarregables/cartel-administracion-a3.pdf"
+              },
+              {
+                "text": "Descarga el cartel (PDF, A4)",
+                "href": "assets/descarregables/cartel-administracion-a4.pdf"
+              },
+              {
+                "text": "Descarga la ficha (PDF, A4)",
+                "href": "assets/descarregables/ficha-administracion.pdf"
+              }
+            ],
+            "note": "Son ejemplos de formato: podéis adaptarlos a vuestro centro. Llevan un QR que lleva a una página de ejemplo."
+          },
           "band": "administracio",
           "img": {"src": "centre-administracio_capcalera", "alt": "El edificio de un centro de promoción económica"}
         },
@@ -48,6 +102,24 @@
           "href": "entidades-colectivos",
           "button": "Ver el recurso para entidades",
           "id": "entidades",
+          "downloads": {
+            "title": "Material descargable · Ejemplo para adaptar a vuestro espacio",
+            "items": [
+              {
+                "text": "Descarga el cartel (PDF, A3)",
+                "href": "assets/descarregables/cartel-colectivos-a3.pdf"
+              },
+              {
+                "text": "Descarga el cartel (PDF, A4)",
+                "href": "assets/descarregables/cartel-colectivos-a4.pdf"
+              },
+              {
+                "text": "Descarga la ficha (PDF, A4)",
+                "href": "assets/descarregables/ficha-colectivos.pdf"
+              }
+            ],
+            "note": "Son ejemplos de formato: podéis adaptarlos a vuestro centro. Llevan un QR que lleva a una página de ejemplo."
+          },
           "band": "entitats",
           "img": {"src": "centre-entitat_capcalera", "alt": "Una sala de una entidad social"}
         }
