@@ -71,7 +71,9 @@
           "img": {"src": "curs-malestar-emocional_terrassa", "alt": "Una persona sentada en la terraza de un bar, con auriculares"},
           "badge": "Malestar individual",
           "title": "Cuando la vida te desborda",
-          "text": "Ansiedad, duelo, conflictos y cansancio emocional"
+          "text": "Ansiedad, duelo, conflictos y cansancio emocional",
+          "href": "https://esperanzaactiva.org/malestar-emocional/",
+          "aria": "Saber más sobre el curso «Cuando la vida te desborda»"
         },
         {
           "icon": "users-three",
@@ -79,7 +81,9 @@
           "img": {"src": "curs-cura-collectiva_dones", "alt": "Un grupo de mujeres caminando juntas por una plaza del barrio"},
           "badge": "Prescripción social",
           "title": "Cuando cuidarnos es una tarea colectiva",
-          "text": "Apoyo mutuo, redes de cuidado y necesidad de conexión"
+          "text": "Apoyo mutuo, redes de cuidado y necesidad de conexión",
+          "href": "https://esperanzaactiva.org/cuidado-colectivo/",
+          "aria": "Saber más sobre el curso «Cuando cuidarnos es una tarea colectiva»"
         },
         {
           "icon": "globe",
@@ -87,7 +91,9 @@
           "img": {"src": "curs-accio-climatica_riu", "alt": "Una persona sentada en un banco mirando el río"},
           "badge": "Acción climática",
           "title": "Cuando el mundo te preocupa",
-          "text": "Crisis climática, ecoansiedad y futuro incierto"
+          "text": "Crisis climática, ecoansiedad y futuro incierto",
+          "href": "https://esperanzaactiva.org/accion-climatica/",
+          "aria": "Saber más sobre el curso «Cuando el mundo te preocupa»"
         },
         {
           "icon": "house",
@@ -95,7 +101,9 @@
           "img": {"src": "curs-sostenir-la-vida_parada-bus", "alt": "Gente esperando el autobús de madrugada"},
           "badge": "Bien común",
           "title": "Cuando sostener la vida se hace difícil",
-          "text": "Trabajo, vivienda, precariedad e incertidumbre económica"
+          "text": "Trabajo, vivienda, precariedad e incertidumbre económica",
+          "href": "https://esperanzaactiva.org/sostener-la-vida/",
+          "aria": "Saber más sobre el curso «Cuando sostener la vida se hace difícil»"
         },
         {
           "curs": "comu",

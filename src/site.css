@@ -1351,4 +1351,6 @@ mark.clau { background: none; color: inherit; text-decoration: underline; text-d
   .cards--compact:has(.card--cphoto):has(> .card:nth-child(5):last-child) > .card:nth-child(4) { grid-column: 2 / span 2; }
   .cards--compact:has(.card--cphoto):has(> .card:nth-child(5):last-child) > .card:nth-child(5) { grid-column: 4 / span 2; width: auto; }
 }
-.cards--compact .card--cphoto .btn { margin-top: 14px; }
+.cards--compact .card--course.card--cphoto { display: flex; flex-direction: column; }
+.cards--compact .card--cphoto .card__text { margin-bottom: 14px; }
+.cards--compact .card--cphoto .btn { margin-top: auto; }
