@@ -1318,3 +1318,10 @@ a.feature__opt:hover { background: #245786; color: #fff; }
 .cards--blue .card--pic .card__title { color: var(--blau-800); }
 .cards--blue .card--pic .card__text, .cards--blue .card--pic.card--course p { color: var(--ink); }
 @media (max-width: 560px) { .card--course.card--pic { padding: 0 20px 22px; } .card__pic { width: calc(100% + 40px); margin: 0 -20px 18px; } }
+
+/* /camins/ «Quatre cursos» amb foto (doc 78, 9/12/2026): foto 3:2 a dalt, tocant les vores; 1 columna al mòbil, 2 a tauleta, 4 a escriptori */
+.cards--compact:has(.card--cphoto) { grid-template-columns: minmax(0, 1fr); gap: 16px; }
+.cards--compact .card--course.card--cphoto { --cpx: 20px; display: block; text-align: left; padding: 0 var(--cpx) 22px; overflow: hidden; border-top: 3px solid var(--verd); }
+.cards--compact .card--cphoto .card__curs.card__curs--photo { grid-row: auto; width: calc(100% + 2 * var(--cpx)); margin: 0 calc(-1 * var(--cpx)) 16px; }
+@media (min-width: 560px) { .cards--compact:has(.card--cphoto) { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 1100px) { .cards--compact:has(.card--cphoto) { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
