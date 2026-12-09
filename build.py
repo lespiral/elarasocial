@@ -217,6 +217,48 @@ def price_rows(slug, lang, where):
 PHOTOS = json.loads((SRC / "img" / "fotos" / "fotos.json").read_text(encoding="utf-8")) if (SRC / "img" / "fotos" / "fotos.json").exists() else {}
 
 
+# Imatge de previsualització en compartir enllaços (doc 81): JPG 1200×630 (<300 KB) generat en construir la web a partir de la foto de capçalera de cada pàgina
+# (la de l'article als articles; la de la portada a les pàgines sense foto). Una sola font: si la foto canvia, el retall es refà. Es desa a assets/img/og/og-elara-<foto>.jpg.
+OG_W, OG_H, OG_MAX = 1200, 630, 290 * 1024
+OG_FILES = {}
+# Noms neutres per als fitxers (els mateixos a la versió catalana i a la castellana; així no semblen restes de català a /es/)
+OG_NAMES = {"elara-inici-capcalera-v2": "home", "elara-sobre-nosaltres-capcalera-v3": "about", "elara-que-fem_capcalera": "services", "elara-persones_capcalera": "people",
+            "elara-entitats-capcalera-v2": "organisations", "centre-escola_capcalera": "schools", "centre-salut_capcalera": "health", "centre-entitat_capcalera": "groups",
+            "centre-administracio_capcalera": "administration", "portada_parc": "park", "elara-camins-capcalera": "camins", "elara-articles-capcalera-v2": "articles",
+            "elara-contacte-capcalera-v2": "contact", "elara-articles-sostenir-el-mon": "article-sostenir-el-mon", "elara-articles-facilito-tqr": "article-facilito-tqr"}
+
+
+def og_focal(pos):
+    """«left center», «60% 40%», «center 15%» → (x, y) entre 0 i 1: el punt focal del retall."""
+    f = []
+    for tok, default in zip((pos or "center center").split()[:2], (0.5, 0.5)):
+        f.append({"left": 0.0, "top": 0.0, "center": 0.5, "right": 1.0, "bottom": 1.0}.get(tok, float(tok[:-1]) / 100 if tok.endswith("%") else default))
+    return (f + [0.5, 0.5])[:2]
+
+
+def og_jpg(p):
+    """Genera (una vegada) el JPG de previsualització d'una foto {"src","alt","pos"} i en retorna el nom."""
+    name = "og-elara-" + OG_NAMES.get(p["src"], re.sub(r"^elara-", "", p["src"])) + ".jpg"
+    if name in OG_FILES:
+        return name
+    from PIL import Image
+    import io
+    m = PHOTOS[p["src"]]
+    im = Image.open(SRC / "img" / "fotos" / f"{p['src']}-{max(m['widths'])}.webp").convert("RGB")
+    w, h = im.size
+    cw, ch = (w, round(w * OG_H / OG_W)) if w * OG_H >= h * OG_W else (round(h * OG_W / OG_H), h)   # el retall més gran amb proporció 1200:630
+    cw, ch = min(cw, w), min(ch, h)
+    fx, fy = og_focal(p.get("pos"))
+    x = round((w - cw) * fx); y = round((h - ch) * fy)
+    im = im.crop((x, y, x + cw, y + ch)).resize((OG_W, OG_H), Image.LANCZOS)
+    for q in range(90, 55, -4):
+        buf = io.BytesIO(); im.save(buf, "JPEG", quality=q, optimize=True, progressive=True)
+        if buf.tell() <= OG_MAX:
+            break
+    OG_FILES[name] = buf.getvalue()
+    return name
+
+
 # Dibuixos que ja no es pinten perquè una foto els substitueix (es conserven a src/templates/escenes/ per poder-los tornar a posar): no compten com a «plantilles que no es fan servir»
 REPLACED = set()
 
@@ -614,7 +656,12 @@ def render(template, path, lang="ca", slug=None, **ctx):
     for a in alts:
         a["url"] = SITE_URL + a["path"]
         a["href"] = aroot + a["path"]
-    out = ENVS[lang].get_template(template).render(root=root, aroot=aroot, canonical=canonical, alts=alts, **ctx)
+    og = None
+    if canonical:   # pàgines del sitemap: foto de capçalera / d'article, o la de la portada per defecte
+        ph = (ctx.get("page") or {}).get("head_photo") or (ctx.get("h") or {}).get("head_photo") or (ctx.get("article") or {}).get("photo") or LANG[lang]["home"].get("head_photo")
+        if ph:
+            og = {"url": f"{SITE_URL}assets/img/og/{og_jpg(ph)}", "alt": ph["alt"]}
+    out = ENVS[lang].get_template(template).render(root=root, aroot=aroot, canonical=canonical, alts=alts, og=og, **ctx)
     dest = OUT / path / "index.html" if not path.endswith(".html") else OUT / path
     dest.parent.mkdir(parents=True, exist_ok=True)
     dest.write_text(out, encoding="utf-8")
@@ -684,6 +731,10 @@ if (SRC / "fonts").exists():
     shutil.copytree(SRC / "fonts", OUT / "assets" / "fonts")
 if img.exists():
     shutil.copytree(img, OUT / "assets" / "img")
+if OG_FILES:
+    (OUT / "assets" / "img" / "og").mkdir(parents=True, exist_ok=True)
+    for _n, _b in OG_FILES.items():
+        (OUT / "assets" / "img" / "og" / _n).write_bytes(_b)
 (OUT / ".nojekyll").write_text("")
 if NOINDEX:
     (OUT / "robots.txt").write_text("User-agent: *\nDisallow: /\n")
