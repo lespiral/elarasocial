@@ -1354,3 +1354,7 @@ mark.clau { background: none; color: inherit; text-decoration: underline; text-d
 .cards--compact .card--course.card--cphoto { display: flex; flex-direction: column; }
 .cards--compact .card--cphoto .card__text { margin-bottom: 14px; }
 .cards--compact .card--cphoto .btn { margin-top: auto; }
+
+/* Paràgraf a sobre del botó «Veure l'esbós de la proposta» (pàgines d'entitats) */
+.block__actions-intro { max-width: 640px; margin: 28px auto 0; text-align: center; text-wrap: balance; }
+.block__actions-intro + .block__actions { margin-top: 16px; }

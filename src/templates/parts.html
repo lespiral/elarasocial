@@ -600,6 +600,8 @@
     </div>
     {% endif %}
 
+    {# "buttons_intro": paràgraf curt centrat a sobre dels botons (blocs de cursos de les pàgines d'entitats) #}
+    {% if s.buttons_intro and s.buttons and s.type not in ('cta', 'feature', 'strip', 'limits') %}<p class="block__actions-intro">{{ s.buttons_intro }}</p>{% endif %}
     {% if s.buttons and s.type not in ('cta', 'feature', 'strip', 'limits') %}<p class="block__actions block__actions--center">{% for b in s.buttons %}{{ button(b, root, 'btn--primary' if loop.first else 'btn--outline') }}{% endfor %}</p>{% endif %}
     {# "small_links": enllaços de text petits i centrats sota els botons: [{"text", "href"}] (doc 64, canvis 5 i 6) #}
     {% if s.small_links %}<p class="block__small">{% for l in s.small_links %}<a href="{{ link_href(l.href, root) }}"{% if l.href.startswith('http') %} rel="noopener"{% endif %}>{{ l.text }}</a>{% endfor %}</p>{% endif %}

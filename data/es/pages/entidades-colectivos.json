@@ -114,16 +114,11 @@
           "aria": "Saber más sobre el curso «Cuando lo que es de todos te importa»"
         }
       ],
+      "buttons_intro": "Hemos preparado un borrador de cómo podría ser la propuesta para vuestro espacio. Podemos editarlo y cambiarlo todo para ajustarnos a vuestra manera de trabajar y a vuestra imagen corporativa. ¿Queréis verlo?",
       "buttons": [
         {
-          "text": "Mira cómo sería en vuestro caso",
+          "text": "Ver el borrador de la propuesta",
           "href": "https://esperanzaactiva.org/centros/ejemplo-entidad/"
-        }
-      ],
-      "small_links": [
-        {
-          "text": "Ver todos los cursos en Caminos de Esperanza",
-          "href": "https://esperanzaactiva.org/"
         }
       ]
     },

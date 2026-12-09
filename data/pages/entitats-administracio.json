@@ -114,16 +114,11 @@
           "aria": "Saber-ne més sobre el curs «Quan el que és de tots t’importa»"
         }
       ],
+      "buttons_intro": "Hem preparat un esboç de com podria ser la proposta per al vostre espai. Podem editar-ho i canviar-ho tot per ajustar-nos a la vostra manera de treballar i a la vostra imatge corporativa. Voleu veure-ho?",
       "buttons": [
         {
-          "text": "Mira com seria en el vostre cas",
+          "text": "Veure l'esbós de la proposta",
           "href": "https://xn--esperanaactiva-mjb.cat/centres/exemple-administracio/"
-        }
-      ],
-      "small_links": [
-        {
-          "text": "Veure tots els cursos a Camins",
-          "href": "https://xn--esperanaactiva-mjb.cat/"
         }
       ]
     },
