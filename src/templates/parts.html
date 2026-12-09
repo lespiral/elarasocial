@@ -220,8 +220,6 @@
     {% if d.ask %}<p class="door__ask">{{ d.ask }}</p>{% endif %}
     {% if d.text %}<p class="door__text">{{ d.text }}</p>{% endif %}
     {% if d.list %}<ul class="door__list">{% for i in d.list %}<li><span class="door__tick" aria-hidden="true">{{ icon('check') }}</span><span>{{ i }}</span></li>{% endfor %}</ul>{% endif %}
-    {# "downloads": {"title", "items": [{"text", "href": "assets/descarregables/<pdf>"}], "note"}: PDF d'exemple (cartells i fitxa) de cada porta de /entitats/camins/ (9/12/2026); s'obren en pestanya nova #}
-    {% if d.downloads %}<div class="door__dl"><p class="door__dl-title">{{ d.downloads.title }}</p><ul class="door__dl-list">{% for dl in d.downloads["items"] %}<li><a class="door__dl-link" href="{{ aroot }}{{ dl.href }}" target="_blank" rel="noopener">{{ icon('download-simple') }}<span>{{ dl.text }}</span></a></li>{% endfor %}</ul>{% if d.downloads.note %}<p class="door__dl-note">{{ d.downloads.note }}</p>{% endif %}</div>{% endif %}
     <a class="btn {{ 'btn--light' if d.style == 'dark' else 'btn--primary' }} btn--block door__go" href="{{ link_href(d.href, root) }}">{{ d.button }}</a>
   </article>
   {% endfor %}

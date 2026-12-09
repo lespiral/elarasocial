@@ -1374,20 +1374,3 @@ mark.clau { background: none; color: inherit; text-decoration: underline; text-d
 .tile__i--verd { background: #e4ece0; color: #3d5c36; }
 .tile__i--sol { background: #f6ecc9; color: #8a6a12; }
 .tile__i--blau { background: #dbe6f1; color: #01315b; }
-
-/* Material descarregable de les portes de /entitats/camins/ (cartells i fitxa en PDF; 9/12/2026) */
-.door__dl { margin-top: 6px; padding-top: 16px; border-top: 1px solid rgba(1, 49, 91, .16); display: grid; gap: 8px; }
-.door--dark .door__dl { border-top-color: rgba(255, 255, 255, .26); }
-.door__dl-title { margin: 0; font: 800 .8rem/1.35 var(--font-head); letter-spacing: .06em; text-transform: uppercase; color: var(--verd-fosc); }
-.door--dark .door__dl-title { color: var(--verd-clar); }
-.door__dl-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 2px; }
-.door__dl-link { display: flex; align-items: center; gap: 10px; min-height: 44px; padding: 4px 0; font: 700 1rem/1.3 var(--font-head); color: var(--blau-800); text-decoration: underline; text-decoration-color: rgba(1, 49, 91, .35); text-underline-offset: 3px; }
-.door__dl-link:hover, .door__dl-link:focus-visible { color: var(--blau-900); text-decoration-color: currentColor; }
-.door__dl-link .i { flex: none; width: 20px; height: 20px; color: var(--verd-fosc); }
-.door--dark .door__dl-link { color: #fff; text-decoration-color: rgba(255, 255, 255, .5); }
-.door--dark .door__dl-link:hover, .door--dark .door__dl-link:focus-visible { color: #fff; text-decoration-color: #fff; }
-.door--dark .door__dl-link .i { color: var(--verd-clar); }
-.door__dl-note { margin: 2px 0 0; font-size: .88rem; line-height: 1.45; color: var(--muted); }
-.door--dark .door__dl-note { color: #c9d6e6; }
-.door__dl + .door__go { margin-top: 14px; }
-
