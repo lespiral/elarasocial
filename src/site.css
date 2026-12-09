@@ -1325,3 +1325,9 @@ a.feature__opt:hover { background: #245786; color: #fff; }
 .cards--compact .card--cphoto .card__curs.card__curs--photo { grid-row: auto; width: calc(100% + 2 * var(--cpx)); margin: 0 calc(-1 * var(--cpx)) 16px; }
 @media (min-width: 560px) { .cards--compact:has(.card--cphoto) { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (min-width: 1100px) { .cards--compact:has(.card--cphoto) { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+
+/* Fotos dels articles (doc 79): la foto manté la proporció i les cantonades de la figura */
+.article__image .foto { height: auto; aspect-ratio: 16 / 9; border-radius: var(--radius-lg); box-shadow: var(--shadow-sm); }
+
+/* Definició clau subratllada amb el groc de marca (Sobre nosaltres): subratllat net, que segueix la línia si es trenca */
+mark.clau { background: none; color: inherit; text-decoration: underline; text-decoration-color: #e2c668; text-decoration-thickness: 3px; text-underline-offset: 4px; text-decoration-skip-ink: none; -webkit-box-decoration-break: clone; box-decoration-break: clone; }

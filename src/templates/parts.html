@@ -132,7 +132,7 @@
   {% for a in list %}
   <li class="post">
     <a class="post__link" href="{{ root }}{{ a.slug }}/">
-      {% if a.image %}<span class="post__img"><img src="{{ aroot }}assets/img/{{ a.image }}" alt="" loading="lazy"></span>{% endif %}
+      {% if a.photo %}<span class="post__img">{{ foto(a.photo, '(max-width: 560px) 92vw, (max-width: 899px) 46vw, 380px') }}</span>{% elif a.image %}<span class="post__img"><img src="{{ aroot }}assets/img/{{ a.image }}" alt="" loading="lazy"></span>{% endif %}
       <span class="post__body">
         <time class="post__date" datetime="{{ a.date }}">{{ a.date_text }}</time>
         <span class="post__title">{{ a.title }}</span>

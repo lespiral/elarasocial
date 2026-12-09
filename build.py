@@ -53,14 +53,20 @@ def html(s):
 
 
 BOLD = re.compile(r"\*\*(.+?)\*\*")
+MARK = re.compile(r"==(.+?)==")  # ==text== → <mark class="clau"> (subratllat de marca; doc de l'Aleix 9/12/2026)
+
+
+def _inline(s):
+    s = BOLD.sub(r"<strong>\1</strong>", s)
+    return MARK.sub(r'<mark class="clau">\1</mark>', s)
 
 
 def bold(v):
     """**text** en qualsevol text d'una secció → negreta. Recorre llistes, targetes i preguntes."""
     if isinstance(v, Markup):
-        return Markup(BOLD.sub(r"<strong>\1</strong>", str(v))) if "**" in v else v
+        return Markup(_inline(str(v))) if ("**" in v or "==" in v) else v
     if isinstance(v, str):
-        return Markup(BOLD.sub(r"<strong>\1</strong>", str(escape(v)))) if "**" in v else v
+        return Markup(_inline(str(escape(v)))) if ("**" in v or "==" in v) else v
     if isinstance(v, list):
         return [bold(x) for x in v]
     if isinstance(v, tuple):
@@ -472,6 +478,8 @@ for lang in LANGS:
             errors.append(f"{f.relative_to(ROOT)}: ja hi ha una pàgina amb l'adreça /{a['slug']}/")
         if a.get("image") and not (SRC / "img" / a["image"]).exists():
             errors.append(f"{f.relative_to(ROOT)}: no trobo la imatge src/img/{a['image']}")
+        if a.get("photo"):
+            check_photo(a["photo"], f"{f.relative_to(ROOT)} (photo)")
         a["date_text"] = data_llarga(a["date"], lang)
         first = next(b for b in a["body"] if isinstance(b, str))
         a["summary"] = a.get("summary") or (first if len(first) <= 230 else first[:230].rsplit(" ", 1)[0] + "…")

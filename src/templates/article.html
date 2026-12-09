@@ -1,5 +1,5 @@
 {% extends "base.html" %}
-{% from "parts.html" import article_cards with context %}
+{% from "parts.html" import article_cards, foto with context %}
 {% block content %}
 {# Un article de data/articles/<adreça>.json: "title", "date", "author", "image", "body" (paràgrafs i {"h2": ...} / {"h3": ...}) #}
 <article class="article">
@@ -10,7 +10,9 @@
       <p class="article__meta">{{ article.author }} · {{ (article.words / 200)|round(0, 'ceil')|int }} minuts de lectura</p>
     </div>
   </header>
-  {% if article.image %}
+  {% if article.photo %}
+  <figure class="article__image wrap wrap--mid">{{ foto(article.photo, '(max-width: 760px) 94vw, 900px', eager=True) }}</figure>
+  {% elif article.image %}
   <figure class="article__image wrap wrap--mid"><img src="{{ aroot }}assets/img/{{ article.image }}" alt="{{ article.image_alt or '' }}" loading="eager"></figure>
   {% endif %}
   <div class="article__body wrap wrap--narrow">

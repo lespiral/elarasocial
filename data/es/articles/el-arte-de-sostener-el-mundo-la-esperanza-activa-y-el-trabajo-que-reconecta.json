@@ -3,8 +3,7 @@
   "title": "El arte de sostener el mundo: la Esperanza Activa y el Trabajo que Reconecta",
   "date": "2026-03-20",
   "author": "Aleix Boronat",
-  "image": "articles/lart-de-sostenir-el-mon.jpg",
-  "image_alt": "",
+  "photo": {"src": "elara-articles-sostenir-el-mon", "alt": "Una mujer sentada en los peldaños de una escalera de vecinos, mirando el móvil, con una bolsa de la compra y un casco de bicicleta a los pies", "pos": "60% 40%"},
   "body": [
     "Vivimos en una época que a veces nos pide demasiado. Si abres un momento el teléfono y repasas las noticias enseguida encontrarás la sombra de una crisis climática que ya no es una advertencia lejana, sino una realidad palpable, con ecosistemas fundamentales en peligro y temperaturas que no paran de subir, llevándonos hacia fenómenos extremos.",
     "Pero, por otro lado, y esto es lo que a menudo nos toca cada mañana, tenemos la urgencia abrumadora de nuestra cotidianidad.",
