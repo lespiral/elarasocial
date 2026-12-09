@@ -66,7 +66,7 @@
       "tone": "compact",
       "band": "cream",
       "id": "cursos",
-      "title": "Quatre cursos, segons el moment que vius",
+      "title": "Cinc cursos, segons el moment que vius",
       "notice": {
         "title": "Els cursos s'obriran aviat.",
         "text": "Escriu-nos i t'avisarem quan s'obrin.",
@@ -103,6 +103,14 @@
           "img": {"src": "curs-sostenir-la-vida_parada-bus", "alt": "Gent esperant l’autobús de matinada"},
           "title": "Quan sostenir la vida es fa difícil",
           "text": "Feina, habitatge, precarietat i incertesa econòmica"
+        },
+        {
+          "curs": "comu",
+          "img": {"src": "curs-el-que-es-de-tots_veins-a-la-cantonada", "alt": "Un grup de veïns i veïnes reunits a una cantonada del barri; una persona explica alguna cosa i la resta escolta"},
+          "title": "Quan el que és de tots t’importa",
+          "text": "Un curs en línia per escoltar què t’importa i fer un primer pas, per petit que sigui.",
+          "href": "https://xn--esperanaactiva-mjb.cat/[PENDENT: adreça (slug) de la pàgina del curs 5 a la web de Camins]",
+          "aria": "Saber-ne més sobre el curs «Quan el que és de tots t’importa»"
         }
       ]
     },

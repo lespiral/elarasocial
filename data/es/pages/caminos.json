@@ -66,7 +66,7 @@
       "tone": "compact",
       "band": "cream",
       "id": "cursos",
-      "title": "Cuatro cursos, según el momento que vives",
+      "title": "Cinco cursos, según el momento que vives",
       "notice": {
         "title": "Los cursos se abrirán pronto.",
         "text": "Escríbenos y te avisaremos cuando se abran.",
@@ -103,6 +103,14 @@
           "img": {"src": "curs-sostenir-la-vida_parada-bus", "alt": "Gente esperando el autobús de madrugada"},
           "title": "Cuando sostener la vida se hace difícil",
           "text": "Trabajo, vivienda, precariedad e incertidumbre económica"
+        },
+        {
+          "curs": "comu",
+          "img": {"src": "curs-el-que-es-de-tots_veins-a-la-cantonada", "alt": "Un grupo de vecinos y vecinas reunidos en una esquina del barrio; una persona explica algo y el resto escucha"},
+          "title": "Cuando lo que es de todos te importa",
+          "text": "Un curso en línea para escuchar qué te importa y dar un primer paso, por pequeño que sea.",
+          "href": "https://esperanzaactiva.org/[PENDENT: adreça (slug) de la pàgina del curs 5 a la web de Camins]",
+          "aria": "Saber más sobre el curso «Cuando lo que es de todos te importa»"
         }
       ]
     },

@@ -15,7 +15,7 @@ Fa servir el mateix sistema que la web de Camins d'Esperança [Activa]
 L'adreça pública i si la web ha de sortir als cercadors es configuren a
 data/site.json, a "publish": {"url": ..., "index": true/false}.
 """
-import json, re, shutil, sys, time, unicodedata
+import json, os, re, shutil, sys, time, unicodedata
 from pathlib import Path
 from urllib.parse import urlparse
 from jinja2 import Environment, FileSystemLoader, select_autoescape, TemplateNotFound
@@ -319,7 +319,8 @@ def prepare_sections(sections, where, lang="ca"):
             if isinstance(it, dict) and it.get("img"):
                 check_photo(it["img"], f"{where}: «{it.get('title')}»")
                 if it.get("curs"):
-                    REPLACED.add(f"escenes/curs-{it['curs']}.html")
+                    if (SRC / "templates" / "escenes" / f"curs-{it['curs']}.html").exists():
+                        REPLACED.add(f"escenes/curs-{it['curs']}.html")
                 elif it.get("band"):
                     REPLACED.add(f"escenes/{'door' if t == 'doors' else 'band'}-{it['band']}.html")
         # C4 · Ranures d'imatge en arc: només es mostren si la imatge és a src/img/ (cap quadre buit mentre no hi sigui)
@@ -336,7 +337,9 @@ def prepare_sections(sections, where, lang="ca"):
         for it in s.get("items", []) if t in ("cards", "list") else []:
             if isinstance(it, dict) and it.get("mini") and not (SRC / "templates" / "escenes" / f"mini-{it['mini']}.html").exists():
                 errors.append(f"{where}: no trobo el mini-dibuix de targeta src/templates/escenes/mini-{it['mini']}.html")
-            if isinstance(it, dict) and it.get("curs") and not (SRC / "templates" / "escenes" / f"curs-{it['curs']}.html").exists():
+            if isinstance(it, dict) and "href" in it and not str(it["href"] or "").strip():
+                errors.append(f"{where}: la targeta «{it.get('title')}» té un enllaç buit")
+            if isinstance(it, dict) and it.get("curs") and not it.get("img") and not (SRC / "templates" / "escenes" / f"curs-{it['curs']}.html").exists():
                 errors.append(f"{where}: no trobo el dibuix de fitxa de curs src/templates/escenes/curs-{it['curs']}.html")
             if isinstance(it, dict) and it.get("band") and not (SRC / "templates" / "escenes" / f"band-{it['band']}.html").exists():
                 errors.append(f"{where}: no trobo l'escena de targeta src/templates/escenes/band-{it['band']}.html")
@@ -719,6 +722,10 @@ for lang in LANGS:
         dest.parent.mkdir(parents=True, exist_ok=True)
         dest.write_text(REDIRECT.format(title=site["name"], to=to, lang=lang, msg="Esta página ha cambiado de dirección" if lang == "es" else "Aquesta pàgina ha canviat d'adreça"), encoding="utf-8")
         n_redirects += 1
+# Una marca [PENDENT] vol dir que falta una dada o un enllaç: no es genera la web per publicar.
+# Només es deixa passar per fer una previsualització local: PREVIEW=1 python3 build.py (i llavors NO es fa commit de docs/).
+if pending and not os.environ.get("PREVIEW"):
+    errors.append(f"hi ha {pending} marques [PENDENT] a la web generada (p. ex. un enllaç sense adreça): no es pot publicar fins que es resolguin. Per veure-ho en local: PREVIEW=1 python3 build.py (sense fer commit de docs/)")
 if errors:
     print("No s'ha generat la web. Cal arreglar:", *("- " + e for e in errors), sep="\n")
     shutil.rmtree(OUT)
