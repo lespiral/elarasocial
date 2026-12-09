@@ -180,19 +180,22 @@
       ],
       "downloads": {
         "title": "Material descarregable",
-        "label": "En construcció",
-        "link": "Descarrega l'exemple",
         "note": "Són exemples genèrics. Els adaptem al vostre centre quan decidiu orientar-hi.",
         "items": [
           {
             "title": "Fitxa per a l'AFA i el claustre",
             "text": "Una pàgina, amb QR.",
-            "url": ""
+            "links": [
+              { "text": "Descarrega la fitxa (PDF, A4)", "href": "assets/descarregables/fitxa-escoles.pdf" }
+            ]
           },
           {
             "title": "Cartell amb QR",
             "text": "Per al tauler d'anuncis del centre.",
-            "url": ""
+            "links": [
+              { "text": "Descarrega el cartell (PDF, A3)", "href": "assets/descarregables/cartell-escoles-a3.pdf" },
+              { "text": "Descarrega el cartell (PDF, A4)", "href": "assets/descarregables/cartell-escoles-a4.pdf" }
+            ]
           }
         ]
       }

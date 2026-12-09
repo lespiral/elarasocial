@@ -592,12 +592,12 @@
       </div>
     {% endif %}
 
-    {# "downloads": material descarregable. {"title", "label", "link", "note", "items": [{"title", "text", "url"}]}: amb "url" buit, la targeta diu "label" (En construcció) i no té cap enllaç; quan hi ha el PDF, s'hi posa l'adreça a "url" i surt l'enllaç "link". #}
+    {# "downloads": material descarregable. {"title", "label", "link", "note", "items": [{"title", "text", "links": [{"text", "href": "assets/descarregables/<pdf>"}]}]}: cada "links" és un botó de descàrrega (PDF, pestanya nova); sense "links" ni "url", la targeta diu "label" (En construcció); "url" = enllaç de text antic. #}
     {% if s.downloads %}{% set dl = s.downloads %}
     <div class="dl">
       <h3 class="dl__t">{{ dl.title }}</h3>
       <ul class="dl__l">{% for it in dl["items"] %}
-        <li class="dl__i{% if not it.url %} is-soon{% endif %}"><span class="dl__ic" aria-hidden="true">{{ icon('file-text') }}</span><div class="dl__b"><strong class="dl__n">{{ it.title }}</strong><span class="dl__d">{{ it.text }}</span>{% if it.url %}<a class="dl__go" href="{{ it.url }}" rel="noopener">{{ dl.link }} {{ icon('arrow') }}</a>{% else %}<span class="dl__tag">{{ dl.label }}</span>{% endif %}</div></li>{% endfor %}
+        <li class="dl__i{% if not it.url and not it.links %} is-soon{% endif %}"><span class="dl__ic" aria-hidden="true">{{ icon('file-text') }}</span><div class="dl__b"><strong class="dl__n">{{ it.title }}</strong><span class="dl__d">{{ it.text }}</span>{% if it.links %}<span class="dl__btns">{% for lk in it.links %}<a class="btn btn--soft dl__btn" href="{{ aroot }}{{ lk.href }}" target="_blank" rel="noopener">{{ icon('download-simple') }}<span>{{ lk.text }}</span></a>{% endfor %}</span>{% elif it.url %}<a class="dl__go" href="{{ it.url }}" rel="noopener">{{ dl.link }} {{ icon('arrow') }}</a>{% else %}<span class="dl__tag">{{ dl.label }}</span>{% endif %}</div></li>{% endfor %}
       </ul>
       {% if dl.note %}<p class="dl__note">{{ dl.note }}</p>{% endif %}
     </div>

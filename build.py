@@ -323,6 +323,11 @@ def prepare_sections(sections, where, lang="ca"):
                         REPLACED.add(f"escenes/curs-{it['curs']}.html")
                 elif it.get("band"):
                     REPLACED.add(f"escenes/{'door' if t == 'doors' else 'band'}-{it['band']}.html")
+        # Material descarregable (clau "downloads" d'una secció): cada PDF enllaçat ha d'existir a src/descarregables/
+        for it in (s.get("downloads") or {}).get("items", []):
+            for lk in it.get("links", []):
+                if not lk.get("href", "").startswith("assets/descarregables/") or not (SRC / "descarregables" / lk["href"].split("/")[-1]).exists():
+                    errors.append(f"{where}: el descarregable {lk.get('href')!r} no és a src/descarregables/")
         # C4 · Ranures d'imatge en arc: només es mostren si la imatge és a src/img/ (cap quadre buit mentre no hi sigui)
         ranures = [a for a in ([s["side_arc"]] if s.get("side_arc") else []) + (s.get("images") or [])]
         for k, a in enumerate(ranures):
@@ -741,6 +746,8 @@ if (SRC / "fonts").exists():
     shutil.copytree(SRC / "fonts", OUT / "assets" / "fonts")
 if img.exists():
     shutil.copytree(img, OUT / "assets" / "img")
+if (SRC / "descarregables").exists():
+    shutil.copytree(SRC / "descarregables", OUT / "assets" / "descarregables")
 if OG_FILES:
     (OUT / "assets" / "img" / "og").mkdir(parents=True, exist_ok=True)
     for _n, _b in OG_FILES.items():

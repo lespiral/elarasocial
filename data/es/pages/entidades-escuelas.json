@@ -180,19 +180,22 @@
       ],
       "downloads": {
         "title": "Material descargable",
-        "label": "En construcción",
-        "link": "Descarga el ejemplo",
         "note": "Son ejemplos genéricos. Los adaptamos a vuestro centro cuando decidáis orientar.",
         "items": [
           {
             "title": "Ficha para la AFA y el claustro",
             "text": "Una página, con QR.",
-            "url": ""
+            "links": [
+              { "text": "Descarga la ficha (PDF, A4)", "href": "assets/descarregables/ficha-escuelas.pdf" }
+            ]
           },
           {
             "title": "Cartel con QR",
             "text": "Para el tablón de anuncios del centro.",
-            "url": ""
+            "links": [
+              { "text": "Descarga el cartel (PDF, A3)", "href": "assets/descarregables/cartel-escuelas-a3.pdf" },
+              { "text": "Descarga el cartel (PDF, A4)", "href": "assets/descarregables/cartel-escuelas-a4.pdf" }
+            ]
           }
         ]
       }

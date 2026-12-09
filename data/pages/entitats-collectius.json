@@ -192,19 +192,22 @@
       ],
       "downloads": {
         "title": "Material descarregable",
-        "label": "En construcció",
-        "link": "Descarrega l'exemple",
         "note": "Són exemples genèrics. Els adaptem al vostre espai quan decidiu orientar-hi.",
         "items": [
           {
             "title": "Cartell amb QR",
             "text": "Per al vostre local.",
-            "url": ""
+            "links": [
+              { "text": "Descarrega el cartell (PDF, A3)", "href": "assets/descarregables/cartell-collectius-a3.pdf" },
+              { "text": "Descarrega el cartell (PDF, A4)", "href": "assets/descarregables/cartell-collectius-a4.pdf" }
+            ]
           },
           {
             "title": "Fitxa per a les persones que passen pel vostre espai",
             "text": "Una pàgina, amb QR.",
-            "url": ""
+            "links": [
+              { "text": "Descarrega la fitxa (PDF, A4)", "href": "assets/descarregables/fitxa-collectius.pdf" }
+            ]
           }
         ]
       }

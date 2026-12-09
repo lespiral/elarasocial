@@ -180,19 +180,22 @@
       ],
       "downloads": {
         "title": "Material descargable",
-        "label": "En construcción",
-        "link": "Descarga el ejemplo",
         "note": "Son ejemplos genéricos. Los adaptamos a vuestro servicio cuando decidáis orientar.",
         "items": [
           {
             "title": "Ficha para profesionales",
             "text": "Una página, con QR.",
-            "url": ""
+            "links": [
+              { "text": "Descarga la ficha (PDF, A4)", "href": "assets/descarregables/ficha-administracion.pdf" }
+            ]
           },
           {
             "title": "Cartel con QR",
             "text": "Para servicios sociales y centros cívicos.",
-            "url": ""
+            "links": [
+              { "text": "Descarga el cartel (PDF, A3)", "href": "assets/descarregables/cartel-administracion-a3.pdf" },
+              { "text": "Descarga el cartel (PDF, A4)", "href": "assets/descarregables/cartel-administracion-a4.pdf" }
+            ]
           }
         ]
       }

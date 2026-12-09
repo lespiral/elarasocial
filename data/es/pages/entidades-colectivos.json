@@ -192,19 +192,22 @@
       ],
       "downloads": {
         "title": "Material descargable",
-        "label": "En construcción",
-        "link": "Descarga el ejemplo",
         "note": "Son ejemplos genéricos. Los adaptamos a vuestro espacio cuando decidáis orientar.",
         "items": [
           {
             "title": "Cartel con QR",
             "text": "Para vuestro local.",
-            "url": ""
+            "links": [
+              { "text": "Descarga el cartel (PDF, A3)", "href": "assets/descarregables/cartel-colectivos-a3.pdf" },
+              { "text": "Descarga el cartel (PDF, A4)", "href": "assets/descarregables/cartel-colectivos-a4.pdf" }
+            ]
           },
           {
             "title": "Ficha para las personas que pasan por vuestro espacio",
             "text": "Una página, con QR.",
-            "url": ""
+            "links": [
+              { "text": "Descarga la ficha (PDF, A4)", "href": "assets/descarregables/ficha-colectivos.pdf" }
+            ]
           }
         ]
       }

@@ -180,19 +180,22 @@
       ],
       "downloads": {
         "title": "Material descarregable",
-        "label": "En construcció",
-        "link": "Descarrega l'exemple",
         "note": "Són exemples genèrics. Els adaptem al vostre servei quan decidiu orientar-hi.",
         "items": [
           {
             "title": "Fitxa per a professionals",
             "text": "Una pàgina, amb QR.",
-            "url": ""
+            "links": [
+              { "text": "Descarrega la fitxa (PDF, A4)", "href": "assets/descarregables/fitxa-administracio.pdf" }
+            ]
           },
           {
             "title": "Cartell amb QR",
             "text": "Per a serveis socials i centres cívics.",
-            "url": ""
+            "links": [
+              { "text": "Descarrega el cartell (PDF, A3)", "href": "assets/descarregables/cartell-administracio-a3.pdf" },
+              { "text": "Descarrega el cartell (PDF, A4)", "href": "assets/descarregables/cartell-administracio-a4.pdf" }
+            ]
           }
         ]
       }
