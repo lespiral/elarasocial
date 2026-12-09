@@ -3,7 +3,7 @@
   "title": "Acompañamiento individual",
   "metafora": {
     "name": "costat",
-    "text": "Alguien que camina a tu lado, a tu ritmo, mientras la niebla se levanta."
+    "text": "Alguien que camina a tu lado, a tu ritmo."
   },
   "kicker": "A tu lado y a tu ritmo",
   "lead": "Del malestar a la acción con sentido",
@@ -21,7 +21,7 @@
       "id": "presentacion",
       "paragraphs": [
         "El paso hacia una vida con más coherencia no tienes que darlo en soledad.",
-        "Te ofrecemos **un espacio de mentoría individual, online o presencial**, para detenerte y aterrizar el proceso de cambio en tu realidad.",
+        "Te ofrecemos **un espacio de acompañamiento individual, online o presencial**, para detenerte y aterrizar el proceso de cambio en tu realidad.",
         "Un refugio donde aprender a sostener las emociones difíciles del día a día y trazar una hoja de ruta para **transformar la incertidumbre en acción con sentido**."
       ],
       "buttons": [
@@ -120,7 +120,7 @@
         ],
         [
           "¿Es terapia?",
-          "<p>Es un acompañamiento de mentoría vivencial basado en prácticas, reflexión e integración. Si buscas psicoterapia clínica por un diagnóstico específico, te podemos orientar o derivar según el caso.</p>"
+          "<p>Es un acompañamiento de mentoría vivencial basado en prácticas, reflexión e integración. Si buscas un acompañamiento más psicoterapéutico, te podemos orientar o derivar hacia los psicólogos y terapeutas gestalt de L’Espiral, según el caso.</p>"
         ],
         [
           "¿Online funciona igual que presencial?",

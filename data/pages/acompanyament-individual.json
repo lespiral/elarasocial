@@ -2,7 +2,7 @@
   "title": "Acompanyament individual",
   "metafora": {
     "name": "costat",
-    "text": "Algú que camina al teu costat, al teu ritme, mentre la boira s’aixeca."
+    "text": "Algú que camina al teu costat, al teu ritme."
   },
   "kicker": "Al teu costat i al teu ritme",
   "lead": "Del malestar a l’acció amb sentit",
@@ -30,7 +30,7 @@
       "id": "presentacio",
       "paragraphs": [
         "El pas cap a una vida amb més coherència no l’has de fer en solitud.",
-        "T’oferim **un espai de mentoria individual, online o presencial**, per aturar-te i aterrar el procés de canvi a la teva realitat.",
+        "T’oferim **un espai d’acompanyament individual, online o presencial**, per aturar-te i aterrar el procés de canvi a la teva realitat.",
         "Un refugi on aprendre a sostenir les emocions difícils del dia a dia i traçar un full de ruta per **transformar la incertesa en acció amb sentit**."
       ],
       "buttons": [
@@ -129,7 +129,7 @@
         ],
         [
           "És teràpia?",
-          "<p>És un acompanyament de mentoria vivencial basat en pràctiques, reflexió i integració. Si busques psicoteràpia clínica per un diagnòstic específic, t’ho podem orientar o derivar segons el cas.</p>"
+          "<p>És un acompanyament de mentoria vivencial basat en pràctiques, reflexió i integració. Si busques un acompanyament més psicoterapèutic, et podem orientar o derivar cap als psicòlegs i terapeutes gestalt de L’Espiral, segons el cas.</p>"
         ],
         [
           "Online funciona igual que presencial?",
