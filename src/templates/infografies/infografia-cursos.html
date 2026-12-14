@@ -210,22 +210,22 @@
 
   /* ---------- TEXTOS I ENLLAÇOS (els de les targetes dels cursos de les dues pàgines de les 7 passes; es poden canviar aquí) ---------- */
   var BASE = ""; // els cursos són a Thinkific: enllaços complets
-  var TK = "https://espiral-elara-social.thinkific.com/products/courses/";
+  // 14/12/2026: els quatre cursos passen a "Properament" (soon: true) i s'han tret els enllaços directes a Thinkific; es recuperen de git (a8e3730).
   var ORG = root.getAttribute("data-variant") === "organitzacions";
   // En el mateix ordre que les targetes de sota. "text": el subtítol de la targeta (per a persones / per a organitzacions)
   var COURSES = [
     { scene: "casa", title: "Quan sostenir la vida es fa difícil", short: "Sostenir la vida", themes: "feina, habitatge, precarietat…",
       text: ORG ? "Feina, habitatge, precarietat i incertesa econòmica" : "Feina, habitatge, precarietat i incertesa econòmica",
-      badge: "Economia Social i Solidària", href: TK + "Quan-sostenir-la-vida-es-fa-difIcil-7-passes-esperanca-activa" },
+      badge: "Economia Social i Solidària", soon: true },
     { scene: "mon", title: "Quan el món et preocupa", short: "El futur del planeta", themes: "canvi climàtic, ecosistemes…",
       text: ORG ? "Canvi climàtic, territori i futur" : "Canvi climàtic, degradació dels ecosistemes i incertesa davant del futur",
-      badge: "Acció climàtica", href: TK + "Quan-el-mon-et-preocupa-7-passes-esperanca-activa" },
+      badge: "Acció climàtica", soon: true },
     { scene: "cuidar", title: "Quan cuidar-nos és una tasca col·lectiva", short: "Cuidar-nos", themes: "malestar, soledat, suport…",
       text: ORG ? "Malestar emocional, vincles, suport i prescripció social" : "Malestar emocional, soledat, manca de suport i necessitat de comunitat",
-      badge: "Salut Mental Comunitària", href: TK + "Quan-cuidar-nos-es-una-tasca-col-lectiva-7-passes-esperanca-activa" },
+      badge: "Salut Mental Comunitària", soon: true },
     { scene: "vida", title: "Quan la vida et desborda", short: "La vida et desborda", themes: "ansietat, dols, conflictes…",
       text: ORG ? "Ansietat, dols i moments difícils" : "Ansietat, dols, separacions, conflictes i moments de vulnerabilitat",
-      badge: "Malestar personal", href: TK + "Quan-la-vida-et-desborda-ansietat-malestar-emocional-7-passes-cap-esperanca-activa" }
+      badge: "Malestar personal", soon: true }
   ];
   // Un curs nou que encara no estigui actiu: afegeix-hi "soon: true" i surt amb la marca "Properament" i sense enllaç
   var PASSES = { kick: "Cada curs", title: "7 passes", sub: "set frases senzilles",
