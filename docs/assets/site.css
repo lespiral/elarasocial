@@ -1379,3 +1379,28 @@ mark.clau { background: none; color: inherit; text-decoration: underline; text-d
 .tile__i--verd { background: #e4ece0; color: #3d5c36; }
 .tile__i--sol { background: #f6ecc9; color: #8a6a12; }
 .tile__i--blau { background: #dbe6f1; color: #01315b; }
+
+/* Formulari de contacte */
+.cform { max-width: 520px; margin: 22px auto 0; text-align: left; }
+.cform[hidden], .cform__ok[hidden] { display: none; }
+.contact-box .cform__f { margin: 0 0 14px; }
+.cform label { display: block; font-weight: 700; margin-bottom: 4px; }
+.cform__opt { font-weight: 400; color: var(--muted); }
+.cform input:not([type=checkbox]), .cform textarea { display: block; width: 100%; min-height: 48px; padding: 10px 14px; font: inherit; font-size: 1rem; color: var(--ink); background: #fff; border: 1px solid #6b7885; border-radius: var(--radius-sm); }
+.cform textarea { min-height: 132px; resize: vertical; }
+.cform input:focus-visible, .cform textarea:focus-visible { outline: 3px solid var(--verd); outline-offset: 2px; }
+.cform [aria-invalid=true] { border-color: #a3261b !important; border-width: 2px !important; }
+.cform__check label { display: flex; gap: 10px; align-items: flex-start; min-height: 44px; padding-top: 10px; margin: 0; font-weight: 400; }
+.cform__check input { flex: none; width: 22px; height: 22px; margin: 0; accent-color: var(--blau-800); }
+.contact-box .cform__info { margin: 12px 0 0; font-size: .92rem; text-align: center; }
+.cform__info a { text-decoration: underline; text-underline-offset: 2px; }
+.cform__e, .cform__msg { display: block; color: #8c1f16; font-size: .92rem; font-weight: 700; }
+.cform__e:empty { display: none; }
+.cform__e { margin-top: 4px; }
+.contact-box .cform__msg { margin: 0 0 12px; }
+.contact-box .cform__msg:empty { margin: 0; }
+.contact-box .cform__send { margin: 0; text-align: center; }
+.cform__send .btn { min-height: 48px; min-width: min(100%, 260px); }
+.cform__send .btn:disabled { opacity: .7; cursor: progress; transform: none; }
+.cform__trap { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+.contact-box .cform__ok { max-width: 520px; margin: 22px auto 0; padding: 18px 20px; background: #fff; border: 2px solid var(--verd); border-radius: var(--radius); font-weight: 700; }

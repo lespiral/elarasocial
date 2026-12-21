@@ -172,6 +172,59 @@
       if (b) setForm(b.getAttribute('data-form-value'));
     } else show(box.getAttribute('data-default'), false, false);
   })();
+  // Formulari de contacte: validació, enviament al servei i missatges (els textos venen dels atributs data-, per llengua)
+  (function () {
+    var form = document.querySelector('[data-cform]');
+    if (!form || !window.fetch || !window.URLSearchParams) return; // sense això, queden el telèfon i el correu
+    var t0 = Date.now(), busy = false;
+    var btn = form.querySelector('button[type=submit]'), label = btn.textContent, msg = form.querySelector('.cform__msg'), ok = form.nextElementSibling;
+    var fields = Array.prototype.slice.call(form.querySelectorAll('[data-error]'));
+    function text(key) { return (form.getAttribute('data-' + key) || '').replace('{telefon}', form.getAttribute('data-phone')).replace('{correu}', form.getAttribute('data-mail')); }
+    function check(el) {
+      var v = el.value.trim();
+      var good = el.type === 'checkbox' ? el.checked : el.type === 'email' ? /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v) : v !== '';
+      document.getElementById(el.getAttribute('aria-describedby')).textContent = good ? '' : el.getAttribute('data-error');
+      if (good) el.removeAttribute('aria-invalid'); else el.setAttribute('aria-invalid', 'true');
+      return good;
+    }
+    fields.forEach(function (el) {
+      el.addEventListener(el.type === 'checkbox' ? 'change' : 'input', function () {
+        if (el.getAttribute('aria-invalid') && check(el) && !form.querySelector('[aria-invalid]')) msg.textContent = '';
+      });
+    });
+    function done(code) {
+      busy = false; btn.disabled = false; btn.textContent = label;
+      msg.textContent = text(code === 'dades' || code === 'privacitat' || code === 'limit' ? 'e-' + code : 'e-general');
+    }
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      if (busy) return;
+      var wrong = fields.filter(function (el) { return !check(el); });
+      if (wrong.length) { msg.textContent = text(wrong.length === 1 && wrong[0].type === 'checkbox' ? 'e-privacitat' : 'e-dades'); wrong[0].focus(); return; }
+      busy = true; msg.textContent = ''; btn.disabled = true; btn.textContent = text('sending');
+      // El servei ignora els enviaments fets abans de 3 s: s'espera el que falti
+      setTimeout(function () {
+        form.elements.pagina.value = location.pathname;
+        form.elements.t.value = Math.max(3, Math.floor((Date.now() - t0) / 1000)); // amb menys de 3 el servei descarta i respon ok
+        var mail = form.elements.email.value.trim();
+        var ctl = window.AbortController ? new AbortController() : null;
+        var timer = setTimeout(function () { if (ctl) ctl.abort(); }, 30000);
+        fetch(form.getAttribute('data-endpoint'), { method: 'POST', body: new URLSearchParams(new FormData(form)), signal: ctl ? ctl.signal : undefined })
+          .then(function (r) { return r.json(); })
+          .then(function (r) {
+            clearTimeout(timer);
+            if (!r || r.ok !== true) return done(r && r.error); // només és èxit amb {ok:true}
+            form.hidden = true;
+            ok.textContent = form.getAttribute('data-success').replace('{correu}', mail);
+            ok.hidden = false; ok.focus();
+          })
+          .catch(function () { clearTimeout(timer); done(); });
+      }, Math.max(0, 3000 - (Date.now() - t0)));
+    });
+    form.noValidate = true;
+    form.hidden = false;
+  })();
+
   // Els passos animats (flow--anim) apareixen una sola vegada en veure's
   (function () {
     var els = document.querySelectorAll('[data-flow]');
