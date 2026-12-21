@@ -13,6 +13,7 @@
       "paragraphs": [
         "Tanto para ti como para tu organización. Te leeremos y te responderemos por correo."
       ],
+      "form_off": true,
       "form": {
         "labels": {
           "nom": "Nombre",

@@ -12,6 +12,7 @@
       "paragraphs": [
         "Tant per a tu com per a la teva organització. Et llegirem i et respondrem per correu."
       ],
+      "form_off": true,
       "form": {
         "labels": {
           "nom": "Nom",
