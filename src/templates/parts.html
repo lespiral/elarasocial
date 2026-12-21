@@ -302,25 +302,28 @@
   <input type="hidden" name="lang" value="{{ lang }}">
   <input type="hidden" name="pagina" value="">
   <input type="hidden" name="t" value="0">
-  <p class="cform__trap" aria-hidden="true"><label>Empresa <input type="text" name="empresa" tabindex="-1" autocomplete="off"></label></p>
+  <p class="cform__trap" aria-hidden="true"><input type="text" name="empresa" tabindex="-1" autocomplete="off" readonly></p>
   <p class="cform__f"><label for="cf-nom">{{ f.labels.nom }}</label>
     <input id="cf-nom" name="nom" type="text" autocomplete="name" required data-error="{{ f.errors.nom }}" aria-describedby="cf-nom-e">
     <span class="cform__e" id="cf-nom-e"></span></p>
   <p class="cform__f"><label for="cf-correu">{{ f.labels.correu }}</label>
-    <input id="cf-correu" name="correu" type="email" autocomplete="email" required data-error="{{ f.errors.correu }}" aria-describedby="cf-correu-e">
+    <input id="cf-correu" name="email" type="email" autocomplete="email" required data-error="{{ f.errors.correu }}" aria-describedby="cf-correu-e">
     <span class="cform__e" id="cf-correu-e"></span></p>
   <p class="cform__f"><label for="cf-telefon">{{ f.labels.telefon }} <span class="cform__opt">{{ f.labels.opcional }}</span></label>
     <input id="cf-telefon" name="telefon" type="tel" autocomplete="tel"></p>
   <p class="cform__f"><label for="cf-missatge">{{ f.labels.missatge }}</label>
     <textarea id="cf-missatge" name="missatge" rows="5" required data-error="{{ f.errors.missatge }}" aria-describedby="cf-missatge-e"></textarea>
     <span class="cform__e" id="cf-missatge-e"></span></p>
-  <div class="cform__f cform__priv">
+  <div class="cform__f cform__check">
     <label><input type="checkbox" name="privacitat" value="si" required data-error="{{ f.errors.privacitat }}" aria-describedby="cf-priv-e"><span>{{ f.privacy }}</span></label>
-    <a class="cform__link" href="{{ root }}{{ f.privacy_href }}/">{{ f.privacy_link }}</a>
     <span class="cform__e" id="cf-priv-e"></span>
+  </div>
+  <div class="cform__f cform__check">
+    <label><input type="checkbox" name="novetats" value="1"><span>{{ f.news }}</span></label>
   </div>
   <p class="cform__msg" aria-live="polite"></p>
   <p class="cform__send"><button class="btn btn--primary" type="submit">{{ f.submit }}</button></p>
+  {% set i = f.info.split('{link}') %}<p class="cform__info">{{ i[0] }}<a href="{{ root }}{{ f.privacy_href }}/">{{ f.privacy_link }}</a>{{ i[1] }}</p>
 </form>
 <p class="cform__ok" tabindex="-1" hidden></p>
 {%- endmacro %}

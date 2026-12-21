@@ -205,8 +205,8 @@
       // El servei ignora els enviaments fets abans de 3 s: s'espera el que falti
       setTimeout(function () {
         form.elements.pagina.value = location.pathname;
-        form.elements.t.value = Math.floor((Date.now() - t0) / 1000);
-        var mail = form.elements.correu.value.trim();
+        form.elements.t.value = Math.max(3, Math.floor((Date.now() - t0) / 1000)); // amb menys de 3 el servei descarta i respon ok
+        var mail = form.elements.email.value.trim();
         var ctl = window.AbortController ? new AbortController() : null;
         var timer = setTimeout(function () { if (ctl) ctl.abort(); }, 30000);
         fetch(form.getAttribute('data-endpoint'), { method: 'POST', body: new URLSearchParams(new FormData(form)), signal: ctl ? ctl.signal : undefined })

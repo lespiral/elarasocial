@@ -1,7 +1,7 @@
 {
   "title": "Política de privacitat d'Elara Social",
   "kicker": "Elara Social",
-  "lead": "Última actualització: 9 de desembre de 2026",
+  "lead": "Última actualització: 21 de desembre de 2026",
   "description": "Quines dades teves recollim quan visites aquesta web o ens contactes, per a què les fem servir i quins drets tens.",
   "sections": [
     {
@@ -60,7 +60,29 @@
       "title": "Quan ens contactes",
       "paragraphs": [
         "Pots escriure'ns per correu, trucar-nos, enviar-nos un WhatsApp o escriure'ns per Instagram. Fem servir el teu nom, el teu correu o telèfon i el que ens expliquis només per respondre la teva consulta. Ho podem fer perquè ens ho demanes (article 6.1.b del Reglament general de protecció de dades, RGPD).",
-        "No cal que ens expliquis res sobre la teva salut; si ho fas, només ho fem servir per respondre't. Guardem la conversa el temps necessari per respondre't i, com a màxim, un any a partir del moment en què acabin els cursos, les activitats o les mentories, si no hi ha cap altra relació. Quan fas servir WhatsApp, Instagram o el teu correu, aquests serveis tracten les dades amb les seves pròpies condicions."
+        "No cal que ens expliquis res sobre la teva salut; si ho fas, només ho fem servir per respondre't. Si la consulta no porta a cap altra relació, guardem la conversa com a màxim dos anys des de l'últim missatge. Si hi ha relació, mentre duri i fins a un any després d'haver-la acabat. Passat aquest temps, l'esborrem. Quan fas servir WhatsApp, Instagram o el teu correu, aquests serveis tracten les dades amb les seves pròpies condicions."
+      ]
+    },
+    {
+      "type": "text",
+      "html": true,
+      "band": "soft",
+      "id": "formulari-de-contacte",
+      "title": "Formulari de contacte",
+      "paragraphs": [
+        "Si ens escrius amb el formulari d'aquesta web, recollim el teu nom, el teu correu, el telèfon (només si el vols posar) i el missatge. Amb el missatge també s'envien dades tècniques: la web, l'idioma, la pàgina des d'on escrius i els segons que has trigat a enviar-lo. Aquestes últimes també serveixen per frenar el correu brossa.",
+        "Fem servir aquestes dades per respondre't, perquè ens ho demanes (article 6.1.b del RGPD). Enviar el formulari no t'apunta a cap llista d'enviaments, tret que marquis la casella d'informació (vegeu «Informació per correu»).",
+        "El formulari funciona amb Google Apps Script, un servei de Google: quan l'envies, el teu navegador es connecta a Google. Ens arriba un correu amb el teu missatge i tu en reps un d'automàtic de confirmació. El formulari no desa el missatge en cap base de dades: queda als correus. Guardem aquest missatge el mateix temps que les altres consultes (vegeu «Quan ens contactes»)."
+      ]
+    },
+    {
+      "type": "text",
+      "html": true,
+      "band": "white",
+      "id": "informacio-per-correu",
+      "title": "Informació per correu",
+      "paragraphs": [
+        "Si marques la casella, fem servir el teu nom i el teu correu per enviar-te informació de cursos i activitats de L'Espiral - Elara Social. Ho fem perquè hi consents (article 6.1.a del RGPD i article 21 de la LSSI). És voluntari. Et pots donar de baixa quan vulguis responent BAIXA o escrivint a <a href=\"mailto:lespiral@lespiral.cat\">lespiral@lespiral.cat</a>. Guardem el teu correu a la llista fins que et donis de baixa."
       ]
     },
     {
@@ -70,7 +92,7 @@
       "id": "formularis",
       "title": "Quan omples un formulari",
       "paragraphs": [
-        "Algunes pàgines porten un formulari per demanar una proposta, inscriure't o fer una reserva. Fem servir les dades que hi escrius per gestionar la teva inscripció o sol·licitud, parlar amb tu d'aquesta activitat i, si ens ho has demanat o hi has donat el consentiment, enviar-te informació d'altres activitats que puguin interessar-te, per correu electrònic o altres mitjans. Les guardem a Google, que ens presta el servei, i no les cedim a ningú més. Pots consultar-les, corregir-les o esborrar-les escrivint a <a href=\"mailto:lespiral@lespiral.cat\">lespiral@lespiral.cat</a>."
+        "(El formulari de contacte té el seu propi apartat.) Algunes pàgines porten un formulari per demanar una proposta, inscriure't o fer una reserva. Fem servir les dades que hi escrius per gestionar la teva inscripció o sol·licitud, parlar amb tu d'aquesta activitat i, si ens ho has demanat o hi has donat el consentiment, enviar-te informació d'altres activitats que puguin interessar-te, per correu electrònic o altres mitjans. Les guardem a Google, que ens presta el servei, i no les cedim a ningú més. Pots consultar-les, corregir-les o esborrar-les escrivint a <a href=\"mailto:lespiral@lespiral.cat\">lespiral@lespiral.cat</a>."
       ]
     },
     {

@@ -1390,9 +1390,10 @@ mark.clau { background: none; color: inherit; text-decoration: underline; text-d
 .cform textarea { min-height: 132px; resize: vertical; }
 .cform input:focus-visible, .cform textarea:focus-visible { outline: 3px solid var(--verd); outline-offset: 2px; }
 .cform [aria-invalid=true] { border-color: #a3261b !important; border-width: 2px !important; }
-.cform__priv label { display: flex; gap: 10px; align-items: flex-start; min-height: 44px; padding-top: 10px; margin: 0; font-weight: 400; }
-.cform__priv input { flex: none; width: 22px; height: 22px; margin: 0; accent-color: var(--blau-800); }
-.cform__priv .cform__link { display: inline-flex; align-items: center; min-height: 44px; margin-left: 32px; text-decoration: underline; text-underline-offset: 2px; }
+.cform__check label { display: flex; gap: 10px; align-items: flex-start; min-height: 44px; padding-top: 10px; margin: 0; font-weight: 400; }
+.cform__check input { flex: none; width: 22px; height: 22px; margin: 0; accent-color: var(--blau-800); }
+.contact-box .cform__info { margin: 12px 0 0; font-size: .92rem; text-align: center; }
+.cform__info a { text-decoration: underline; text-underline-offset: 2px; }
 .cform__e, .cform__msg { display: block; color: #8c1f16; font-size: .92rem; font-weight: 700; }
 .cform__e:empty { display: none; }
 .cform__e { margin-top: 4px; }

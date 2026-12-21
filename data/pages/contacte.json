@@ -20,7 +20,9 @@
           "missatge": "Missatge",
           "opcional": "(opcional)"
         },
-        "privacy": "[PENDENT: text de privacitat]",
+        "privacy": "He llegit i accepto la política de privacitat.",
+        "news": "Vull rebre per correu informació de cursos i activitats de L’Espiral - Elara Social. Pot incloure descomptes, accés preferent a cursos i recursos gratuïts. Em puc donar de baixa quan vulgui.",
+        "info": "Fem servir les teves dades per respondre’t. Més informació i els teus drets a la {link}.",
         "privacy_link": "Política de privacitat",
         "privacy_href": "politica-de-privacitat",
         "submit": "Envia el missatge",
