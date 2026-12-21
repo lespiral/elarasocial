@@ -71,8 +71,8 @@
       "id": "formulario-de-contacto",
       "title": "Formulario de contacto",
       "paragraphs": [
-        "Si nos escribes con el formulario de esta web, recogemos tu nombre, tu correo, el teléfono (solo si quieres ponerlo) y el mensaje. Junto con el mensaje se envían datos técnicos: la web, el idioma, la página desde la que escribes y los segundos que has tardado en enviarlo. Estos últimos también sirven para frenar el correo basura.",
-        "Usamos estos datos para responderte, porque nos lo pides (artículo 6.1.b del RGPD). Enviar el formulario no te apunta a ninguna lista de envíos, salvo que marques la casilla de información (ver «Información por correo»).",
+        "Si nos escribes con el formulario de esta web, recogemos tu nombre, tu correo, tu teléfono y el mensaje. Junto con el mensaje se envían datos técnicos: la web, el idioma, la página desde la que escribes y los segundos que has tardado en enviarlo. Estos últimos también sirven para frenar el correo basura.",
+        "Usamos estos datos para responderte por correo y, si hace falta, llamarte o escribirte por WhatsApp, porque nos lo pides (artículo 6.1.b del RGPD). El nombre, el correo, el teléfono y el mensaje son necesarios para enviar el formulario. Si no quieres dar el teléfono, puedes escribirnos directamente a lespiral@lespiral.cat. No usaremos el teléfono para enviarte publicidad. Enviar el formulario no te apunta a ninguna lista de envíos, salvo que marques la casilla de información (ver «Información por correo»).",
         "El formulario funciona con Google Apps Script, un servicio de Google: al enviarlo, tu navegador se conecta a Google. Nos llega un correo con tu mensaje y tú recibes uno automático de confirmación. El formulario no guarda el mensaje en ninguna base de datos: queda en los correos. Guardamos este mensaje el mismo tiempo que las demás consultas (ver «Cuando nos contactas»)."
       ]
     },

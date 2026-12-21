@@ -10,7 +10,7 @@
       "title": "Explica’ns què necessites",
       "lite": true,
       "paragraphs": [
-        "Tant per a tu com per a la teva organització. Et llegirem i et respondrem per correu."
+        "Tant per a tu com per a la teva organització. Et llegirem i et respondrem."
       ],
       "form": {
         "labels": {
@@ -19,10 +19,10 @@
           "telefon": "Telèfon",
           "missatge": "Missatge"
         },
-        "help_telefon": "Per si cal trucar-te per respondre’t.",
+        "help_telefon": "Per si cal trucar-te o escriure’t per WhatsApp per respondre’t.",
         "privacy": "He llegit i accepto la política de privacitat.",
         "news": "Vull rebre per correu informació de cursos i activitats de L’Espiral - Elara Social. Pot incloure descomptes, accés preferent a cursos i recursos gratuïts. Em puc donar de baixa quan vulgui.",
-        "info": "Fem servir les teves dades per respondre’t. Més informació i els teus drets a la {link}.",
+        "info": "Fem servir les teves dades per respondre’t per correu i, si cal, per telèfon o WhatsApp. Més informació i els teus drets a la {link}.",
         "privacy_link": "Política de privacitat",
         "privacy_href": "politica-de-privacitat",
         "submit": "Envia el missatge",

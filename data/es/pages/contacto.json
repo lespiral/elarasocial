@@ -11,7 +11,7 @@
       "title": "Cuéntanos qué necesitas",
       "lite": true,
       "paragraphs": [
-        "Tanto para ti como para tu organización. Te leeremos y te responderemos por correo."
+        "Tanto para ti como para tu organización. Te leeremos y te responderemos."
       ],
       "form": {
         "labels": {
@@ -20,10 +20,10 @@
           "telefon": "Teléfono",
           "missatge": "Mensaje"
         },
-        "help_telefon": "Por si hace falta llamarte para responderte.",
+        "help_telefon": "Por si hace falta llamarte o escribirte por WhatsApp para responderte.",
         "privacy": "He leído y acepto la política de privacidad.",
         "news": "Quiero recibir por correo información de cursos y actividades de L’Espiral - Elara Social. Puede incluir descuentos, acceso preferente a cursos y recursos gratuitos. Puedo darme de baja cuando quiera.",
-        "info": "Usamos tus datos para responderte. Más información y tus derechos en la {link}.",
+        "info": "Usamos tus datos para responderte por correo y, si hace falta, por teléfono o WhatsApp. Más información y tus derechos en la {link}.",
         "privacy_link": "Política de privacidad",
         "privacy_href": "politica-de-privacidad",
         "submit": "Enviar mensaje",

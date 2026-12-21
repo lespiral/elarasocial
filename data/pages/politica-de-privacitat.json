@@ -70,8 +70,8 @@
       "id": "formulari-de-contacte",
       "title": "Formulari de contacte",
       "paragraphs": [
-        "Si ens escrius amb el formulari d'aquesta web, recollim el teu nom, el teu correu, el telèfon (només si el vols posar) i el missatge. Amb el missatge també s'envien dades tècniques: la web, l'idioma, la pàgina des d'on escrius i els segons que has trigat a enviar-lo. Aquestes últimes també serveixen per frenar el correu brossa.",
-        "Fem servir aquestes dades per respondre't, perquè ens ho demanes (article 6.1.b del RGPD). Enviar el formulari no t'apunta a cap llista d'enviaments, tret que marquis la casella d'informació (vegeu «Informació per correu»).",
+        "Si ens escrius amb el formulari d'aquesta web, recollim el teu nom, el teu correu, el teu telèfon i el missatge. Amb el missatge també s'envien dades tècniques: la web, l'idioma, la pàgina des d'on escrius i els segons que has trigat a enviar-lo. Aquestes últimes també serveixen per frenar el correu brossa.",
+        "Fem servir aquestes dades per respondre't per correu i, si cal, trucar-te o escriure't per WhatsApp, perquè ens ho demanes (article 6.1.b del RGPD). El nom, el correu, el telèfon i el missatge són necessaris per enviar el formulari. Si no vols donar el telèfon, ens pots escriure directament a lespiral@lespiral.cat. No farem servir el telèfon per enviar-te publicitat. Enviar el formulari no t'apunta a cap llista d'enviaments, tret que marquis la casella d'informació (vegeu «Informació per correu»).",
         "El formulari funciona amb Google Apps Script, un servei de Google: quan l'envies, el teu navegador es connecta a Google. Ens arriba un correu amb el teu missatge i tu en reps un d'automàtic de confirmació. El formulari no desa el missatge en cap base de dades: queda als correus. Guardem aquest missatge el mateix temps que les altres consultes (vegeu «Quan ens contactes»)."
       ]
     },
