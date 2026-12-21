@@ -5,18 +5,46 @@
   "sections": [
     {
       "type": "contact",
+      "anchors": ["parlem-ne"],
       "band": "white",
-      "title": "Parlem-ne",
-      "paragraphs": [
-        "Utilitza aquest espai per explicar-nos què necessites, ja sigui per a tu o per a la teva organització. Et llegirem i et respondrem ben aviat per veure com podem acompanyar-te.",
-        "Tant si tens clara la teva necessitat com si només vols fer-nos una consulta prèvia, escriu-nos o truca'ns."
-      ],
+      "title": "Explica’ns què necessites",
       "lite": true,
-      "contact_buttons": [
-        { "text": "Escriu-nos", "href": "mailto:esperanza.activa@elarasocial.com", "icon": "mail" },
-        { "text": "WhatsApp", "href": "https://wa.me/34672863202", "icon": "phone" }
+      "paragraphs": [
+        "Tant per a tu com per a la teva organització. Et llegirem i et respondrem per correu."
       ],
-      "note_html": "O truca'ns al <a class=\"nw\" href=\"tel:+34672863202\">672 86 32 02</a>."
+      "form": {
+        "labels": {
+          "nom": "Nom",
+          "correu": "Correu electrònic",
+          "telefon": "Telèfon",
+          "missatge": "Missatge",
+          "opcional": "(opcional)"
+        },
+        "privacy": "[PENDENT: text de privacitat]",
+        "privacy_link": "Política de privacitat",
+        "privacy_href": "politica-de-privacitat",
+        "submit": "Envia el missatge",
+        "sending": "Enviant…",
+        "success": "Missatge enviat. T’hem enviat un correu de confirmació a {correu}. Si no el veus, mira la carpeta de correu brossa.",
+        "errors": {
+          "dades": "Revisa els camps marcats.",
+          "privacitat": "Marca la casella de privacitat per poder enviar.",
+          "limit": "Hem rebut massa enviaments seguits. Torna-ho a provar d’aquí a una estona o truca’ns al {telefon}.",
+          "general": "Ara mateix no hem pogut enviar el missatge. El teu text continua aquí. Truca’ns al {telefon} o escriu-nos a {correu}.",
+          "nom": "Escriu el teu nom.",
+          "correu": "Escriu un correu vàlid, com nom@exemple.cat.",
+          "missatge": "Escriu el missatge."
+        }
+      },
+      "contact_buttons": [
+        {
+          "text": "WhatsApp",
+          "href": "https://wa.me/34672863202",
+          "icon": "phone",
+          "style": "btn--outline"
+        }
+      ],
+      "note_html": "O truca’ns al <a class=\"nw\" href=\"tel:+34672863202\">672 86 32 02</a> o escriu-nos a <a href=\"mailto:esperanza.activa@elarasocial.com\">esperanza.activa@elarasocial.com</a>."
     },
     {
       "type": "cards",

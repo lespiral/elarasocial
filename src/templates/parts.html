@@ -293,6 +293,38 @@
 {% endfor %}
 {%- endmacro %}
 
+{# Formulari de contacte (servei propi de Google Apps Script). Surt amb "hidden": el mostra site.js, així sense JavaScript
+   només queden el telèfon, el correu i el WhatsApp. "web" i l'adreça del servei: "formulari" a data/site.json.
+   Els noms dels camps (name) són els que rep el servei. #}
+{% macro contact_form(f, root) -%}
+<form class="cform" data-cform data-endpoint="{{ site.formulari.endpoint }}" data-phone="{{ site.contact.phone }}" data-mail="{{ site.contact.email }}" data-sending="{{ f.sending }}" data-success="{{ f.success }}" data-e-dades="{{ f.errors.dades }}" data-e-privacitat="{{ f.errors.privacitat }}" data-e-limit="{{ f.errors.limit }}" data-e-general="{{ f.errors.general }}" hidden>
+  <input type="hidden" name="web" value="{{ site.formulari.web }}">
+  <input type="hidden" name="lang" value="{{ lang }}">
+  <input type="hidden" name="pagina" value="">
+  <input type="hidden" name="t" value="0">
+  <p class="cform__trap" aria-hidden="true"><label>Empresa <input type="text" name="empresa" tabindex="-1" autocomplete="off"></label></p>
+  <p class="cform__f"><label for="cf-nom">{{ f.labels.nom }}</label>
+    <input id="cf-nom" name="nom" type="text" autocomplete="name" required data-error="{{ f.errors.nom }}" aria-describedby="cf-nom-e">
+    <span class="cform__e" id="cf-nom-e"></span></p>
+  <p class="cform__f"><label for="cf-correu">{{ f.labels.correu }}</label>
+    <input id="cf-correu" name="correu" type="email" autocomplete="email" required data-error="{{ f.errors.correu }}" aria-describedby="cf-correu-e">
+    <span class="cform__e" id="cf-correu-e"></span></p>
+  <p class="cform__f"><label for="cf-telefon">{{ f.labels.telefon }} <span class="cform__opt">{{ f.labels.opcional }}</span></label>
+    <input id="cf-telefon" name="telefon" type="tel" autocomplete="tel"></p>
+  <p class="cform__f"><label for="cf-missatge">{{ f.labels.missatge }}</label>
+    <textarea id="cf-missatge" name="missatge" rows="5" required data-error="{{ f.errors.missatge }}" aria-describedby="cf-missatge-e"></textarea>
+    <span class="cform__e" id="cf-missatge-e"></span></p>
+  <div class="cform__f cform__priv">
+    <label><input type="checkbox" name="privacitat" value="si" required data-error="{{ f.errors.privacitat }}" aria-describedby="cf-priv-e"><span>{{ f.privacy }}</span></label>
+    <a class="cform__link" href="{{ root }}{{ f.privacy_href }}/">{{ f.privacy_link }}</a>
+    <span class="cform__e" id="cf-priv-e"></span>
+  </div>
+  <p class="cform__msg" aria-live="polite"></p>
+  <p class="cform__send"><button class="btn btn--primary" type="submit">{{ f.submit }}</button></p>
+</form>
+<p class="cform__ok" tabindex="-1" hidden></p>
+{%- endmacro %}
+
 {# Una secció de pàgina. Tipus: text, cards, list, faq, note, infografia, cta, contact, form (vegeu el README). #}
 {% macro section(s, root) -%}
 {% if s.type != 'arcs' or s.images %}
@@ -573,6 +605,8 @@
       {# Variant "lite" (4/12/2026, doc 64): només els botons "contact_buttons" (amb "icon" opcional) i una línia petita "note_html"; sense llista de contacte ni Instagram (ja són al peu) #}
       <div class="contact-box contact-box--lite">
         {% for p in s.paragraphs or [] %}<p>{{ p }}</p>{% endfor %}
+        {# "form": formulari de contacte propi (src/site.js); el telèfon i el correu de sota es veuen sempre #}
+        {% if s.form %}{{ contact_form(s.form, root) }}{% endif %}
         {% if s.contact_buttons %}<p class="contact-box__links">{% for b in s.contact_buttons %}<a class="btn {{ b.style or ('btn--primary' if loop.first else 'btn--outline') }}" href="{{ b.href }}">{% if b.icon %}{{ icon(b.icon) }}{% endif %}{{ b.text }}</a>{% endfor %}</p>{% endif %}
         {% if s.note_html %}<p class="contact-box__note">{{ s.note_html }}</p>{% endif %}
       </div>
