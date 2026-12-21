@@ -25,7 +25,7 @@
       "list": [
         "Puedes visitar la web sin darnos ningún dato personal.",
         "No utilizamos cookies propias ni de análisis. Algunas páginas llevan un formulario de Google incrustado; al cargarlo, Google puede utilizar cookies propias (véase la política de cookies).",
-        "Si nos escribes o nos llamas, utilizamos tus datos solo para responderte.",
+        "Si nos escribes o nos llamas, utilizamos tus datos para responderte. Solo te enviamos información de actividades si nos lo pides o das tu consentimiento.",
         "No te pedimos información sobre tu salud.",
         "No vendemos ni cedemos tus datos a nadie."
       ],
@@ -60,7 +60,7 @@
       "id": "contacto",
       "title": "Cuando nos contactas",
       "paragraphs": [
-        "Puedes escribirnos por correo, llamarnos, enviarnos un WhatsApp o escribirnos por Instagram. Utilizamos tu nombre, tu correo o teléfono y lo que nos cuentes solo para responder a tu consulta. Podemos hacerlo porque nos lo pides (artículo 6.1.b del Reglamento general de protección de datos, RGPD).",
+        "Puedes escribirnos por correo, llamarnos, enviarnos un WhatsApp o escribirnos por Instagram. Utilizamos tu nombre, tu correo o teléfono y lo que nos cuentes para responder a tu consulta. Podemos hacerlo porque nos lo pides (artículo 6.1.b del Reglamento general de protección de datos, RGPD).",
         "No hace falta que nos cuentes nada sobre tu salud; si lo haces, solo lo utilizamos para responderte. Si la consulta no lleva a ninguna otra relación, guardamos la conversación como máximo dos años desde el último mensaje. Si hay relación, mientras dure y hasta un año después de haberla terminado. Pasado este tiempo, la borramos. Cuando utilizas WhatsApp, Instagram o tu correo, estos servicios tratan los datos con sus propias condiciones."
       ]
     },
@@ -113,7 +113,7 @@
       "id": "quien-mas-tiene-acceso",
       "title": "Quién más tiene acceso",
       "paragraphs": [
-        "Solo las empresas de los servicios que utilizamos, para prestarnos el servicio: Google (correo y formularios), WhatsApp e Instagram (Meta), GitHub (alojamiento de la web), SW Hosting (gestión del dominio) y, para los cursos, Thinkific. No los vendemos ni los cedemos a nadie. Algunos de estos servicios pueden tratar datos fuera de la Unión Europea, con las garantías que exige el RGPD."
+        "Solo las empresas de los servicios que utilizamos, para prestarnos el servicio: Google (correo, formularios y formulario de contacto), WhatsApp e Instagram (Meta), GitHub (alojamiento de la web), SW Hosting (gestión del dominio) y, para los cursos, Thinkific. No los vendemos ni los cedemos a nadie. Algunos de estos servicios pueden tratar datos fuera de la Unión Europea, con las garantías que exige el RGPD."
       ]
     },
     {

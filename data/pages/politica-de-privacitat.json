@@ -27,7 +27,7 @@
       "list": [
         "Pots visitar la web sense donar-nos cap dada personal.",
         "No fem servir galetes pròpies ni d'anàlisi. Algunes pàgines porten un formulari de Google incrustat; en carregar-lo, Google pot fer servir galetes pròpies (vegeu la política de galetes).",
-        "Si ens escrius o ens truques, fem servir les teves dades només per respondre't.",
+        "Si ens escrius o ens truques, fem servir les teves dades per respondre't. Només t'enviem informació d'activitats si ens ho demanes o hi dones el consentiment.",
         "No et demanem informació sobre la teva salut.",
         "No venem ni cedim les teves dades a ningú."
       ]
@@ -59,7 +59,7 @@
       "id": "contacte",
       "title": "Quan ens contactes",
       "paragraphs": [
-        "Pots escriure'ns per correu, trucar-nos, enviar-nos un WhatsApp o escriure'ns per Instagram. Fem servir el teu nom, el teu correu o telèfon i el que ens expliquis només per respondre la teva consulta. Ho podem fer perquè ens ho demanes (article 6.1.b del Reglament general de protecció de dades, RGPD).",
+        "Pots escriure'ns per correu, trucar-nos, enviar-nos un WhatsApp o escriure'ns per Instagram. Fem servir el teu nom, el teu correu o telèfon i el que ens expliquis per respondre la teva consulta. Ho podem fer perquè ens ho demanes (article 6.1.b del Reglament general de protecció de dades, RGPD).",
         "No cal que ens expliquis res sobre la teva salut; si ho fas, només ho fem servir per respondre't. Si la consulta no porta a cap altra relació, guardem la conversa com a màxim dos anys des de l'últim missatge. Si hi ha relació, mentre duri i fins a un any després d'haver-la acabat. Passat aquest temps, l'esborrem. Quan fas servir WhatsApp, Instagram o el teu correu, aquests serveis tracten les dades amb les seves pròpies condicions."
       ]
     },
@@ -112,7 +112,7 @@
       "id": "qui-mes-hi-te-acces",
       "title": "Qui més hi té accés",
       "paragraphs": [
-        "Només les empreses dels serveis que fem servir, per prestar-nos el servei: Google (correu i formularis), WhatsApp i Instagram (Meta), GitHub (allotjament de la web), SW Hosting (gestió del domini) i, per als cursos, Thinkific. No les venem ni les cedim a ningú. Alguns d'aquests serveis poden tractar dades fora de la Unió Europea, amb les garanties que demana el RGPD."
+        "Només les empreses dels serveis que fem servir, per prestar-nos el servei: Google (correu, formularis i formulari de contacte), WhatsApp i Instagram (Meta), GitHub (allotjament de la web), SW Hosting (gestió del domini) i, per als cursos, Thinkific. No les venem ni les cedim a ningú. Alguns d'aquests serveis poden tractar dades fora de la Unió Europea, amb les garanties que demana el RGPD."
       ]
     },
     {
