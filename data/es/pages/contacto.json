@@ -18,9 +18,9 @@
           "nom": "Nombre",
           "correu": "Correo electrónico",
           "telefon": "Teléfono",
-          "missatge": "Mensaje",
-          "opcional": "(opcional)"
+          "missatge": "Mensaje"
         },
+        "help_telefon": "Por si hace falta llamarte para responderte.",
         "privacy": "He leído y acepto la política de privacidad.",
         "news": "Quiero recibir por correo información de cursos y actividades de L’Espiral - Elara Social. Puede incluir descuentos, acceso preferente a cursos y recursos gratuitos. Puedo darme de baja cuando quiera.",
         "info": "Usamos tus datos para responderte. Más información y tus derechos en la {link}.",
@@ -36,7 +36,9 @@
           "general": "Ahora mismo no hemos podido enviar el mensaje. Tu texto sigue aquí. Llámanos al {telefon} o escríbenos a {correu}.",
           "nom": "Escribe tu nombre.",
           "correu": "Escribe un correo válido, como nombre@ejemplo.com.",
-          "missatge": "Escribe tu mensaje."
+          "missatge": "Escribe tu mensaje.",
+          "telefon": "Escribe tu teléfono.",
+          "telefon_format": "Escribe un teléfono válido, con al menos 9 cifras."
         }
       },
       "contact_buttons": [
