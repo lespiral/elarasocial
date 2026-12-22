@@ -1,7 +1,7 @@
 {
   "title": "Política de privacitat d'Elara Social",
   "kicker": "Elara Social",
-  "lead": "Última actualització: 21 de desembre de 2026",
+  "lead": "Última actualització: 22 de desembre de 2026",
   "description": "Quines dades teves recollim quan visites aquesta web o ens contactes, per a què les fem servir i quins drets tens.",
   "sections": [
     {
@@ -60,7 +60,7 @@
       "title": "Quan ens contactes",
       "paragraphs": [
         "Pots escriure'ns per correu, trucar-nos, enviar-nos un WhatsApp o escriure'ns per Instagram. Fem servir el teu nom, el teu correu o telèfon i el que ens expliquis per respondre la teva consulta. Ho podem fer perquè ens ho demanes (article 6.1.b del Reglament general de protecció de dades, RGPD).",
-        "No cal que ens expliquis res sobre la teva salut; si ho fas, només ho fem servir per respondre't. Si la consulta no porta a cap altra relació, guardem la conversa com a màxim dos anys des de l'últim missatge. Si hi ha relació, mentre duri i fins a un any després d'haver-la acabat. Passat aquest temps, l'esborrem. Quan fas servir WhatsApp, Instagram o el teu correu, aquests serveis tracten les dades amb les seves pròpies condicions."
+        "No cal que ens expliquis res sobre la teva salut; si ho fas, només ho fem servir per respondre't. Si la consulta no porta a cap altra relació, guardem la conversa com a màxim dos anys des de l'últim missatge. Si hi ha relació, mentre duri i fins a dos anys després d'haver-la acabat. Passat aquest temps, l'esborrem. Quan fas servir WhatsApp, Instagram o el teu correu, aquests serveis tracten les dades amb les seves pròpies condicions."
       ]
     },
     {
@@ -70,8 +70,8 @@
       "id": "formulari-de-contacte",
       "title": "Formulari de contacte",
       "paragraphs": [
-        "Si ens escrius amb el formulari d'aquesta web, recollim el teu nom, el teu correu, el telèfon (només si el vols posar) i el missatge. Amb el missatge també s'envien dades tècniques: la web, l'idioma, la pàgina des d'on escrius i els segons que has trigat a enviar-lo. Aquestes últimes també serveixen per frenar el correu brossa.",
-        "Fem servir aquestes dades per respondre't, perquè ens ho demanes (article 6.1.b del RGPD). Enviar el formulari no t'apunta a cap llista d'enviaments, tret que marquis la casella d'informació (vegeu «Informació per correu»).",
+        "Si ens escrius amb el formulari d'aquesta web, recollim el teu nom, el teu correu, el teu telèfon i el missatge. Amb el missatge també s'envien dades tècniques: la web, l'idioma, la pàgina des d'on escrius i els segons que has trigat a enviar-lo. Aquestes últimes també serveixen per frenar el correu brossa.",
+        "Fem servir aquestes dades per respondre't per correu i, si cal, trucar-te o escriure't per WhatsApp, perquè ens ho demanes (article 6.1.b del RGPD). El nom, el correu, el telèfon i el missatge són necessaris per enviar el formulari. Si no vols donar el telèfon, ens pots escriure directament a lespiral@lespiral.cat. No farem servir el telèfon per enviar-te publicitat. Enviar el formulari no t'apunta a cap llista d'enviaments, tret que marquis la casella d'informació (vegeu «Informació per correu»).",
         "El formulari funciona amb Google Apps Script, un servei de Google: quan l'envies, el teu navegador es connecta a Google. Ens arriba un correu amb el teu missatge i tu en reps un d'automàtic de confirmació. El formulari no desa el missatge en cap base de dades: queda als correus. Guardem aquest missatge el mateix temps que les altres consultes (vegeu «Quan ens contactes»)."
       ]
     },

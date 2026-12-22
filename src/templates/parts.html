@@ -309,8 +309,10 @@
   <p class="cform__f"><label for="cf-correu">{{ f.labels.correu }}</label>
     <input id="cf-correu" name="email" type="email" autocomplete="email" required data-error="{{ f.errors.correu }}" aria-describedby="cf-correu-e">
     <span class="cform__e" id="cf-correu-e"></span></p>
-  <p class="cform__f"><label for="cf-telefon">{{ f.labels.telefon }} <span class="cform__opt">{{ f.labels.opcional }}</span></label>
-    <input id="cf-telefon" name="telefon" type="tel" autocomplete="tel"></p>
+  <p class="cform__f"><label for="cf-telefon">{{ f.labels.telefon }}</label>
+    <input id="cf-telefon" name="telefon" type="tel" autocomplete="tel" required data-error="{{ f.errors.telefon }}" data-error-format="{{ f.errors.telefon_format }}" aria-describedby="cf-telefon-h cf-telefon-e">
+    <span class="cform__h" id="cf-telefon-h">{{ f.help_telefon }}</span>
+    <span class="cform__e" id="cf-telefon-e"></span></p>
   <p class="cform__f"><label for="cf-missatge">{{ f.labels.missatge }}</label>
     <textarea id="cf-missatge" name="missatge" rows="5" required data-error="{{ f.errors.missatge }}" aria-describedby="cf-missatge-e"></textarea>
     <span class="cform__e" id="cf-missatge-e"></span></p>

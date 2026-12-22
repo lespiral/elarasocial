@@ -1385,7 +1385,7 @@ mark.clau { background: none; color: inherit; text-decoration: underline; text-d
 .cform[hidden], .cform__ok[hidden] { display: none; }
 .contact-box .cform__f { margin: 0 0 14px; }
 .cform label { display: block; font-weight: 700; margin-bottom: 4px; }
-.cform__opt { font-weight: 400; color: var(--muted); }
+.cform__h { display: block; margin-top: 4px; font-size: .92rem; color: var(--muted); }
 .cform input:not([type=checkbox]), .cform textarea { display: block; width: 100%; min-height: 48px; padding: 10px 14px; font: inherit; font-size: 1rem; color: var(--ink); background: #fff; border: 1px solid #6b7885; border-radius: var(--radius-sm); }
 .cform textarea { min-height: 132px; resize: vertical; }
 .cform input:focus-visible, .cform textarea:focus-visible { outline: 3px solid var(--verd); outline-offset: 2px; }

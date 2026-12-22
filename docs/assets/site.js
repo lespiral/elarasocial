@@ -182,8 +182,12 @@
     function text(key) { return (form.getAttribute('data-' + key) || '').replace('{telefon}', form.getAttribute('data-phone')).replace('{correu}', form.getAttribute('data-mail')); }
     function check(el) {
       var v = el.value.trim();
-      var good = el.type === 'checkbox' ? el.checked : el.type === 'email' ? /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v) : v !== '';
-      document.getElementById(el.getAttribute('aria-describedby')).textContent = good ? '' : el.getAttribute('data-error');
+      var digits = v.replace(/\D/g, '').length;
+      var good = el.type === 'checkbox' ? el.checked : el.type === 'email' ? /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)
+        : el.type === 'tel' ? /^[\d\s+().-]+$/.test(v) && digits >= 9 && digits <= 15 : v !== '';
+      // Buit i mal escrit poden tenir missatges diferents (data-error-format); l'error és l'últim id d'aria-describedby
+      var why = (v !== '' && el.getAttribute('data-error-format')) || el.getAttribute('data-error');
+      document.getElementById(el.getAttribute('aria-describedby').split(' ').pop()).textContent = good ? '' : why;
       if (good) el.removeAttribute('aria-invalid'); else el.setAttribute('aria-invalid', 'true');
       return good;
     }
