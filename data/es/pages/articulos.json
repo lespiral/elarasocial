@@ -7,7 +7,10 @@
     {
       "type": "articles",
       "band": "cream",
-      "id": "lista"
+      "id": "lista",
+      "external": [
+        {"kicker": "Apuntes de psicología de la liberación", "title": "Mi primer contacto inconsciente", "summary": "Un recorrido personal, desde El Salvador hasta el descubrimiento de Ignacio Martín-Baró y la psicología de la liberación.", "button": "Léelo en El Trabajo que Reconecta", "href": "https://eltrabajoquereconecta.com/articulos/la-psicologia-de-la-liberacion-mi-primer-contacto/", "photo": {"src": "apunts-alliberament-primer-contacte", "alt": "Un hombre con barba y camiseta blanca hablando delante de unos papeles escritos a mano colgados en la pared"}}
+      ]
     }
   ],
   "arc": "e-articles",

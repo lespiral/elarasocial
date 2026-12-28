@@ -290,6 +290,10 @@ def prepare_sections(sections, where, lang="ca"):
             continue
         s["id"] = s.get("id") or (slugify(s["title"]) if s.get("title") else f"seccio-{i + 1}")
         ids.append(s["id"])
+        for x in s.get("external") or []:
+            check_photo(x.get("photo"), f"{where}: «{x.get('title')}»")
+            if not x.get("href"):
+                errors.append(f"{where}: la fitxa «{x.get('title')}» no porta «href»")
         for k in list(s):
             if k.endswith("_html"):
                 s[k] = html(s[k])

@@ -127,8 +127,22 @@
 {%- endmacro %}
 
 {# Llista d'articles (data/articles/), del més nou al més antic #}
-{% macro article_cards(list, root) -%}
+{% macro article_cards(list, root, external=[]) -%}
 <ul class="posts">
+  {# Fitxes que porten a un article d'una altra web ("external" a la secció): van primer #}
+  {% for x in external %}
+  <li class="post">
+    <a class="post__link" href="{{ x.href }}" rel="noopener">
+      <span class="post__img">{{ foto(x.photo, '(max-width: 560px) 92vw, (max-width: 899px) 46vw, 380px') }}</span>
+      <span class="post__body">
+        <span class="post__date">{{ x.kicker }}</span>
+        <span class="post__title">{{ x.title }}</span>
+        <span class="post__summary">{{ x.summary }}</span>
+        <span class="post__more post__more--out">{{ x.button }} {{ icon('arrow') }}</span>
+      </span>
+    </a>
+  </li>
+  {% endfor %}
   {% for a in list %}
   <li class="post">
     <a class="post__link" href="{{ root }}{{ a.slug }}/">
@@ -424,7 +438,7 @@
       {# "note_html": línia petita i centrada sota el formulari amb altres maneres de contactar (enllaços, no botons) #}
       {% if s.note_html %}<p class="form-note">{{ s.note_html }}</p>{% endif %}
     {% elif s.type == 'articles' %}
-      {{ article_cards(articles, root) }}
+      {{ article_cards(articles, root, s.external or []) }}
     {% elif s.type == 'reviews' %}
       {# Ressenyes de Google: "reviews" a data/site.json. Amb el codi del giny de Trustindex ("trustindex"), surten les de Google al dia; si no, les copiades. #}
       {% set r = site.reviews %}
