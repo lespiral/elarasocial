@@ -5,7 +5,9 @@
   "sections": [
     {
       "type": "contact",
-      "anchors": ["parlem-ne"],
+      "anchors": [
+        "parlem-ne"
+      ],
       "band": "white",
       "title": "Explica’ns què necessites",
       "lite": true,
@@ -21,7 +23,9 @@
         },
         "help_telefon": "Per si cal trucar-te o escriure’t per WhatsApp per respondre’t.",
         "privacy": "He llegit i accepto la política de privacitat.",
-        "news": "Vull rebre per correu informació de cursos i activitats de L’Espiral - Elara Social. Pot incloure descomptes, accés preferent a cursos i recursos gratuïts. Em puc donar de baixa quan vulgui.",
+        "news_butlleti": "Vull rebre per correu el butlletí de L’Espiral - Elara Social, amb articles i activitats (com a màxim un correu a la setmana).",
+        "news_ofertes": "Vull rebre ofertes de cursos i activitats de L’Espiral - Elara Social per correu o WhatsApp.",
+        "butlleti_ok": "Per al butlletí rebràs, a part, un correu per confirmar l’alta. Si no el veus, mira la carpeta de correu brossa.",
         "info": "Fem servir les teves dades per respondre’t per correu i, si cal, per telèfon o WhatsApp. Més informació i els teus drets a la {link}.",
         "privacy_link": "Política de privacitat",
         "privacy_href": "politica-de-privacitat",
@@ -77,5 +81,8 @@
     }
   ],
   "arc": "e-contacte",
-  "head_photo": {"src": "elara-contacte-capcalera-v2", "alt": "Una dona asseguda en un sofà mira el mòbil, a punt d’escriure un missatge"}
+  "head_photo": {
+    "src": "elara-contacte-capcalera-v2",
+    "alt": "Una dona asseguda en un sofà mira el mòbil, a punt d’escriure un missatge"
+  }
 }

@@ -1,7 +1,7 @@
 {
   "title": "Política de privacitat d'Elara Social",
   "kicker": "Elara Social",
-  "lead": "Última actualització: 22 de desembre de 2026",
+  "lead": "Última actualització: 28 de desembre de 2026",
   "description": "Quines dades teves recollim quan visites aquesta web o ens contactes, per a què les fem servir i quins drets tens.",
   "sections": [
     {
@@ -11,6 +11,7 @@
       "id": "introduccio",
       "paragraphs": [
         "Aquí t'expliquem quines dades teves recollim quan visites aquesta web o ens contactes, per a què les fem servir i què hi pots fer.",
+        "L'Espiral - Elara Social inclou els projectes d'Aleix Boronat Monfort: L'Espiral, L'Espiral d'Osona, Elara Social, Camins d'Esperança [Activa] i El Treball que Reconnecta.",
         "Si t'inscrius a un curs, a l'escola en línia, les dades es tracten segons la política pròpia de l'escola: <a href=\"https://espiral-elara-social.thinkific.com/pages/privacy\" target=\"_blank\" rel=\"noopener\">política de privacitat de l'escola en línia</a>."
       ]
     },
@@ -27,7 +28,7 @@
       "list": [
         "Pots visitar la web sense donar-nos cap dada personal.",
         "No fem servir galetes pròpies ni d'anàlisi. Algunes pàgines porten un formulari de Google incrustat; en carregar-lo, Google pot fer servir galetes pròpies (vegeu la política de galetes).",
-        "Si ens escrius o ens truques, fem servir les teves dades per respondre't. Només t'enviem informació d'activitats si ens ho demanes o hi dones el consentiment.",
+        "Si ens escrius o ens truques, fem servir les teves dades per respondre't. El butlletí i les ofertes només te les enviem si marques la casella corresponent al formulari o ens ho demanes.",
         "No et demanem informació sobre la teva salut.",
         "No venem ni cedim les teves dades a ningú."
       ]
@@ -71,7 +72,7 @@
       "title": "Formulari de contacte",
       "paragraphs": [
         "Si ens escrius amb el formulari d'aquesta web, recollim el teu nom, el teu correu, el teu telèfon i el missatge. Amb el missatge també s'envien dades tècniques: la web, l'idioma, la pàgina des d'on escrius i els segons que has trigat a enviar-lo. Aquestes últimes també serveixen per frenar el correu brossa.",
-        "Fem servir aquestes dades per respondre't per correu i, si cal, trucar-te o escriure't per WhatsApp, perquè ens ho demanes (article 6.1.b del RGPD). El nom, el correu, el telèfon i el missatge són necessaris per enviar el formulari. Si no vols donar el telèfon, ens pots escriure directament a lespiral@lespiral.cat. No farem servir el telèfon per enviar-te publicitat. Enviar el formulari no t'apunta a cap llista d'enviaments, tret que marquis la casella d'informació (vegeu «Informació per correu»).",
+        "Fem servir aquestes dades per respondre't per correu i, si cal, trucar-te o escriure't per WhatsApp, perquè ens ho demanes (article 6.1.b del RGPD). El nom, el correu, el telèfon i el missatge són necessaris per enviar el formulari. Si no vols donar el telèfon, ens pots escriure directament a lespiral@lespiral.cat. Fem servir el telèfon per respondre't i només l'afegim a les ofertes si marques la casella d'ofertes (vegeu «Butlletí i ofertes»). Enviar el formulari no t'apunta a cap llista d'enviaments, tret que marquis la casella del butlletí o la d'ofertes; les dues són opcionals i van desmarcades.",
         "El formulari funciona amb Google Apps Script, un servei de Google: quan l'envies, el teu navegador es connecta a Google. Ens arriba un correu amb el teu missatge i tu en reps un d'automàtic de confirmació. El formulari no desa el missatge en cap base de dades: queda als correus. Guardem aquest missatge el mateix temps que les altres consultes (vegeu «Quan ens contactes»)."
       ]
     },
@@ -80,9 +81,12 @@
       "html": true,
       "band": "white",
       "id": "informacio-per-correu",
-      "title": "Informació per correu",
+      "title": "Butlletí i ofertes",
       "paragraphs": [
-        "Si marques la casella, fem servir el teu nom i el teu correu per enviar-te informació de cursos i activitats de L'Espiral - Elara Social. Ho fem perquè hi consents (article 6.1.a del RGPD i article 21 de la LSSI). És voluntari. Et pots donar de baixa quan vulguis responent BAIXA o escrivint a <a href=\"mailto:lespiral@lespiral.cat\">lespiral@lespiral.cat</a>. Guardem el teu correu a la llista fins que et donis de baixa."
+        "Al formulari de contacte hi ha dues caselles opcionals, que vénen desmarcades. Pots marcar-ne una, les dues o cap, i el missatge s'envia igual.",
+        "<strong>Butlletí.</strong> Si marques la casella del butlletí, fem servir el teu correu per enviar-te articles i informació d'activitats de L'Espiral - Elara Social, com a màxim un correu a la setmana. Només el correu passa a Brevo (Sendinblue SAS, França), el servei que envia el butlletí i que guarda les dades a la Unió Europea. Brevo t'envia un correu per confirmar l'alta i no rebràs el butlletí fins que la confirmis. Ho fem perquè hi consents (article 6.1.a del RGPD i article 21 de la LSSI). Et pots donar de baixa quan vulguis amb l'enllaç que hi ha a cada correu o escrivint a <a href=\"mailto:lespiral@lespiral.cat\">lespiral@lespiral.cat</a>. Guardem el teu correu fins que et donis de baixa; després només el conservem en una llista de baixes, per no tornar-te a escriure.",
+        "<strong>Ofertes per correu o WhatsApp.</strong> Si marques la casella d'ofertes, fem servir el teu nom, el teu correu i el teu telèfon per enviar-te ofertes de cursos i activitats de L'Espiral - Elara Social, per correu o per WhatsApp. És l'únic cas en què fem servir el teu telèfon per enviar-te publicitat. Ho fem perquè hi consents (article 6.1.a del RGPD i article 21 de la LSSI). Aquestes dades no passen a Brevo: arriben a la nostra bústia amb el teu missatge. Et pots donar de baixa quan vulguis responent BAIXA a qualsevol missatge, dient-nos-ho per WhatsApp o escrivint a <a href=\"mailto:lespiral@lespiral.cat\">lespiral@lespiral.cat</a>. Guardem les dades fins que et donis de baixa.",
+        "El butlletí i les ofertes són dues coses diferents: pots rebre'n una i no l'altra."
       ]
     },
     {
@@ -102,7 +106,7 @@
       "id": "informacio-dactivitats",
       "title": "Informació d'activitats",
       "paragraphs": [
-        "Només t'enviem informació d'activitats si ens ho has demanat o hi has donat el consentiment, que pots retirar quan vulguis responent BAIXA o escrivint-nos."
+        "Només t'enviem el butlletí o ofertes d'activitats si ens ho has demanat o hi has donat el consentiment, que pots retirar quan vulguis: amb l'enllaç de baixa del butlletí, responent BAIXA o escrivint-nos a <a href=\"mailto:lespiral@lespiral.cat\">lespiral@lespiral.cat</a>."
       ]
     },
     {
@@ -112,7 +116,7 @@
       "id": "qui-mes-hi-te-acces",
       "title": "Qui més hi té accés",
       "paragraphs": [
-        "Només les empreses dels serveis que fem servir, per prestar-nos el servei: Google (correu, formularis i formulari de contacte), WhatsApp i Instagram (Meta), GitHub (allotjament de la web), SW Hosting (gestió del domini) i, per als cursos, Thinkific. No les venem ni les cedim a ningú. Alguns d'aquests serveis poden tractar dades fora de la Unió Europea, amb les garanties que demana el RGPD."
+        "Només les empreses dels serveis que fem servir, per prestar-nos el servei: Google (correu, formularis i formulari de contacte), Brevo (Sendinblue SAS, França: envia el butlletí i gestiona les altes i baixes, i guarda les dades a la Unió Europea), WhatsApp i Instagram (Meta), GitHub (allotjament de la web), SW Hosting (gestió del domini) i, per als cursos, Thinkific. No les venem ni les cedim a ningú. Alguns d'aquests serveis poden tractar dades fora de la Unió Europea, amb les garanties que demana el RGPD."
       ]
     },
     {
