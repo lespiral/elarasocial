@@ -138,6 +138,7 @@
         <span class="post__date">{{ x.kicker }}</span>
         <span class="post__title">{{ x.title }}</span>
         <span class="post__summary">{{ x.summary }}</span>
+        {% if x.credit %}<span class="post__credit">{{ x.credit }}</span>{% endif %}
         <span class="post__more post__more--out">{{ x.button }} {{ icon('arrow') }}</span>
       </span>
     </a>
