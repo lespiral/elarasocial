@@ -23,6 +23,35 @@
       {% endif %}
     {% endfor %}
   </div>
+  {# Bloc de butlletí (28/12/2026): textos a site.butlleti_bloc (CA a data/site.json, ES a data/es/site.json). Res de Brevo es carrega abans de prémer el botó: l'adreça és només un data- i, sense JavaScript, un enllaç. #}
+  {% set nl = site.butlleti_bloc %}
+  {% set nl_url = site.formulari.butlleti.ca if lang == 'ca' else site.formulari.butlleti.es %}
+  <div class="wrap wrap--narrow nl-wrap">
+    <section class="nl" aria-labelledby="nl-titol" data-nl data-brevo="{{ nl_url }}" data-sending="{{ nl.sending }}" data-e-correu="{{ nl.errors.correu }}" data-e-casella="{{ nl.errors.casella }}" data-e-general="{{ nl.errors.general }}" data-ok-title="{{ nl.ok_title }}" data-ok-text="{{ nl.ok_text }}">
+      <p class="nl__kicker">{{ nl.kicker }}</p>
+      <h2 class="nl__title" id="nl-titol">{{ nl.title }}</h2>
+      <p class="nl__text">{{ nl.text }}</p>
+      <p class="nl__nojs"><a href="{{ nl_url }}" target="_blank" rel="noopener">{{ nl.nojs }}</a></p>
+      <form class="nl__form" novalidate hidden>
+        <p class="cform__trap" aria-hidden="true"><input type="text" name="empresa" tabindex="-1" autocomplete="off" readonly></p>
+        <p class="nl__f"><label for="nl-correu">{{ nl.label }}</label>
+          <input id="nl-correu" type="email" name="correu" autocomplete="email" inputmode="email" required aria-describedby="nl-correu-e">
+          <span class="nl__e" id="nl-correu-e"></span></p>
+        <div class="nl__f nl__check">
+          <label><input id="nl-casella" type="checkbox" value="1" required aria-describedby="nl-casella-e"><span>{{ nl.check }}</span></label>
+          <span class="nl__e" id="nl-casella-e"></span>
+        </div>
+        <p class="nl__msg" id="nl-msg" aria-live="polite"></p>
+        <p class="nl__send"><button class="btn btn--primary" type="submit">{{ nl.button }}</button></p>
+        {% set i = nl.legal.split('{link}') %}<p class="nl__legal">{{ i[0] }}<a href="{{ root }}{{ nl.privacy_href }}/">{{ nl.privacy_link }}</a>{{ i[1] }}</p>
+      </form>
+      <div class="nl__ok" tabindex="-1" hidden>
+        <h2 class="nl__title nl__title--ok"></h2>
+        <p class="nl__okp"></p>
+        <p class="nl__okl"><a href="{{ nl_url }}" target="_blank" rel="noopener">{{ nl.fallback }}</a></p>
+      </div>
+    </section>
+  </div>
 </article>
 {% set others = articles|rejectattr("slug", "equalto", article.slug)|list %}
 {% if others %}

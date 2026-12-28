@@ -384,6 +384,27 @@
     "circulos-de-palabra-para-gestionar-conflictos": "entidades/#equipo",
     "circulos-para-sostener-organizaciones-y-colectivos": "entidades/#equipo"
   },
+  "butlleti_bloc": {
+    "kicker": "Boletín",
+    "title": "¿Quieres que te avisemos cuando haya algo nuevo?",
+    "text": "Te enviamos artículos y actividades por correo, como máximo una vez a la semana. Puedes darte de baja cuando quieras.",
+    "label": "Correo electrónico",
+    "check": "Quiero recibir por correo el boletín de L'Espiral - Elara Social, con artículos y actividades (como máximo un correo a la semana).",
+    "button": "Apuntarme al boletín",
+    "sending": "Enviando…",
+    "legal": "Responsable: Aleix Boronat Monfort. Usamos tu correo solo para enviarte el boletín, con la herramienta Brevo, porque lo consientes. Puedes darte de baja desde cada correo y ejercer tus derechos en lespiral@lespiral.cat. {link}",
+    "privacy_link": "Política de privacidad",
+    "privacy_href": "politica-de-privacidad",
+    "ok_title": "Falta un paso: confirma el alta desde tu correo",
+    "ok_text": "Abre el correo de confirmación que enviamos a {correo}. Hasta que no lo confirmes, no recibirás el boletín. Puede tardar unos minutos. Mira también la carpeta de spam.",
+    "fallback": "Si no llega, apúntate desde este enlace ↗",
+    "nojs": "Apúntate al boletín ↗",
+    "errors": {
+      "correu": "Escribe un correo válido, como nombre@ejemplo.com.",
+      "casella": "Marca la casilla para poder apuntarte.",
+      "general": "No hemos podido enviarlo. Vuelve a probarlo o apúntate desde este enlace ↗"
+    }
+  },
   "ui": {
     "tiers": ["Reducido", "Estándar", "Sostenedor"],
     "edicions": {

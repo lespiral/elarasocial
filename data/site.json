@@ -14,6 +14,27 @@
     "instagram": "@elarasocial.com_",
     "instagram_url": "https://www.instagram.com/elarasocial.com_/"
   },
+  "butlleti_bloc": {
+    "kicker": "Butlletí",
+    "title": "Vols que t'avisem quan hi hagi coses noves?",
+    "text": "T'enviem articles i activitats per correu, com a màxim un cop a la setmana. Pots donar-te de baixa quan vulguis.",
+    "label": "Correu electrònic",
+    "check": "Vull rebre per correu el butlletí de L'Espiral - Elara Social, amb articles i activitats (com a màxim un correu a la setmana).",
+    "button": "Apunta'm al butlletí",
+    "sending": "Enviant…",
+    "legal": "Responsable: Aleix Boronat Monfort. Fem servir el teu correu només per enviar-te el butlletí, amb l'eina Brevo, perquè hi consents. Pots donar-te de baixa des de cada correu i exercir els teus drets a lespiral@lespiral.cat. {link}",
+    "privacy_link": "Política de privacitat",
+    "privacy_href": "politica-de-privacitat",
+    "ok_title": "Falta un pas: confirma l'alta des del teu correu",
+    "ok_text": "Obre el correu de confirmació que enviem a {correu}. Fins que no el confirmis, no rebràs el butlletí. Pot trigar uns minuts. Mira també la carpeta de correu brossa.",
+    "fallback": "Si no arriba, apunta't des d'aquest enllaç ↗",
+    "nojs": "Apunta't al butlletí ↗",
+    "errors": {
+      "correu": "Escriu un correu vàlid, com ara nom@exemple.com.",
+      "casella": "Marca la casella per poder apuntar-te.",
+      "general": "No hem pogut enviar-ho. Torna-ho a provar o apunta't des d'aquest enllaç ↗"
+    }
+  },
   "formulari": {
     "web": "elarasocial.com",
     "endpoint": "https://script.google.com/macros/s/AKfycbxgur7xJoMUv-9Jwinsni7uSuyHP4H1lC4OxiOut9XwwBOqQ4YNQrHbRWMqbeY-ZMGM/exec",

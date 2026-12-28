@@ -1406,3 +1406,39 @@ mark.clau { background: none; color: inherit; text-decoration: underline; text-d
 .cform__send .btn:disabled { opacity: .7; cursor: progress; transform: none; }
 .cform__trap { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
 .contact-box .cform__ok { max-width: 520px; margin: 22px auto 0; padding: 18px 20px; background: #fff; border: 2px solid var(--verd); border-radius: var(--radius); font-weight: 700; }
+
+/* Bloc de butlletí al final dels articles (28/12/2026): targeta blanca, franja verda a dalt, una sola columna */
+.nl-wrap { padding-bottom: 56px; }
+.nl { max-width: 760px; margin: 0 auto; padding: 28px 34px 30px; background: #fff; border: 1px solid var(--line); border-top: 4px solid var(--verd-fosc); border-radius: var(--radius-lg); box-shadow: var(--shadow-sm); font-size: 1.0625rem; line-height: 1.65; }
+.nl__kicker { margin: 0 0 6px; font: 800 .9rem/1.3 var(--font-head); letter-spacing: .12em; text-transform: uppercase; color: var(--verd-fosc); }
+.nl__title { text-wrap: pretty; margin: 0 0 .4em; font: 800 clamp(1.5rem, 3.4vw, 1.9rem)/1.2 var(--font-head); letter-spacing: -.015em; color: var(--blau-900); }
+.nl__text { margin: 0 0 20px; }
+.nl__title, .nl__text { max-width: none; }
+.nl--done .nl__title:not(.nl__title--ok), .nl--done .nl__text { display: none; }
+.nl__nojs { margin: 0; }
+.nl__nojs a, .nl__okl a, .nl__msg a, .nl__legal a { color: var(--verd-fosc); text-decoration: underline; text-underline-offset: 2px; }
+.nl__nojs[hidden], .nl__form[hidden], .nl__ok[hidden] { display: none; }
+.nl__f { margin: 0 0 14px; }
+.nl label { display: block; margin-bottom: 6px; font-weight: 700; color: var(--blau-900); }
+.nl input[type=email], .nl input[type=text] { display: block; width: 100%; min-height: 48px; padding: 10px 14px; font: inherit; font-size: 1rem; color: var(--ink); background: #fff; border: 1px solid #6b7885; border-radius: var(--radius-sm); }
+.nl input:focus-visible, .nl button:focus-visible { outline: 3px solid var(--verd); outline-offset: 2px; }
+.nl [aria-invalid=true] { border-color: #a3261b !important; border-width: 2px !important; }
+.nl__check label { display: flex; gap: 12px; align-items: flex-start; min-height: 44px; padding-top: 6px; margin: 0; font-weight: 400; color: var(--ink); }
+.nl__check input { flex: none; width: 22px; height: 22px; margin: 2px 0 0; accent-color: var(--blau-800); }
+.nl__e, .nl__msg { display: block; color: #8c1f16; font-size: .92rem; font-weight: 700; }
+.nl__e:empty, .nl__msg:empty { display: none; }
+.nl__e { margin-top: 4px; }
+.nl__msg { margin: 0 0 12px; }
+.nl__msg a { color: #8c1f16; }
+.nl__send { margin: 0 0 16px; }
+.nl__send .btn { min-height: 48px; border-radius: 999px; }
+.nl__send .btn:disabled { opacity: .7; cursor: progress; transform: none; }
+.nl__legal { margin: 0; font-size: .875rem; line-height: 1.6; color: var(--muted); }
+.nl__ok:focus { outline: none; }
+.nl__ok:focus-visible { outline: 3px solid var(--verd); outline-offset: 6px; }
+.nl__okp { margin: 0 0 10px; }
+.nl__okl { margin: 0; }
+@media (max-width: 600px) {
+  .nl { padding: 24px 18px; }
+  .nl__send .btn { width: 100%; }
+}

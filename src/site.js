@@ -239,6 +239,56 @@
     form.hidden = false;
   })();
 
+  // Bloc de butlletí dels articles: res de Brevo es carrega fins que es prem el botó. Només hi va el correu (sense clau API);
+  // Brevo envia el correu de confirmació. No es pot saber si l'ha acceptat (no-cors): mai es diu «ja estàs apuntat».
+  (function () {
+    var box = document.querySelector('[data-nl]');
+    if (!box || !window.fetch || !window.URLSearchParams) return; // sense això, queda l'enllaç
+    var form = box.querySelector('.nl__form'), nojs = box.querySelector('.nl__nojs'), ok = box.querySelector('.nl__ok');
+    var mail = document.getElementById('nl-correu'), check = document.getElementById('nl-casella'), msg = document.getElementById('nl-msg');
+    var btn = form.querySelector('button[type=submit]'), label = btn.textContent, busy = false;
+    var url = box.getAttribute('data-brevo');
+    function bad(el, key) {
+      var e = document.getElementById(el.getAttribute('aria-describedby'));
+      e.textContent = key ? box.getAttribute('data-e-' + key) : '';
+      if (key) el.setAttribute('aria-invalid', 'true'); else el.removeAttribute('aria-invalid');
+    }
+    function okMail() { return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(mail.value.trim()); }
+    mail.addEventListener('input', function () { if (mail.getAttribute('aria-invalid') && okMail()) bad(mail, null); });
+    check.addEventListener('change', function () { if (check.checked) bad(check, null); });
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      if (busy) return;
+      msg.innerHTML = '';
+      var first = null;
+      if (!okMail()) { bad(mail, 'correu'); first = mail; } else bad(mail, null);
+      if (!check.checked) { bad(check, 'casella'); first = first || check; } else bad(check, null);
+      if (first) { first.focus(); return; }
+      if (form.elements.empresa.value) return; // camp trampa: si un robot l'omple, no s'envia res
+      busy = true; btn.disabled = true; btn.textContent = box.getAttribute('data-sending');
+      var addr = mail.value.trim();
+      var d = new URLSearchParams({ EMAIL: addr, OPT_IN: '1', email_address_check: '', locale: 'en' });
+      fetch(url, { method: 'POST', mode: 'no-cors', credentials: 'omit', keepalive: true, body: d }).then(function () {
+        form.hidden = true;
+        box.classList.add('nl--done'); // la pregunta i el text d'abans desapareixen: només queda el pas de confirmar
+        ok.querySelector('.nl__title--ok').textContent = box.getAttribute('data-ok-title');
+        ok.querySelector('.nl__okp').textContent = box.getAttribute('data-ok-text').replace('{correu}', addr).replace('{correo}', addr);
+        ok.hidden = false; ok.focus();
+      }).catch(function () {
+        busy = false; btn.disabled = false; btn.textContent = label;
+        var a = document.createElement('a'), txt = box.getAttribute('data-e-general');
+        // El text acaba amb «des d'aquest enllaç ↗»: la part de l'enllaç es converteix en enllaç
+        var cut = txt.indexOf('apunta'); cut = cut < 0 ? txt.indexOf('apúntate') : cut;
+        msg.textContent = '';
+        if (cut > 0) { msg.appendChild(document.createTextNode(txt.slice(0, cut))); a.textContent = txt.slice(cut); }
+        else a.textContent = txt;
+        a.href = url; a.target = '_blank'; a.rel = 'noopener'; msg.appendChild(a);
+      });
+    });
+    nojs.hidden = true;
+    form.hidden = false;
+  })();
+
   // Els passos animats (flow--anim) apareixen una sola vegada en veure's
   (function () {
     var els = document.querySelectorAll('[data-flow]');
