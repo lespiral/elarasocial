@@ -196,6 +196,10 @@
         if (el.getAttribute('aria-invalid') && check(el) && !form.querySelector('[aria-invalid]')) msg.textContent = '';
       });
     });
+    function subscribe(url, mail) { // no-cors: no es pot llegir la resposta; Brevo envia el correu de confirmació
+      var d = new URLSearchParams({ EMAIL: mail, OPT_IN: '1', email_address_check: '', locale: 'en' });
+      fetch(url, { method: 'POST', mode: 'no-cors', credentials: 'omit', keepalive: true, body: d }).catch(function () {});
+    }
     function done(code) {
       busy = false; btn.disabled = false; btn.textContent = label;
       msg.textContent = text(code === 'dades' || code === 'privacitat' || code === 'limit' ? 'e-' + code : 'e-general');
@@ -220,6 +224,12 @@
             if (!r || r.ok !== true) return done(r && r.error); // només és èxit amb {ok:true}
             form.hidden = true;
             ok.textContent = form.getAttribute('data-success').replace('{correu}', mail);
+            // Butlletí: només si s'ha marcat i el missatge s'ha enviat bé. A Brevo només hi va el correu (sense clau API; Brevo envia el correu de confirmació)
+            var news = document.getElementById('cf-butlleti');
+            if (news && news.checked) {
+              subscribe(news.getAttribute('data-brevo'), mail);
+              ok.textContent += ' ' + news.getAttribute('data-ok');
+            }
             ok.hidden = false; ok.focus();
           })
           .catch(function () { clearTimeout(timer); done(); });

@@ -335,8 +335,13 @@
     <label><input type="checkbox" name="privacitat" value="si" required data-error="{{ f.errors.privacitat }}" aria-describedby="cf-priv-e"><span>{{ f.privacy }}</span></label>
     <span class="cform__e" id="cf-priv-e"></span>
   </div>
+  {# Dues caselles opcionals i desmarcades. Butlletí: sense "name", no va a l'Apps Script; site.js passa només el correu al formulari públic de Brevo de l'idioma, quan el servei ha respost ok.
+     Ofertes: name="novetats" value="1", va a l'Apps Script (no a Brevo). #}
   <div class="cform__f cform__check">
-    <label><input type="checkbox" name="novetats" value="1"><span>{{ f.news }}</span></label>
+    <label><input id="cf-butlleti" type="checkbox" value="1" data-brevo="{{ site.formulari.butlleti.ca if lang == 'ca' else site.formulari.butlleti.es }}" data-ok="{{ f.butlleti_ok }}"><span>{{ f.news_butlleti }} <a href="{{ root }}{{ f.privacy_href }}/" target="_blank" rel="noopener">{{ f.privacy_link }}</a></span></label>
+  </div>
+  <div class="cform__f cform__check">
+    <label><input id="cf-novetats" name="novetats" type="checkbox" value="1"><span>{{ f.news_ofertes }} <a href="{{ root }}{{ f.privacy_href }}/" target="_blank" rel="noopener">{{ f.privacy_link }}</a></span></label>
   </div>
   <p class="cform__msg" aria-live="polite"></p>
   <p class="cform__send"><button class="btn btn--primary" type="submit">{{ f.submit }}</button></p>

@@ -12,6 +12,7 @@
       "id": "introduccion",
       "paragraphs": [
         "Aquí te explicamos qué datos tuyos recogemos cuando visitas esta web o nos contactas, para qué los utilizamos y qué puedes hacer con ellos.",
+        "L'Espiral - Elara Social incluye los proyectos de Aleix Boronat Monfort: L'Espiral, L'Espiral d'Osona, Elara Social, Camins d'Esperança [Activa] y El Trabajo que Reconecta.",
         "Si te inscribes en un curso en la escuela en línea, los datos se tratan según la política propia de la escuela: <a href=\"https://espiral-elara-social.thinkific.com/pages/privacy\" target=\"_blank\" rel=\"noopener\">política de privacidad de la escuela en línea</a>."
       ]
     },
@@ -25,7 +26,7 @@
       "list": [
         "Puedes visitar la web sin darnos ningún dato personal.",
         "No utilizamos cookies propias ni de análisis. Algunas páginas llevan un formulario de Google incrustado; al cargarlo, Google puede utilizar cookies propias (véase la política de cookies).",
-        "Si nos escribes o nos llamas, utilizamos tus datos para responderte. Solo te enviamos información de actividades si nos lo pides o das tu consentimiento.",
+        "Si nos escribes o nos llamas, utilizamos tus datos para responderte. El boletín y las ofertas solo te las enviamos si marcas la casilla correspondiente del formulario o nos lo pides.",
         "No te pedimos información sobre tu salud.",
         "No vendemos ni cedemos tus datos a nadie."
       ],
@@ -72,7 +73,7 @@
       "title": "Formulario de contacto",
       "paragraphs": [
         "Si nos escribes con el formulario de esta web, recogemos tu nombre, tu correo, tu teléfono y el mensaje. Junto con el mensaje se envían datos técnicos: la web, el idioma, la página desde la que escribes y los segundos que has tardado en enviarlo. Estos últimos también sirven para frenar el correo basura.",
-        "Usamos estos datos para responderte por correo y, si hace falta, llamarte o escribirte por WhatsApp, porque nos lo pides (artículo 6.1.b del RGPD). El nombre, el correo, el teléfono y el mensaje son necesarios para enviar el formulario. Si no quieres dar el teléfono, puedes escribirnos directamente a lespiral@lespiral.cat. No usaremos el teléfono para enviarte publicidad. Enviar el formulario no te apunta a ninguna lista de envíos, salvo que marques la casilla de información (ver «Información por correo»).",
+        "Usamos estos datos para responderte por correo y, si hace falta, llamarte o escribirte por WhatsApp, porque nos lo pides (artículo 6.1.b del RGPD). El nombre, el correo, el teléfono y el mensaje son necesarios para enviar el formulario. Si no quieres dar el teléfono, puedes escribirnos directamente a lespiral@lespiral.cat. Usamos el teléfono para responderte y solo lo añadimos a las ofertas si marcas la casilla de ofertas (ver «Boletín y ofertas»). Enviar el formulario no te apunta a ninguna lista de envíos, salvo que marques la casilla del boletín o la de ofertas; las dos son opcionales y vienen desmarcadas.",
         "El formulario funciona con Google Apps Script, un servicio de Google: al enviarlo, tu navegador se conecta a Google. Nos llega un correo con tu mensaje y tú recibes uno automático de confirmación. El formulario no guarda el mensaje en ninguna base de datos: queda en los correos. Guardamos este mensaje el mismo tiempo que las demás consultas (ver «Cuando nos contactas»)."
       ]
     },
@@ -81,9 +82,12 @@
       "html": true,
       "band": "white",
       "id": "informacion-por-correo",
-      "title": "Información por correo",
+      "title": "Boletín y ofertas",
       "paragraphs": [
-        "Si marcas la casilla, usamos tu nombre y tu correo para enviarte información de cursos y actividades de L'Espiral - Elara Social. Lo hacemos porque consientes (artículo 6.1.a del RGPD y artículo 21 de la LSSI). Es voluntario. Puedes darte de baja cuando quieras respondiendo BAJA o escribiendo a <a href=\"mailto:lespiral@lespiral.cat\">lespiral@lespiral.cat</a>. Guardamos tu correo en la lista hasta que te des de baja."
+        "En el formulario de contacto hay dos casillas opcionales, que vienen desmarcadas. Puedes marcar una, las dos o ninguna, y el mensaje se envía igual.",
+        "<strong>Boletín.</strong> Si marcas la casilla del boletín, usamos tu correo para enviarte artículos e información de actividades de L'Espiral - Elara Social, como máximo un correo a la semana. Solo el correo pasa a Brevo (Sendinblue SAS, Francia), el servicio que envía el boletín y que guarda los datos en la Unión Europea. Brevo te envía un correo para confirmar el alta y no recibirás el boletín hasta que la confirmes. Lo hacemos porque consientes (artículo 6.1.a del RGPD y artículo 21 de la LSSI). Puedes darte de baja cuando quieras con el enlace que hay en cada correo o escribiendo a <a href=\"mailto:lespiral@lespiral.cat\">lespiral@lespiral.cat</a>. Guardamos tu correo hasta que te des de baja; después solo lo conservamos en una lista de bajas, para no volver a escribirte.",
+        "<strong>Ofertas por correo o WhatsApp.</strong> Si marcas la casilla de ofertas, usamos tu nombre, tu correo y tu teléfono para enviarte ofertas de cursos y actividades de L'Espiral - Elara Social, por correo o por WhatsApp. Es el único caso en que usamos tu teléfono para enviarte publicidad. Lo hacemos porque consientes (artículo 6.1.a del RGPD y artículo 21 de la LSSI). Estos datos no pasan a Brevo: llegan a nuestra bandeja con tu mensaje. Puedes darte de baja cuando quieras respondiendo BAJA a cualquier mensaje, diciéndonoslo por WhatsApp o escribiendo a <a href=\"mailto:lespiral@lespiral.cat\">lespiral@lespiral.cat</a>. Guardamos los datos hasta que te des de baja.",
+        "El boletín y las ofertas son cosas distintas: puedes recibir una y no la otra."
       ]
     },
     {
@@ -103,7 +107,7 @@
       "id": "informacion-de-actividades",
       "title": "Información de actividades",
       "paragraphs": [
-        "Solo te enviamos información de actividades si nos lo has pedido o has dado tu consentimiento, que puedes retirar cuando quieras respondiendo BAJA o escribiéndonos."
+        "Solo te enviamos el boletín u ofertas de actividades si nos lo has pedido o has dado tu consentimiento, que puedes retirar cuando quieras: con el enlace de baja del boletín, respondiendo BAJA o escribiéndonos a <a href=\"mailto:lespiral@lespiral.cat\">lespiral@lespiral.cat</a>."
       ]
     },
     {
@@ -113,7 +117,7 @@
       "id": "quien-mas-tiene-acceso",
       "title": "Quién más tiene acceso",
       "paragraphs": [
-        "Solo las empresas de los servicios que utilizamos, para prestarnos el servicio: Google (correo, formularios y formulario de contacto), WhatsApp e Instagram (Meta), GitHub (alojamiento de la web), SW Hosting (gestión del dominio) y, para los cursos, Thinkific. No los vendemos ni los cedemos a nadie. Algunos de estos servicios pueden tratar datos fuera de la Unión Europea, con las garantías que exige el RGPD."
+        "Solo las empresas de los servicios que utilizamos, para prestarnos el servicio: Google (correo, formularios y formulario de contacto), Brevo (Sendinblue SAS, Francia: envía el boletín y gestiona las altas y bajas, y guarda los datos en la Unión Europea), WhatsApp e Instagram (Meta), GitHub (alojamiento de la web), SW Hosting (gestión del dominio) y, para los cursos, Thinkific. No los vendemos ni los cedemos a nadie. Algunos de estos servicios pueden tratar datos fuera de la Unión Europea, con las garantías que exige el RGPD."
       ]
     },
     {
