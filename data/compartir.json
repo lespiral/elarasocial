@@ -1,0 +1,482 @@
+[
+ {
+  "foto": "elara-inici-capcalera-v2",
+  "focus": 100,
+  "ca": {
+   "pagina": "",
+   "fitxer": "inici-ca.jpg",
+   "etiqueta": "Persones i comunitats",
+   "titol": "Enfortim les comunitats",
+   "seccio": "elarasocial.com",
+   "alt": "Cinc persones preparant taules i cadires plegables en una plaça de barri"
+  },
+  "es": {
+   "pagina": "es/",
+   "fitxer": "inicio-es.jpg",
+   "etiqueta": "Personas y comunidades",
+   "titol": "Fortalecemos las comunidades",
+   "seccio": "elarasocial.com",
+   "alt": "Cinco personas preparando mesas y sillas plegables en una plaza de barrio"
+  }
+ },
+ {
+  "foto": "elara-persones_capcalera",
+  "focus": 33,
+  "ca": {
+   "pagina": "persones/",
+   "fitxer": "persones-ca.jpg",
+   "etiqueta": "Per a persones i grups",
+   "titol": "Quan el món et desborda, deixa't acompanyar.",
+   "seccio": "elarasocial.com",
+   "alt": "Dues persones caminant d'esquena per un carrer estret de barri"
+  },
+  "es": {
+   "pagina": "es/personas/",
+   "fitxer": "personas-es.jpg",
+   "etiqueta": "Para personas y grupos",
+   "titol": "Cuando el mundo te desborda, déjate acompañar.",
+   "seccio": "elarasocial.com",
+   "alt": "Dos personas caminando de espaldas por una calle estrecha de barrio"
+  }
+ },
+ {
+  "foto": "elara-entitats-capcalera-v2",
+  "focus": 52,
+  "ca": {
+   "pagina": "entitats/",
+   "fitxer": "entitats-ca.jpg",
+   "etiqueta": "Entitats i comunitats",
+   "titol": "Cuidar l'equip i teixir comunitat també és feina.",
+   "seccio": "elarasocial.com",
+   "alt": "Quatre persones al voltant d'una taula, prenent cafè en un pati"
+  },
+  "es": {
+   "pagina": "es/entidades/",
+   "fitxer": "entidades-es.jpg",
+   "etiqueta": "Entidades y comunidades",
+   "titol": "Cuidar al equipo y tejer comunidad también es trabajo.",
+   "seccio": "elarasocial.com",
+   "alt": "Cuatro personas alrededor de una mesa, tomando café en un patio"
+  }
+ },
+ {
+  "foto": "centre-salut_capcalera",
+  "focus": 60,
+  "ca": {
+   "pagina": "entitats-salut/",
+   "fitxer": "entitats-salut-ca.jpg",
+   "etiqueta": "Per a centres de salut",
+   "titol": "Un recurs comunitari gratuït per al vostre centre de salut",
+   "seccio": "Entitats · Salut",
+   "alt": "Persones caminant cap a l'entrada d'un edifici amb arbres al davant"
+  },
+  "es": {
+   "pagina": "es/entidades-salud/",
+   "fitxer": "entidades-salud-es.jpg",
+   "etiqueta": "Para centros de salud",
+   "titol": "Un recurso comunitario gratuito para vuestro centro de salud",
+   "seccio": "Entidades · Salud",
+   "alt": "Personas caminando hacia la entrada de un edificio con árboles delante"
+  }
+ },
+ {
+  "foto": "centre-escola_capcalera",
+  "focus": 76,
+  "ca": {
+   "pagina": "entitats-escoles/",
+   "fitxer": "entitats-escoles-ca.jpg",
+   "etiqueta": "Per a escoles i projectes educatius",
+   "titol": "Un recurs gratuït per a mestres, educadors i famílies",
+   "seccio": "Entitats · Escoles",
+   "alt": "Grup de persones adultes conversant a la porta d'un edifici escolar"
+  },
+  "es": {
+   "pagina": "es/entidades-escuelas/",
+   "fitxer": "entidades-escuelas-es.jpg",
+   "etiqueta": "Para escuelas y proyectos educativos",
+   "titol": "Un recurso gratuito para maestros, educadores y familias",
+   "seccio": "Entidades · Escuelas",
+   "alt": "Grupo de personas adultas conversando a la puerta de un edificio escolar"
+  }
+ },
+ {
+  "foto": "centre-administracio_capcalera",
+  "focus": 24,
+  "ca": {
+   "pagina": "entitats-administracio/",
+   "fitxer": "entitats-administracio-ca.jpg",
+   "etiqueta": "Per a administracions",
+   "titol": "Un recurs públic i gratuït per orientar des de qualsevol administració o servei",
+   "seccio": "Entitats · Administració",
+   "alt": "Persones arribant a un edifici públic, amb motos aparcades a l'entrada"
+  },
+  "es": {
+   "pagina": "es/entidades-administracion/",
+   "fitxer": "entidades-administracion-es.jpg",
+   "etiqueta": "Para administraciones",
+   "titol": "Un recurso público y gratuito para orientar desde cualquier administración o servicio",
+   "seccio": "Entidades · Administración",
+   "alt": "Personas llegando a un edificio público, con motos aparcadas en la entrada"
+  }
+ },
+ {
+  "foto": "elara-entitats-espais-trobada-v2",
+  "focus": 0,
+  "ca": {
+   "pagina": "entitats-collectius/",
+   "fitxer": "entitats-collectius-ca.jpg",
+   "etiqueta": "Entitats, col·lectius i espais afins",
+   "titol": "Un recurs gratuït per a les persones que passen pel vostre espai",
+   "seccio": "Entitats · Col·lectius",
+   "alt": "Dues persones preparant una sala: un home endolla un allargador i una dona plega una taula"
+  },
+  "es": {
+   "pagina": "es/entidades-colectivos/",
+   "fitxer": "entidades-colectivos-es.jpg",
+   "etiqueta": "Entidades, colectivos y espacios",
+   "titol": "Un recurso gratuito para las personas que pasan por vuestro espacio",
+   "seccio": "Entidades · Colectivos",
+   "alt": "Dos personas preparando una sala: un hombre enchufa un alargador y una mujer pliega una mesa"
+  }
+ },
+ {
+  "foto": "elara-camins-capcalera",
+  "focus": 30,
+  "ca": {
+   "pagina": "entitats/camins/",
+   "fitxer": "entitats-camins-ca.jpg",
+   "etiqueta": "Camins d’Esperança per a entitats",
+   "titol": "Un recurs gratuït per recomanar a les persones que ateneu",
+   "seccio": "Entitats · Camins",
+   "alt": "Dona amb auriculars asseguda en un banc d'un parc a la tardor"
+  },
+  "es": {
+   "pagina": "es/entidades/caminos/",
+   "fitxer": "entidades-caminos-es.jpg",
+   "etiqueta": "Caminos de Esperanza para entidades",
+   "titol": "Un recurso gratuito para recomendar a las personas que atendéis",
+   "seccio": "Entidades · Caminos",
+   "alt": "Mujer con auriculares sentada en un banco de un parque en otoño"
+  }
+ },
+ {
+  "foto": "curs-malestar-emocional_terrassa",
+  "focus": 68,
+  "ca": {
+   "pagina": "entitats-centre-colaborador/",
+   "fitxer": "entitats-centre-colaborador-ca.jpg",
+   "etiqueta": "Centre col·laborador",
+   "titol": "Una pàgina pròpia a Camins d'Esperança per al vostre espai",
+   "seccio": "Entitats i comunitats",
+   "alt": "Persona d'esquena amb auriculars, asseguda en una terrassa"
+  },
+  "es": {
+   "pagina": "es/entidades-centro-colaborador/",
+   "fitxer": "entidades-centro-colaborador-es.jpg",
+   "etiqueta": "Centro colaborador",
+   "titol": "Una página propia en Caminos de Esperanza para vuestro espacio",
+   "seccio": "Entidades y comunidades",
+   "alt": "Persona de espaldas con auriculares, sentada en una terraza"
+  }
+ },
+ {
+  "foto": "elara-articles-facilito-tqr",
+  "focus": 60,
+  "ca": {
+   "pagina": "entitats-com-es-fa/",
+   "fitxer": "entitats-com-es-fa-ca.jpg",
+   "etiqueta": "Entitats i comunitats",
+   "titol": "Com és fer-ho amb Esperança Activa",
+   "seccio": "elarasocial.com",
+   "alt": "Home apilant cadires en una sala amb una pissarra"
+  },
+  "es": {
+   "pagina": "es/entidades-como-se-hace/",
+   "fitxer": "entidades-como-se-hace-es.jpg",
+   "etiqueta": "Entidades y comunidades",
+   "titol": "Cómo es hacerlo con Esperanza Activa",
+   "seccio": "elarasocial.com",
+   "alt": "Hombre apilando sillas en una sala con una pizarra"
+  }
+ },
+ {
+  "foto": "curs-sostenir-la-vida_parada-bus",
+  "focus": 43,
+  "ca": {
+   "pagina": "entitats-curs-a-mida/",
+   "fitxer": "entitats-curs-a-mida-ca.jpg",
+   "etiqueta": "Curs a mida",
+   "titol": "Un curs a mida per a la vostra institució",
+   "seccio": "Entitats i comunitats",
+   "alt": "Cinc persones amb motxilla, d'esquena, esperant en una parada d'autobús al capvespre"
+  },
+  "es": {
+   "pagina": "es/entidades-curso-a-medida/",
+   "fitxer": "entidades-curso-a-medida-es.jpg",
+   "etiqueta": "Curso a medida",
+   "titol": "Un curso a medida para vuestra institución",
+   "seccio": "Entidades y comunidades",
+   "alt": "Cinco personas con mochila, de espaldas, esperando en una parada de autobús al atardecer"
+  }
+ },
+ {
+  "foto": "elara-camins-capcalera",
+  "focus": 30,
+  "ca": {
+   "pagina": "camins/",
+   "fitxer": "camins-ca.jpg",
+   "etiqueta": "Recurs gratuït",
+   "titol": "Camins d'Esperança [Activa]",
+   "seccio": "elarasocial.com",
+   "alt": "Dona amb auriculars asseguda en un banc d'un parc a la tardor"
+  },
+  "es": {
+   "pagina": "es/caminos/",
+   "fitxer": "caminos-es.jpg",
+   "etiqueta": "Recurso gratuito",
+   "titol": "Caminos de Esperanza [Activa]",
+   "seccio": "elarasocial.com",
+   "alt": "Mujer con auriculares sentada en un banco de un parque en otoño"
+  }
+ },
+ {
+  "foto": "elara-que-fem_capcalera",
+  "focus": 50,
+  "ca": {
+   "pagina": "que-fem/",
+   "fitxer": "que-fem-ca.jpg",
+   "etiqueta": "Què és l’Esperança Activa",
+   "titol": "Mirar de cara el que ens preocupa i triar un pas",
+   "seccio": "elarasocial.com",
+   "alt": "Persona caminant per un camí de terra amb bassals, entre camps"
+  },
+  "es": {
+   "pagina": "es/que-hacemos/",
+   "fitxer": "que-hacemos-es.jpg",
+   "etiqueta": "Qué es la Esperanza Activa",
+   "titol": "Mirar de frente lo que nos preocupa y elegir un paso",
+   "seccio": "elarasocial.com",
+   "alt": "Persona caminando por un camino de tierra con charcos, entre campos"
+  }
+ },
+ {
+  "foto": "elara-entitats-capcalera-v2",
+  "focus": 52,
+  "ca": {
+   "pagina": "sobre-nosaltres/",
+   "fitxer": "sobre-nosaltres-ca.jpg",
+   "etiqueta": "Sobre nosaltres",
+   "titol": "Sostenim la vida",
+   "seccio": "elarasocial.com",
+   "alt": "Quatre persones al voltant d'una taula, prenent cafè en un pati"
+  },
+  "es": {
+   "pagina": "es/sobre-nosotros/",
+   "fitxer": "sobre-nosotros-es.jpg",
+   "etiqueta": "Sobre nosotros",
+   "titol": "Sostenemos la vida",
+   "seccio": "elarasocial.com",
+   "alt": "Cuatro personas alrededor de una mesa, tomando café en un patio"
+  }
+ },
+ {
+  "foto": "elara-contacte-capcalera-v2",
+  "focus": 52,
+  "ca": {
+   "pagina": "contacte/",
+   "fitxer": "contacte-ca.jpg",
+   "etiqueta": "Contacte",
+   "titol": "Som aquí per acompanyar-te.",
+   "seccio": "elarasocial.com",
+   "alt": "Dona asseguda al sofà de casa mirant el mòbil"
+  },
+  "es": {
+   "pagina": "es/contacto/",
+   "fitxer": "contacto-es.jpg",
+   "etiqueta": "Contacto",
+   "titol": "Estamos aquí para acompañarte.",
+   "seccio": "elarasocial.com",
+   "alt": "Mujer sentada en el sofá de casa mirando el móvil"
+  }
+ },
+ {
+  "foto": "elara-articles-capcalera-v2",
+  "focus": 52,
+  "ca": {
+   "pagina": "articles/",
+   "fitxer": "articles-ca.jpg",
+   "etiqueta": "Per llegir",
+   "titol": "Articles",
+   "seccio": "elarasocial.com",
+   "alt": "Home pensatiu davant d'un ordinador portàtil a la taula de la cuina"
+  },
+  "es": {
+   "pagina": "es/articulos/",
+   "fitxer": "articulos-es.jpg",
+   "etiqueta": "Para leer",
+   "titol": "Artículos",
+   "seccio": "elarasocial.com",
+   "alt": "Hombre pensativo ante un ordenador portátil en la mesa de la cocina"
+  }
+ },
+ {
+  "foto": "elara-articles-sostenir-el-mon",
+  "focus": 55,
+  "ca": {
+   "pagina": "lart-de-sostenir-el-mon-lesperanca-activa-i-el-treball-que-reconnecta/",
+   "fitxer": "lart-de-sostenir-el-mon-lesperanca-activa-i-el-treball-que-reconnecta-ca.jpg",
+   "etiqueta": "Article",
+   "titol": "L’art de sostenir el món: L’Esperança Activa i el Treball que Reconnecta",
+   "seccio": "Articles",
+   "alt": "Dona asseguda en una escala de veïns, mirant el mòbil, amb la compra al costat"
+  },
+  "es": {
+   "pagina": "es/el-arte-de-sostener-el-mundo-la-esperanza-activa-y-el-trabajo-que-reconecta/",
+   "fitxer": "el-arte-de-sostener-el-mundo-la-esperanza-activa-y-el-trabajo-que-reconecta-es.jpg",
+   "etiqueta": "Artículo",
+   "titol": "El arte de sostener el mundo: la Esperanza Activa y el Trabajo que Reconecta",
+   "seccio": "Artículos",
+   "alt": "Mujer sentada en una escalera de vecinos, mirando el móvil, con la compra al lado"
+  }
+ },
+ {
+  "foto": "elara-articles-facilito-tqr",
+  "focus": 60,
+  "ca": {
+   "pagina": "per-que-facilito-el-treball-que-reconnecta/",
+   "fitxer": "per-que-facilito-el-treball-que-reconnecta-ca.jpg",
+   "etiqueta": "Article",
+   "titol": "Per què facilito el Treball que Reconnecta?",
+   "seccio": "Articles",
+   "alt": "Home apilant cadires en una sala amb una pissarra"
+  },
+  "es": {
+   "pagina": "es/por-que-facilito-el-trabajo-que-reconecta/",
+   "fitxer": "por-que-facilito-el-trabajo-que-reconecta-es.jpg",
+   "etiqueta": "Artículo",
+   "titol": "¿Por qué facilito el Trabajo que Reconecta?",
+   "seccio": "Artículos",
+   "alt": "Hombre apilando sillas en una sala con una pizarra"
+  }
+ },
+ {
+  "foto": "elara-persones-parlar-de-veritat",
+  "focus": 50,
+  "ca": {
+   "pagina": "el-treball-que-reconnecta/",
+   "fitxer": "el-treball-que-reconnecta-ca.jpg",
+   "etiqueta": "Propostes",
+   "titol": "El Treball que Reconnecta",
+   "seccio": "elarasocial.com",
+   "alt": "Dues persones dretes prenent alguna cosa calenta en una terrassa un dia gris"
+  },
+  "es": {
+   "pagina": "es/el-trabajo-que-reconecta/",
+   "fitxer": "el-trabajo-que-reconecta-es.jpg",
+   "etiqueta": "Propuestas",
+   "titol": "El Trabajo que Reconecta",
+   "seccio": "elarasocial.com",
+   "alt": "Dos personas de pie tomando algo caliente en una terraza un día gris"
+  }
+ },
+ {
+  "foto": "elara-persones-seguretat-relacional",
+  "focus": 34,
+  "ca": {
+   "pagina": "grup-regular-de-el-treball-que-reconnecta/",
+   "fitxer": "grup-regular-de-el-treball-que-reconnecta-ca.jpg",
+   "etiqueta": "Grup regular",
+   "titol": "El Treball que Reconnecta",
+   "seccio": "elarasocial.com",
+   "alt": "Dues dones conversant assegudes als graons d'un portal"
+  },
+  "es": {
+   "pagina": "es/grupo-regular-de-el-trabajo-que-reconecta/",
+   "fitxer": "grupo-regular-de-el-trabajo-que-reconecta-es.jpg",
+   "etiqueta": "Grupo regular",
+   "titol": "El Trabajo que Reconecta",
+   "seccio": "elarasocial.com",
+   "alt": "Dos mujeres conversando sentadas en los escalones de un portal"
+  }
+ },
+ {
+  "foto": "elara-que-fem-persones-grups",
+  "focus": 32,
+  "ca": {
+   "pagina": "acompanyament-individual/",
+   "fitxer": "acompanyament-individual-ca.jpg",
+   "etiqueta": "Al teu costat i al teu ritme",
+   "titol": "Acompanyament individual",
+   "seccio": "elarasocial.com",
+   "alt": "Dona amb auriculars conversant des del seu escriptori, amb una llibreta oberta"
+  },
+  "es": {
+   "pagina": "es/acompanamiento-individual/",
+   "fitxer": "acompanamiento-individual-es.jpg",
+   "etiqueta": "A tu lado y a tu ritmo",
+   "titol": "Acompañamiento individual",
+   "seccio": "elarasocial.com",
+   "alt": "Mujer con auriculares conversando desde su escritorio, con una libreta abierta"
+  }
+ },
+ {
+  "foto": "elara-persones-pilot-automatic",
+  "focus": 72,
+  "ca": {
+   "pagina": "burnout/",
+   "fitxer": "burnout-ca.jpg",
+   "etiqueta": "Propostes",
+   "titol": "Burnout",
+   "seccio": "elarasocial.com",
+   "alt": "Persones amb motxilles creuant un pas de vianants"
+  },
+  "es": {
+   "pagina": "es/burnout/",
+   "fitxer": "burnout-es.jpg",
+   "etiqueta": "Propuestas",
+   "titol": "Burnout",
+   "seccio": "elarasocial.com",
+   "alt": "Personas con mochilas cruzando un paso de peatones"
+  }
+ },
+ {
+  "foto": "elara-persones-arrelament",
+  "focus": 68,
+  "ca": {
+   "pagina": "7-passes-cap-a-lesperanca-activa/",
+   "fitxer": "7-passes-cap-a-lesperanca-activa-ca.jpg",
+   "etiqueta": "Properament · 4 mini-cursos",
+   "titol": "7 passes cap a l’Esperança Activa",
+   "seccio": "elarasocial.com",
+   "alt": "Un home i una dona recollint verdures en un camp, amb una moto al fons"
+  },
+  "es": {
+   "pagina": "es/7-pasos-hacia-la-esperanza-activa/",
+   "fitxer": "7-pasos-hacia-la-esperanza-activa-es.jpg",
+   "etiqueta": "Próximamente · 4 mini-cursos",
+   "titol": "7 pasos hacia la Esperanza Activa",
+   "seccio": "elarasocial.com",
+   "alt": "Un hombre y una mujer recogiendo verduras en un campo, con una moto al fondo"
+  }
+ },
+ {
+  "foto": "elara-persones_capcalera",
+  "focus": 33,
+  "ca": {
+   "pagina": "7-passes-cap-a-lesperanca-activa-comunitats/",
+   "fitxer": "7-passes-cap-a-lesperanca-activa-comunitats-ca.jpg",
+   "etiqueta": "Per a organitzacions",
+   "titol": "7 passes cap a l’Esperança Activa",
+   "seccio": "elarasocial.com",
+   "alt": "Dues persones caminant d'esquena per un carrer estret de barri"
+  },
+  "es": {
+   "pagina": "es/7-pasos-hacia-la-esperanza-activa-comunidades/",
+   "fitxer": "7-pasos-hacia-la-esperanza-activa-comunidades-es.jpg",
+   "etiqueta": "Para organizaciones",
+   "titol": "7 pasos hacia la Esperanza Activa",
+   "seccio": "elarasocial.com",
+   "alt": "Dos personas caminando de espaldas por una calle estrecha de barrio"
+  }
+ }
+]
